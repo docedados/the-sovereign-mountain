@@ -10,7 +10,7 @@ La introducción se publicó sin firma.
 | Capítulo | Autor |
 |:--|:--|
 | Prefacio | Bester |
-| Piedrainerte | Sergio Somalo "Tremandur" |
+| Piedrainerte | Sergio Somalo «Tremandur» |
 | El camino hasta la Montaña | Bester |
 | El exterior de la Montaña | Bester |
 | Nivel 1: Filosofías enfrentadas | Rodrigo García Carmona |
@@ -18,7 +18,7 @@ La introducción se publicó sin firma.
 | Nivel 3: El Dragón | José Manuel Palacios Rodrigo |
 | Nivel 4: Aire Irisado | Erekíbeon |
 | Nivel 5: Hobgoblins y micónidos | Carlos de la Cruz Morales |
-| Nivel 6: El depósito del hechicero | Jose Carlos Domínguez "Kha" |
+| Nivel 6: El depósito del hechicero | Jose Carlos Domínguez «Kha» |
 | Nivel 7: El laberinto de Kramaghar | Héctor Prieto de la Calle |
 | Nivel 8: La cripta del rey Ludovico | Bester |
 | Nivel 9: La cima | Carlos de la Cruz Morales |
@@ -59,5 +59,3 @@ Por último, se han cambiado los nombres de casi todos sus habitantes. Muchos de
 :::
 
 _Esta lista se irá completando a medida que avance la revisión del resto de capítulos._
-
-<!-- Pendiente: mantener esta sección al día con cada capítulo revisado. Piedrainerte describe cambios ya decididos pero aún no aplicados al texto. Exterior y nivel 9 tendrán su apartado cuando se apliquen los cambios de la cima. -->
