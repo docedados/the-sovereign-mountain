@@ -14,7 +14,7 @@ Nadie sabe con certeza cómo nació el pueblo. Según muchos de sus habitantes, 
 
 Entre las casas que siguen en pie hay tres construcciones que destacan por su antigüedad y por un estilo distinto al del resto: el templo, la torre-biblioteca y las seis casas que el pueblo mantiene vacías. Los piedrainerteños discuten si el pueblo creció alrededor del templo o alrededor de la biblioteca; en lo que todos coinciden es en que esos edificios ya estaban allí cuando llegaron los primeros colonos, y en que quizá alguna de las civilizaciones que dominaron la Montaña levantó aquí un asentamiento anterior.
 
-Cuando la Montaña empezó a atraer aventureros, estos acudían al pueblo en busca de lo que la biblioteca pudiera saber de ella y de los cuidados del templo para sus heridas. Algunos de los que volvieron decidieron quedarse en la loma, construyeron sus casas y empezaron a vender sus servicios. La leyenda de que "_quien domine la Montaña, dominará el mundo_" ha seguido trayendo gentes de todas partes, y muchas han dejado aquí su huella.
+Cuando la Montaña empezó a atraer aventureros, estos acudían al pueblo en busca de lo que la biblioteca pudiera saber de ella y de los cuidados del templo para sus heridas. Algunos de los que volvieron decidieron quedarse en la loma, construyeron sus casas y empezaron a vender sus servicios. La leyenda de que «Aquel que domina la Montaña, domina el mundo» ha seguido trayendo gentes de todas partes, y muchas han dejado aquí su huella.
 
 Lo que al principio no era más que un puñado de tiendas de campaña alrededor del templo es hoy un pueblo estable de más de veinte casas y una docena de familias, con fonda, taberna, almacén, herrería y una autoridad que imparte justicia.
 
@@ -99,18 +99,6 @@ Cuando alguien hace hogar en una de las seis casas, el sello se debilita, la uni
 **El sello** mientras el sello está cerrado, Feldric no prepara conjuros por encima del nivel 0. La noche en que el sello se debilita recupera la ficha completa.
 :::
 
-<!-- Ficha comprobada con el Players Handbook de Castles & Crusades (PDF, numeración impresa):
-- Mago: dado de golpe d4 por nivel hasta el 10; bonificador al ataque +2 a nivel 7; armas: club, dagger, dart, staff; sin armadura (págs. 74-75). PG 17 = media de 7d4 (17,5), constitución sin modificador.
-- Conjuros por día a nivel 7: 5/4/3/2/1; inteligencia 18-19 añade uno de 1.º, 2.º y 3.º, acumulativos (págs. 76-77).
-- Las capacidades del mago a partir del nivel 13 (detectar magia, contraconjuro...) no aplican a nivel 7 (págs. 77-78).
-- Modificadores de atributo: 13-15 +1, 16-17 +2, 18-19 +3.
-- PG: dado de clase + modificador de constitución por nivel (págs. 12 y 15). CA base 10 (pág. 251). Movimiento humano 30 pies (pág. 96), 9 metros con la equivalencia de 1,5 m por cada 5 pies.
-- Disposición en formato primaria/secundaria, p. ej. law/good (págs. 98-99).
-- Conjuros (nombre original, nivel de mago): Light 0, Mending 0, Message 0, Discover Poison 0, Prestidigitation 0; Identify 1, Comprehension 1, Read Arcane Script 1, Sleep 1, Magi's Missile 1; Locate Item 2, See Invisible 2, Discern Thoughts 2, Levitate 2; Dispel Magic 3, Magic Circle 3, Hold Humanoid 3; Minor Globe of Spell Protection 4 (lista de conjuros de mago, págs. 123-125, y descripciones).
-- Formato de la línea de estadísticas según los módulos de Troll Lord Games (Castle Zagyg: Dark Chateau).
-- "El sello" es una regla propia de esta aventura, no del reglamento.
-- Nombres de conjuros según el Manual del Jugador de AD&D 2.ª edición de Zinco (1992): Detect Magic = Detectar magia, Comprehend Languages = Comprender lenguajes, Read Magic = Leer magia, Magic Missile = Proyectil mágico, Detect Invisibility = Detectar invisibilidad, ESP = PES, Protection from Evil 10' Radius = Protección contra el mal, radio 3 metros, Hold Person = Retener personas, Minor Globe of Invulnerability = Globo menor de invulnerabilidad. Discover Poison = Detectar veneno (en Zinco, de sacerdote). Prestidigitation no tiene equivalente en Zinco (el cantrip quedó sin traducir): nombre propio. -->
-
 ### Hermano Tobin
 
 Tiene unos cuarenta y cinco años y un aspecto cansado y bonachón. Puede decirse que fue el primer habitante del pueblo en su época actual, si se exceptúa a Feldric.
@@ -170,8 +158,6 @@ Fue esa voz la que le sugirió que fuera generoso con los recién llegados y dej
 **Equipo** cota de malla larga, que solo se pone si hay peligro (sin ella, CA 10 [9]); el libro de pleitos y el registro del impuesto
 :::
 
-<!-- Pendiente: el collar robado no está en la sala 15 del nivel 5; en la sección 22 hay tres collares de plata. Fijar dónde está al revisar el nivel 5. -->
-
 ### Kellan y Korin
 
 Son gemelos de unos treinta años, idénticos en todo salvo en su forma de entender lo que está bien y lo que está mal. Chocan cada vez que hay que tomar una decisión, discuten y acaban resolviendo sus disputas a suertes o con la mediación de alguien, porque a golpes ya han conocido demasiadas veces las celdas del pueblo.
@@ -205,7 +191,7 @@ En su almacén todo tiene un precio justo. Compra a su valor real y vende con un
 **Atributos principales** destreza, inteligencia y sabiduría
 **Atributos destacados** destreza 17, inteligencia 15
 **Armas** espada corta, daga
-**Capacidades** ataque por la espalda (+4 al ataque y triple daño), ataque furtivo, trepar, descifrar escritura, esconderse, escuchar, moverse en silencio, abrir cerraduras, robar bolsillos, trampas, jerga de ladrones
+**Capacidades** ataque por la espalda (+4 al ataque y triple daño), ataque furtivo, trepar, descifrar escritura, esconderse, escuchar, moverse en silencio, abrir cerraduras, vaciar bolsillos, trampas, jerga de ladrones
 **Equipo** armadura de cuero bajo la ropa; ganzúas y herramientas en el arcón de su casa
 :::
 
@@ -223,7 +209,7 @@ Si un forastero intenta llevarse algo por la fuerza, por buen luchador que sea, 
 **Atributos principales** fuerza y constitución
 **Atributos destacados** fuerza 16, constitución 15
 **Armas** martillo de guerra, con especialización: +1 al ataque y al daño
-**Capacidades** de su raza: visión en la oscuridad, resistencia a la magia arcana, al miedo y al veneno, conocimiento de la piedra
+**Capacidades** de su raza: visión en la oscuridad, resistencia a la magia arcana, al miedo y al veneno, conocimiento de la piedra, sentido de la profundidad, enemistad (goblins y orcos: +1 al ataque), defensa contra gigantes y ogros (+4 a la CA), animosidad hacia los elfos (−2 a las pruebas de carisma con ellos)
 **Equipo** mandil de cuero y herramientas de la fragua; en un rincón de la herrería, una cota de malla larga (CA 15 [4]) y un escudo
 :::
 
@@ -272,19 +258,3 @@ Lo que sí puede hacer, incluso con el sello entero, es hablar en sueños. Quien
 Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas.
 
 Para estos vecinos no hacen falta fichas propias. Los Pell, Jessa y el resto de la gente del pueblo usan las estadísticas de un humano corriente del _Monsters & Treasure_ (nivel 1, PG 5, CA 12 [7], ataque con arma); los Etnam, las de un mediano (nivel 1, PG 5, CA 16 [3], movimiento 6 metros). Los dos Farrow son guerreros humanos de nivel 3 (PG 16, CA 15 [4] con cota de malla larga, ataque +3, espada larga con especialización: +1 al ataque y al daño), y Fenn es un pícaro humano de nivel 2 (PG 7, CA 12 [7] con armadura de cuero, ataque +1, daga; capacidades de pícaro y ataque por la espalda).
-
-<!-- Fichas comprobadas con el Players Handbook (PHB) y el Monsters & Treasure (M&T) de Castles & Crusades, numeración impresa:
-- Clases: clérigo (PHB 27-28), guerrero (36-37), paladín (55-57), explorador (60-63), pícaro (69-73). Enano (88-89), elfo (90-91).
-- PG: media del dado de clase más el modificador de constitución, por nivel. El bonificador al ataque es solo el de la clase (BtH), sin la fuerza.
-- CA: base 10, más armadura (cuero +2, cuero tachonado +3, cota de malla corta +4, cota de malla larga +5) y destreza (PHB 103; la destreza modifica la CA, apartado de atributos).
-- Armas permitidas por clase (tablas de cada clase). Daño: espada larga 1d8, espada corta 1d6, bastón 1d6, daga 1d4, hacha de batalla 1d8, martillo de guerra 1d8, ballesta ligera 1d6 (PHB 103-104).
-- Tobin: clérigo 4 con sabiduría 16 = 4/3/2 + 1.º y 2.º extra (PHB 28). Conjuros: First Aid, Light, Purify, Detect Disposition; Heal Light Wounds, Bless, Sanctuary; Aid, Delay Toxin, Restore Movement (lista de conjuros de clérigo).
-- Harlan: Combat Marauder +1 al daño por nivel (PHB 60). El movimiento reducido por la cojera es propio de esta aventura.
-- Hemric: el paladín que falta a su código "loses all abilities, including the service of the paladin's divine mount… no longer advances" hasta que expíe (PHB 56).
-- Kellan y Korin, Fargrim: especialización en un arma, +1 al ataque y al daño de nivel 1 a 6 (PHB 36).
-- Arvel: ataque por la espalda triple a partir de nivel 5; ataque furtivo a partir de nivel 4 (PHB 69-73).
-- Eldrin: mago 5 = 5/4/2/1, inteligencia 17 suma 1.º y 2.º (PHB 76-77). Conjuros: Light, Discern Magic, Prestidigitation, Ghostly Noise, Arcane Rune; Sleep, Magi's Missile, Comprehension, Arcane Armor; See Invisible, Discern Thoughts, Invisibility; Dispel Magic.
-- Ozrakhul: basado en el Bel Demon (M&T 27-28): nivel 7, PG 35, CA 22, SR 4, forma de humo y ataque de humo. Cambios propios: inteligencia alta y malicia en lugar de la apatía del original, sin alas, y los sueños tomados de Haunt Dreams de la Night Hag (M&T 132-133), sin la pérdida de constitución.
-- Farrow: guerrero 3, 3 × 5,5 PG, BtH +3 (PHB 36). Fenn: pícaro 2, 2 × 3,5 PG, BtH +1 (PHB 69).
-- PNJ menores: Human (M&T 142) y Halfling (M&T, entrada Halfling). El M&T no trae PNJ genéricos (guardia, bandido...).
-- Nombres de conjuros según el Manual del Jugador de AD&D 2.ª edición de Zinco (1992): Purify Food & Drink = Purificar comida y agua, Know Alignment = Conocer alineamiento (por Detect Disposition), Cure Light Wounds = Curar heridas ligeras, Sanctuary = Refugio, Slow Poison = Veneno lento (por Delay Toxin), Remove Paralysis = Extirpar parálisis (por Restore Movement), Audible Glamer = Sonido audible (por Ghostly Noise), Wizard Mark = Marca de hechicero (por Arcane Rune), Armor = Armadura (por Arcane Armor); turn undead = ahuyentar muertos vivientes. First Aid y Prestidigitation no tienen equivalente: Primeros auxilios y Prestidigitación son nombres propios. Los nombres de las capacidades de clase y raza son traducción propia. -->
