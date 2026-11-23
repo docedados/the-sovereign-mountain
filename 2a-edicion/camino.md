@@ -1,71 +1,149 @@
-# El camino hasta la Montaña y los alrededores
+# El camino hasta la Montaña
 
-Llegar a la Montaña es sencillo, domina el paisaje en kilómetros a la redonda. Pese a ello está alejada de los asentamientos cercanos y rutas más transitadas por lo que puede llevar un par de días llegar hasta su entrada. 
+La Montaña se ve desde muy lejos, pero ningún camino transitado lleva hasta ella. Desde las ciudades y aldeas de la región, las viejas calzadas atraviesan bosques y colinas cada vez más despoblados hasta Piedrainerte, una loma de tierra firme en medio de la turbera. Más allá del pueblo solo quedan el páramo y, al fondo, la Montaña.
 
-Los caminos que llevan hasta el acceso principal son antiguos y están parcialmente cubiertos por la maleza pero son practicables a pie o a caballo. Hay numerosas y variadas huellas de criaturas humanoides, animales e incluso monstruos desconocidos en el camino. Muchas criaturas malvadas y peligrosas habitan las cercanías de la montaña. Algunas, como los bandidos, hacen una primera “selección natural” de los más aptos para llegar hasta la base de la montaña. De cualquier modo, esas tierras salvajes son un lugar que tan solo recorren aquellos locos que viajan desde o hacia la montaña.
+## El viaje
 
-Permite a cada uno de los personajes hacer una tirada para conocer antes de la aventura  un rumor sobre la montaña que puede haber adquirido en algún pueblo o posada cercana. Quizás alguno de los rumores sea útil al grupo, aunque muchos de ellos son solo eso, supersticiones e informaciones falsas.
+El viaje tiene dos tramos muy distintos. El primero, hasta Piedrainerte, es el más largo: varios días por viejas calzadas, entre bosques y colinas donde acechan bandidos y bestias. El segundo dura una sola jornada, pero cruza la turbera por un sendero estrecho, y allí el peligro es el propio terreno.
 
-## Rumores sobre la Montaña Soberana
+Si la aventura empieza en Piedrainerte o al pie de la Montaña, el DJ se salta los tramos que no hacen falta (véase _Dónde empezar_ en la [introducción](./introduccion.md)).
 
-1. Para llegar a la cima hay que subir varias escaleras. Los escalones hay que recorrerlos saltando sobre una sola pierna. Una magia poderosa impide que se corone como rey de la Montaña aquel que no lo haya hecho.(Falso)
+### Hasta Piedrainerte
 
-2. Es costumbre enterrar a aquellos que fallecen en la Montaña en un cementerio que hay en el exterior con alguna gema u objeto valioso que consiguiesen en su paso por la Montaña. La costumbre también advierte que si no se hace así, una funesta maldición perseguirá a aquellos que lo entierren incumpliendo la tradición.(Falso)
+Los caminos son antiguos y la maleza los cubre en parte, pero se pueden recorrer a pie o a caballo. El trayecto dura dos días a caballo y cuatro a pie, por tierras salvajes que solo cruzan quienes van o vienen de la Montaña y quienes viven de asaltarlos. Hay huellas de humanoides, de animales y de criaturas que nadie sabría nombrar.
 
-3. Existe un pasillo que lleva muy rápidamente a los niveles más profundos de la Montaña, y también es la forma más rápida de salir de ellos. Lo guardan unas inmensas puertas con relieves de Enanos. (Falso, antes sí era verdadero, ahora ya no)
+Por cada día de viaje, a la ida o a la vuelta, el DJ tira 1d6. Con un 1 o un 2 ocurre un infortunio: tira 1d10 en la tabla de infortunios del camino. Si sale uno que ya ha ocurrido, vuelve a tirar.
 
-4. Grupos de bandidos asaltan a los viajeros en el camino hacia y desde la montaña. Suelen usar trampas para coger por sorpresa a los viajeros (Verdadero)
+### De Piedrainerte a la Montaña
 
-5. En el corazón de la montaña hay una puerta, custodiada por un demonio. Si accedes a responder a su pregunta y respondes con éxito, te dejará franquearla y si fallas devorará tu alma. A dónde conduce esa puerta es tema de debate, algunos creen que es una puerta directa al reino de los Dioses (Falso como un duro de madera, pero ahí queda).
+Uno de los cuatro senderos que salen de Piedrainerte cruza la turbera hacia la Montaña. Fuera de él, el suelo no aguanta el peso de un hombre, y la niebla que se levanta al amanecer y al atardecer lo borra con facilidad. Los caballos pueden seguirlo, pero no salir de él. Saliendo al alba, se llega al pie de la Montaña al caer la tarde, después de atravesar los desfiladeros que llevan a su explanada (véase [El exterior de la Montaña](./exterior.md)).
 
-6. Un hechicero tiene un gran trastero y almacén de objetos en uno de los niveles de la montaña. Unos ingenios  mecánicos dotados de inteligencia custodian el nivel. (Verdadero)
+En este tramo no se tira en la tabla de infortunios, sino una vez en la tabla «La turbera».
 
-7. En las alcantarillas habita un monstruo corrosivo que suele dormir en su guarida, escondido. (Verdadero, pero no totalmente preciso)
+::: striped span-2-right
+#### La turbera
 
-8. La piel de los sapos de la Montaña es un potente afrodisíaco, apreciado por los nobles a lo largo y ancho del mundo (Falso, produce impotencia).
+| 1d6 | Peligro |
+|:--:|:--|
+| 1 | **Calma.** Juncos, agua parda y, al fondo, la Montaña cada vez más cerca. |
+| 2 | **Niebla.** Espesa, durante 1d4 horas. Si el grupo sigue adelante, quien va en cabeza hace una prueba de sabiduría (nivel de desafío 2) cada hora; si falla, el grupo se sale del sendero sin darse cuenta y quien va en cabeza pisa terreno blando (resultado 4). Si espera a que levante, llega a la explanada ya de noche. |
+| 3 | **Sendero anegado.** Las lluvias han anegado un tramo del sendero de 1d6 × 10 metros. Se puede vadear, con una prueba de destreza (nivel de desafío 1) por PJ y por caballo, o rodearlo buscando tierra firme, con una prueba de sabiduría (nivel de desafío 3) de quien guía. Cada fallo es el resultado 4. |
+| 4 | **Terreno blando.** Quien va en cabeza, o su caballo, se hunde hasta la cintura. Con una cuerda y la ayuda de otros sale en 1d4 asaltos sin prueba; sin ayuda necesita una prueba de fuerza (nivel de desafío 5), y si la falla se hunde hasta el pecho y ya no puede salir sin ayuda. Un caballo hundido necesita a tres personas y un turno de esfuerzo; si no, se pierde, con lo que lleve encima. |
+| 5 | **La mochila.** Medio hundida a pocos pasos del sendero, junto a unas botas. Su dueño se salió del camino y no volvió. Dentro hay equipo mundano empapado y 2d10 mo. Alcanzarla obliga a pisar fuera del sendero: prueba de destreza (nivel de desafío 2) o resultado 4. |
+| 6 | **Luces.** Al caer la tarde se encienden luces sobre la turbera, lejos del sendero, como faroles que se mueven despacio. Son gases de la ciénaga. Quien las siga se sale del camino (resultado 4). |
+:::
 
-9. Una gran bestia duerme desde hace siglos dentro de la Montaña y una raza de seres reptilianos y sus tesoros están dentro de ella. (Verdadero)
+### Rumores
 
-10. Vigilad las flores grandes. A veces vuelan. (Verdadero, al menos en el nivel 4)  
+Antes de partir, cada PJ tira 1d20 en la tabla de rumores: es lo que ha oído en alguna posada del camino. Algunos son útiles; otros son supersticiones o verdades a medias. En Piedrainerte se pueden oír más: quien invite a una ronda en la taberna de Fenn obtiene uno por noche, y la piedra de las inscripciones, junto al cementerio de aventureros, guarda otros (véase [El exterior de la Montaña](./exterior.md)).
 
-11. Hay un altar en un nivel que si se toca con las manos desnudas hace que te vuelvas inmune a las heridas de las armas.(Verdadero, está en nivel 6) 
+Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 
-12. Una poderosa tribu de orcos entró hará unos años en la Montaña Solitaria para conquistarla, pero nunca más se supo de ellos (Verdadero, están atrapados en la caverna de la llama, en el nivel 1).
+::: striped span
+## Rumores sobre la Montaña
 
-13. En el interior de uno de los niveles de la montaña hay una bella princesa que fue secuestrada por un terrible ogro (Falso)
+| 1d20 | Rumor | Verdad | Nivel |
+|:--:|:--|:--|:--:|
+| 1 | «Uno de los reyes de la Montaña arrojó al vacío a quienes le construyeron la tumba, para que nadie supiera llegar a ella. Algunos sobrevivieron.» | Cierto. Es el rey Ludovico; los supervivientes guiaron después a los saqueadores. | 8 |
+| 2 | «A quien muere en la Montaña hay que enterrarlo en el cementerio del exterior con alguna gema o algo de valor que encontrara dentro. Si no, una maldición persigue a quienes lo entierran.» | Falso. El cementerio existe y tiene su propia maldición, pero no es esa. | Exterior |
+| 3 | «Hay un pasaje que baja muy deprisa a los niveles más profundos, y es también la forma más rápida de salir de ellos. Lo cierran unas puertas enormes con relieves de enanos.» | En parte. Es el Gran Pasaje, entre los niveles 1 y 5; hoy está derrumbado. | 4 |
+| 4 | «Hay bandidos que asaltan a quienes van o vienen de la Montaña. Usan trampas.» | Cierto (infortunio 2). | Camino |
+| 5 | «En lo hondo de la Montaña hay una puerta de hierro con un rostro que plantea acertijos. Quien acierta, pasa.» | En parte. La puerta existe y le gustan los acertijos, pero no deja pasar a nadie. | 5 |
+| 6 | «Un hechicero guarda sus cosas en uno de los niveles, y lo vigilan unos ingenios mecánicos que piensan.» | Cierto. Son los gólems del depósito. | 6 |
+| 7 | «En las alcantarillas vive un monstruo que corroe el metal. Duerme escondido en su guarida.» | En parte. Es el monstruo corrosivo, pero no siempre está en su guarida. | 2 |
+| 8 | «En Piedrainerte no aceptan monedas, solo lingotes. Y hay casas vacías en las que nadie debe dormir.» | Cierto. | Piedrainerte |
+| 9 | «Una gran bestia duerme desde hace siglos dentro de la Montaña. Una raza de hombres reptil la adora y guarda tesoros a su alrededor.» | Cierto. Es el dragón Shamarakan, adorado por los hombres lagarto. | 3 |
+| 10 | «Cuidado con las flores grandes: a veces vuelan.» | Cierto. Son las flores ácidas. | 4 |
+| 11 | «Hay un altar que, si se toca con las manos desnudas, vuelve a uno inmune a las armas.» | Falso y peligroso. Con las manos desnudas provoca una furia asesina; la inmunidad, de un día, la da tocarlo con las manos manchadas de sangre humana. | 6 |
+| 12 | «Hace unos años, una tribu de orcos entró en la Montaña para conquistarla y nunca más se supo de ella.» | Cierto. Es la tribu del Ojo Roto, hechizada ante una llama. | 1 |
+| 13 | «Los hombres reptil de la Montaña raptan a gente de las aldeas cercanas y se la llevan dentro con vida.» | Cierto. Son los cautivos de Ulk-Ultar. | 3 |
+| 14 | «La cripta del rey Ludovico está en lo más hondo de la Montaña, al final de unas escaleras que no dejan de bajar.» | Falso. A la cripta se llega subiendo, cerca de la cima. | 8 |
+| 15 | «En las cavernas de uno de los niveles viven varias tribus de goblins que luchan entre sí.» | Cierto. Son las tres facciones goblin. | 1 |
+| 16 | «Quien se ponga entre los Cuernos de la cima será proclamado Rey de la Montaña.» | Falso. Quien pasa entre ellos recibe un rayo. | 9 |
+| 17 | «Varios reyes de la Montaña están enterrados en unas cuevas llenas de trampas y de muertos que caminan. A la tumba se entra por una puerta mágica y otras secretas.» | Cierto. Es la Tumba de los Señores del Polvo. | 5 |
+| 18 | «Unos gigantes de bronce guardan el camino a la cima. A quien los ataca lo expulsan con rayos mágicos y nunca podrá ser rey.» | En parte. Los gigantes existen y examinan a quien sube por la Escalera del Rey; lo de los rayos es falso. | 9 |
+| 19 | «Casi todos los que viven en la Montaña comen hongos que les vende una tribu de hobgoblins. Dicen que los cultivan sus esclavos micónidos.» | Cierto. Es la XIII Legión de Kangg. | 5 |
+| 20 | «Existe una vara que devuelve la cordura a quien la ha perdido.» | Cierto. Es la Vara de Lapislázuli, que solo funciona con su piedra. | 7 |
+:::
 
-14. Las cámaras funerarias de los reyes de la Montaña se pueden encontrar descendiendo, en los niveles inferiores. Varios niveles por debajo de las alcantarillas incluso. Tras unas escaleras que descienden. (Falso)
+::page-break
 
-15. Uno de los niveles de cavernas de la montaña está habitado por varias tribus de goblins que luchan entre sí. (Verdadero)
+::: striped span
+## Infortunios del camino
 
-16. “Aquel que se sitúe entre las astas de la cima será investido como rey de la misma” (Falso)
+| 1d10 | Infortunio |
+|:--:|:--|
+| 1 | **Cuervos.** Una bandada sigue al grupo durante todo el día, de árbol en árbol, graznando de vez en cuando. Quien pueda entenderlos descubre que no hablan con los PJ, sino entre ellos: esperan comer pronto. Las cercanías de la Montaña están llenas de criaturas hostiles y, si no son unas, serán otras las que acaben con los viajeros. |
+| 2 | **Los bandidos de Tom el Tuerto.** Una banda de salteadores, poco hábiles con las armas, tiende una trampa: un caballo atado a un poste para atraer a los viajeros y, junto a él, un hoyo lleno de estacas cubierto de maleza (1d4 de daño, la mitad con una salvación de destreza). Unos esperan subidos a los árboles y otros disparan desde lejos. Si la cosa se tuerce, los de tierra huyen entre los árboles, por donde no se los puede seguir a caballo, hasta escondrijos cavados en el suelo, y los de arriba bajan por una cuerda e intentan escapar con alguna montura. Tom es un viejo borracho, mellado y despiadado. Harlan, el alguacil de Piedrainerte, paga un lingote de plata de 4 onzas por su cabeza. |
+| 3 | **Provisiones podridas.** La humedad pudre la mitad de las raciones que quedan. Hay que racionar, cazar o volver atrás. |
+| 4 | **Los falsos veteranos.** Un grupo de aventureros maltrechos vuelve, en apariencia, de la Montaña, y responde a las preguntas con evasivas. En realidad bebieron agua de una charca y unas fiebres los obligaron a dar media vuelta antes de llegar a Piedrainerte. Para darse importancia cuentan que un dragón los atacó en una gran cámara cerca de la entrada. Una prueba de sabiduría (nivel de desafío 2) descubre que mienten. Son humanos de nivel 1 y no buscan pelea. |
+| 5 | **La manada de Tizón.** 1d4 + 1 huargos siguen al grupo; se los ve entre los árboles. Atacan de noche, varias veces, y no se retiran hasta que muere su jefe, Tizón, un gran huargo negro que observa desde lejos: hay que abrirse paso hasta él. Tizón habla la lengua de los huargos y la de los goblins. Quien pueda entenderse con él puede comprarle el paso una vez, entregándole toda la comida y algún caballo de carga, y a cambio de comida le cuenta un rumor verdadero de la tabla. |
+| 6 | **Aldemar de Varn.** Un caballero de la región, orgulloso y diestro con la espada, adelanta a los PJ camino de la Montaña, que pretende tomar para sí, con tantos hombres de armas como PJ. Si los PJ cuentan a qué van, intentará convencerlos de que lo dejen; si no, les cerrará el paso e intentará herirlos para que se vuelvan. Nunca lucha a muerte. Con el gancho 2 de la introducción (_La profecía_), es el rival al que el señor de los PJ quiere adelantar. Si sobrevive, puede volver a cruzarse con ellos en la Montaña. |
+| 7 | **Gente de la Montaña.** Un pequeño grupo que vive en la Montaña va a la ciudad a por provisiones. No busca problemas y se hace pasar por peregrinos, con capuchas y capas. El DJ tira 1d6. Con 1–3, son 1d4 + 2 hobgoblins de la XIII Legión de Kangg que van a comprar carbón y madera, al mando de Narkag, el hijo de su jefe. Con 4–6, son Nari y Nori, los hermanos del herrero enano Nain, que van a buscar metal. Ambos grupos son del [nivel 5](./nivel-05.md). |
+| 8 | **Caballos perdidos.** Si los personajes viajan a caballo, uno de ellos (el DJ puede elegirlo al azar) no los ató bien, y escapan durante la noche llevándose buena parte del equipo mundano. Volver a la ciudad supone tirar dos veces más en esta tabla, y seguir a pie hasta Piedrainerte duplica los días que faltan. |
+| 9 | **Los esclavistas.** 1d6 + 3 orcos llevan a varios humanos famélicos para venderlos. No van atentos y se los oye de lejos, cantando y gruñendo. Son de una tribu cercana y de la Montaña solo saben leyendas; si se los interroga con dureza, contestan lo que creen que los PJ quieren oír. Los cautivos son campesinos de un reino cercano que hablan mal la lengua común y no saben luchar; si los liberan, seguirán al grupo para servirle. Con el gancho 6 de la introducción (_Los cautivos_), dos de ellos son de la aldea asaltada y vieron a los hombres lagarto llevarse al resto hacia la Montaña. |
+| 10 | **Los predicadores.** 1d4 + 1 clérigos de un dios guerrero recorren la región predicando. Son muy insistentes: librarse de ellos por las buenas exige una prueba de carisma (nivel de desafío 5), y enfadarlos no es buena idea. Es el dios al que servía el hermano Tobin antes de convertirse (véase [Piedrainerte](./piedrainerte.md)). Si los PJ mencionan al clérigo del pueblo o lo describen, lo reconocen como el inquisidor que traicionó su fe, y lo que hagan después depende del DJ. |
+:::
 
-17. Varios reyes de la Montaña fueron enterrados en unas cuevas llenas de trampas y no muertos. El acceso a la tumba está protegido por puertas mágicas y oculto tras puertas secretas (Verdadero) 
+## Personajes del camino
 
-18. Unos gigantes de bronce custodian el acceso a la cima. Aquel que los ataque será expulsado por rayos mágicos de la misma y no podrá convertirse en rey. (Falso)
+::: monster
+**Bandidos** (humanos de nivel 1, disposición mal/caos), uno por PJ más 1d4
+**PG** 5 · **CA** 12 [7] · **Movimiento** 9 metros
+**Armas** arco corto (1d6), espada corta (1d6)
+:::
 
-19. La mayoría de los habitantes de la Montaña se alimentan de hongos que vende una tribu de hobgoblins. Se dice que sus esclavos micónidos los cultivan para ellos (Verdadero)
+::: monster
+**Tom el Tuerto** (guerrero humano de nivel 3, disposición mal/caos)
+**PG** 16 · **CA** 13 [6] · **Movimiento** 9 metros · **Bonificador al ataque** +3
+**Armas** espada corta (1d6), arco corto (1d6)
+**Capacidades** especialización en la espada corta (+1 al ataque y al daño)
+**Equipo** cuero tachonado, una bolsa con 3d10 mo, una botella de licor
+:::
 
-20. Existe una vara que devuelve la cordura a la gente. (Verdadero)
+::: monster
+**Huargos** (nivel 4, disposición neutral/mal)
+**PG** 20 · **CA** 14 [5] · **Movimiento** 15 metros
+**Ataque** mordisco (2d4)
+**Capacidades** derribo (con un mordisco que acierta, la víctima cae al suelo salvo que supere una salvación de destreza, y pierde la iniciativa del asalto siguiente), olfato, rastrear, visión en la oscuridad
+**Tizón** igual, con 32 PG; habla huargo y goblin
+:::
 
-## Infortunios del camino (haz una tirada por cada día de viaje hasta llegar)
+::: monster
+**Aldemar de Varn** (caballero humano de nivel 3, disposición ley/neutral)
+**PG** 16 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Atributos destacados** carisma 15
+**Armas** espada larga (1d8), lanza de caballería
+**Capacidades** montura de cuna, equitación, inspirar (sus hombres suman +1 al ataque), envalentonar
+**Equipo** cota de malla larga, escudo, caballo de guerra, 2d6 × 10 mo
+:::
 
-1. Nada, es vuestro día de suerte. Tan solo unos cuervos negros observan vuestro discurrir por los alrededores graznando ocasionalmente. Si se posee algún método de hablar o entender a los pajarracos, no dialogan con los pjs, se regodean pensando que dentro de poco tendrán alimento fresco. Las cercanías de la montaña están habitadas por muchas criaturas implacables y hostiles y, aseguran, si no son unos, serán otros los que acaben con los pjs.
+::: monster
+**Hombres de armas** (humanos de nivel 1, disposición ley/neutral)
+**PG** 5 · **CA** 15 [4] · **Movimiento** 9 metros
+**Armas** espada larga (1d8), lanza
+:::
 
-2. Un pequeño grupo de roñosos bandidos asaltadores de caminos. No son muy hábiles con las armas pero intentan engañar al grupo con una trampa. Algunos esperan encaramados a los árboles desde donde pretenden atravesar con sus flechas al grupo. El resto atacan desde lo lejos también con flechas. Para atraer su atención, dejan un caballo atado a un poste. Cerca de él hay un hoyo lleno de estacas cubierto con maleza. Si quien se acerca lo hace sin precauciones puede ser presa de estos “predadores”. En caso de que la cosa se tuerza los que están en el suelo huyen por entre los árboles (no se les puede seguir a caballo) a pequeños escondrijos cavados en el suelo en las cercanías dando tiempo a sus compinches de lo alto a desenrollar una cuerda y escapar quizás con alguna montura de algún incauto. Su líder es Tom el tuerto, un viejo borracho mellado y tan maloliente como despiadado.
+::: monster
+**Hobgoblins** (nivel 1, disposición mal/ley)
+**PG** 6 · **CA** 15 [4] · **Movimiento** 9 metros
+**Armas** por arma: espada larga (1d8) o lanza
+**Capacidades** visión en la oscuridad
+:::
 
-3. Toda la comida se ha podrido por culpa de algo en mal estado (seguramente las lembas)
+::: monster
+**Orcos** (nivel 1, disposición mal/ley)
+**PG** 5 · **CA** 13 [6] · **Movimiento** 9 metros
+**Armas** por arma: hacha de batalla (1d8) o lanza
+**Capacidades** sensibilidad a la luz, visión en la oscuridad
+:::
 
-4. Un grupo de aventureros herido regresa “aparentemente” de la montaña. Viajan muy maltrechos. Responden con evasivas. En realidad comieron algo en mal estado y una gastroenteritis les trae de vuelta. No llegaron ni a la base de la montaña pero cuentan, para aparentar y mintiendo, que entraron y les atacó un dragón en una gran cámara cercana a la entrada. Consiguieron huir y ponerse a salvo. Se puede detectar que mienten superando una tirada adecuada.
-
-5. Un grupo de bestias (lobos bestiales o corruptos preferiblemente) comienza a seguir al grupo acechándolo. Se les puede ver entre los árboles. Atacarán varias veces al grupo, pero hasta que no se acabe con su líder, un gran lobo negro llamado Sombra, el resto no se retirará. Atacarán durante la noche saltando desde los árboles y en manada. El líder observará desde lejos, por lo que habrá que abrirse paso hasta él. Estos lobos hablan y se les puede evitar una vez, entregándoles toda la comida y algún caballo de carga; el truco no funcionará una segunda vez. Sombra es un lobo inteligente y puede hablar el idioma común, conoce algunos de los secretos de la Montaña y los moradores que residen en ella y a veces cruzan su territorio.
-
-6. Un grupo de nobles sobrepasa al grupo, viaja hacia la montaña para tomar posesión de la misma. Están encabezados por un petulante, pero hábil con la espada, Godofredo. Un caballero local y sus hombres de armas (en un número similar al del grupo). En caso de que el grupo les cuente sus intenciones intentaran que abandonen su misión. En caso contrario les cerrarán el paso e intentarán herir para que se marchen. En ningún caso lucharán hasta la muerte.
-
-7. Un grupo de habitantes de la Montaña; regresa a la ciudad para comprar provisiones. No buscan problemas y se hacen pasar por simples peregrinos. Tira un d4 para determinar el nivel de origen; 1: nivel 1, 2: nivel 3, 3: nivel 4, 4: nivel 5.
-
-8. Los personajes pueden haber elegido ir hasta la montaña a caballo. Eso haría que tarden los dos días que se indican. Es ese caso, uno de los personajes (decide el pj al azar si quieres sembrar la discordia) olvidó  atar con fuerza a los caballos y escapan durante la noche, llevándose una gran parte de equipo mundano. Regresar a la ciudad supone tirar dos veces más en ésta tabla. Hacer todo el viaje a pie supone 4 días de viaje.
-
-9. Un grupo de orcos lleva a varios humanos famélicos para venderlos como esclavos. No van muy atentos al camino y pueden ser oídos a distancia cantando y gruñendo. En realidad son de una tribu cercana y no saben casi nada de la Montaña Soberana excepto leyendas y habladurías. Si son presionados en un interrogatorio, intentarán contestar aquello que quieran oír los personajes. Los humanos son un pesado grupo de esclavos que pertenecían ya a un esclavista desde hace meses. No saben que hacer una vez liberados y seguirán al grupo para servirles y ayudarles en pago a su liberación. No sirven para combatir ni saben blandir armas. Eran campesinos de un reino cercano y hablan mal y entienden peor la lengua común.
-
-10. Un grupo de sacerdotes en misión evangelizadora. Son muy insistentes y evitar su charla de buenos modos es una prueba de carisma/social difícil. Tampoco es conveniente enfadarlos. Estos monjes saben artes marciales.
+::: monster
+**Clérigos** (clérigos humanos de nivel 2, disposición ley/neutral)
+**PG** 9 · **CA** 14 [5] · **Movimiento** 9 metros · **Bonificador al ataque** +1
+**Armas** maza pesada (1d8)
+**Conjuros por día** nivel 0: 4 · 1.º: 2
+**Conjuros habituales** _Conocer alineamiento_, _Luz_, _Primeros auxilios_, _Purificar comida y agua_; _Bendición_, _Curar heridas ligeras_
+**Capacidades** ahuyentar muertos vivientes
+**Equipo** cota de malla corta, símbolo sagrado
+:::

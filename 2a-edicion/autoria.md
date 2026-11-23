@@ -30,7 +30,7 @@ Los cambios de esta edición son de dos tipos. Unos son de forma: el tono, la re
 
 ### Introducción
 
-La leyenda de la Montaña sigue siendo la misma, contada con un tono más sobrio. Lo que cambia es todo lo que viene después. La introducción original presentaba el lugar y dejaba al director de juego a solas con nueve niveles escritos por manos distintas; ahora intenta darle una visión de conjunto antes de empezar. Reúne en una sola cronología lo que cada nivel cuenta del pasado de la Montaña, de modo que los reyes, los magos y las ruinas que aparecen dispersos por el libro encajen en una misma historia. Propone motivos concretos para que los personajes acudan a ella, sacados del propio material de los niveles. Y explica cómo cambia la vida en la Montaña mientras los personajes descansan, por qué no se puede llegar a la cima sin atravesarla (una protección que antes era arbitraria y ahora tiene causas que se pueden entender, y que sirve para descubrir que la leyenda dice la verdad) y qué significa, al final del camino, proclamarse Rey de la Montaña.
+La leyenda de la Montaña sigue siendo la misma, contada con un tono más sobrio. Lo que cambia es todo lo que viene después. La introducción original presentaba el lugar y dejaba al director de juego a solas con nueve niveles escritos por manos distintas; ahora intenta darle una visión de conjunto antes de empezar. Reúne en una sola cronología lo que cada nivel cuenta del pasado de la Montaña, de modo que los reyes, los magos y las ruinas que aparecen dispersos por el libro encajen en una misma historia. Propone motivos concretos para que los personajes acudan a ella, sacados del propio material de los niveles. Describe también el reino que gobernaban los Reyes, con sus legiones, su corte y sus dioses, que estaban repartidos por los niveles sin que ninguno los presentara, y da ejemplos para llevar la Montaña a otros mundos de campaña. Y explica cómo cambia la vida en la Montaña mientras los personajes descansan, por qué no se puede llegar a la cima sin atravesarla (una protección que antes era arbitraria y ahora tiene causas que se pueden entender, y que sirve para descubrir que la leyenda dice la verdad) y qué significa, al final del camino, proclamarse Rey de la Montaña.
 
 ### Piedrainerte
 
@@ -38,24 +38,36 @@ El pueblo tenía una maldición cuyo origen no terminaba de estar claro, y varia
 
 También se ha buscado que el pueblo resulte más creíble como lugar. Lo que antes era pura magia, como la imposibilidad de construir más allá de los hitos, tiene ahora una explicación física que se deduce del propio paisaje. Además, los niveles de sus habitantes se han rebajado: en la primera edición el pueblo tenía un mago de nivel 16 y un ladrón de nivel 12, más poderosos que casi todo lo que espera en la cima.
 
-Por último, se han cambiado los nombres de casi todos sus habitantes. Muchos de los originales escondían un chiste o un guiño, y desentonaban con el tono de esta edición; los nuevos son nombres al uso de los mundos de fantasía clásicos. Quien conozca la primera edición puede usar esta tabla para orientarse:
+Por último, se han cambiado los nombres de casi todos sus habitantes. Muchos de los originales escondían un chiste o un guiño, y desentonaban con el tono de esta edición; los nuevos son nombres al uso de los mundos de fantasía clásicos. Quien conozca la primera edición puede orientarse con la tabla de nombres del final.
+
+### El camino hasta la Montaña
+
+El viaje tiene ahora dos tramos, hasta Piedrainerte y por la turbera hasta la Montaña, cada uno con sus propios peligros. Los rumores se han cotejado con los niveles, y los que eran solo un chiste apuntan ahora a lugares reales de la Montaña. Varios infortunios enlazan con los ganchos de la introducción y con Piedrainerte.
+
+## Nombres cambiados
+
+Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tabla recoge los que se han cambiado, capítulo a capítulo.
 
 ::: striped
 | Primera edición | Esta edición |
 |:--|:--|
-| Fistandanfi | Feldric |
-| hermano Tom | hermano Tobin |
-| Hernest | Harlan |
-| Hemin Guay | Hemric Vale |
-| Kipi y Kape | Kellan y Korin |
-| Edgar Kunning | Edric Kell |
-| Arcenas | Arvel |
-| Filint | Fargrim |
-| Eyvilin | Eldrin |
-| Oculuck | Ozrakhul |
-| los Pitete | los Pell |
-| Julay | Jessa |
-| Freddy | Fenn |
+| **Piedrainerte** | |
+| [Fistandanfi]{.sub} | Feldric |
+| [hermano Tom]{.sub} | hermano Tobin |
+| [Hernest]{.sub} | Harlan |
+| [Hemin Guay]{.sub} | Hemric Vale |
+| [Kipi y Kape]{.sub} | Kellan y Korin |
+| [Edgar Kunning]{.sub} | Edric Kell |
+| [Arcenas]{.sub} | Arvel |
+| [Filint]{.sub} | Fargrim |
+| [Eyvilin]{.sub} | Eldrin |
+| [Oculuck]{.sub} | Ozrakhul |
+| [los Pitete]{.sub} | los Pell |
+| [Julay]{.sub} | Jessa |
+| [Freddy]{.sub} | Fenn |
+| **El camino hasta la Montaña** | |
+| [Sombra]{.sub} | Tizón |
+| [Godofredo]{.sub} | Aldemar de Varn |
 :::
 
-_Esta lista se irá completando a medida que avance la revisión del resto de capítulos._
+_Estas secciones se irán completando a medida que avance la revisión del resto de capítulos._

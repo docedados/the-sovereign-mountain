@@ -21,7 +21,7 @@ Una última advertencia para quienes piensen adentrarse en ella: la mayoría de 
 La Montaña Soberana es una megamazmorra (_megadungeon_ en inglés): un complejo de niveles conectados entre sí que los personajes pueden explorar en el orden que prefieran. El libro se organiza de la siguiente manera:
 
 * **Piedrainerte**: el pueblo más cercano a la Montaña, levantado sobre una pequeña loma de tierra firme en medio de una turbera. Allí los personajes pueden prepararse antes de la expedición y volver entre incursiones para curarse, vender lo que hayan encontrado, fundir sus monedas en lingotes (el pueblo no acepta moneda) y enterarse de rumores. Conviene que el DJ conozca la maldición de las seis casas antes de que algún personaje intente instalarse allí.
-* **El camino hasta la Montaña**: el viaje de un par de días desde los asentamientos cercanos, con rumores que los personajes pueden haber oído y percances que pueden sufrir por el camino.
+* **El camino hasta la Montaña**: el viaje hasta Piedrainerte y, desde allí, a través de la turbera hasta la Montaña, con rumores que los personajes pueden haber oído y percances que pueden sufrir por el camino.
 * **El exterior de la Montaña**: la gran explanada al pie de la Montaña, con la entrada principal al nivel 1, un acceso oculto a las alcantarillas del nivel 2 y el cementerio de aventureros.
 * **Niveles 1 a 9**: el interior de la Montaña, desde sus salas más accesibles hasta la cima.
 
@@ -62,6 +62,8 @@ Imaginamos que aquí todos somos adultos y que no hace falta comentarlo, pero po
 
 Esta sección reúne lo que los distintos niveles cuentan del pasado de la Montaña. Es información para el DJ: los personajes solo conocen la leyenda.
 
+Azur, Ludovico, Kramaghar y el Hechicero aparecen en la tabla por orden de nivel, no de época: nadie recuerda bien cuál vino antes. El DJ puede ordenarlos como prefiera.
+
 ::: striped span
 | Época | Qué ocurrió | Qué queda hoy | Dónde |
 |:--|:--|:--|:--|
@@ -74,7 +76,55 @@ Esta sección reúne lo que los distintos niveles cuentan del pasado de la Monta
 | El interregno | Hace décadas que la Montaña no tiene rey. Las regiones vecinas se han independizado y las legiones se han disgregado: el centurión Norens se llevó a la XIII Legión de Kangg a las cuevas de los micónidos, y la cima está dividida entre los Leales y las Barracas. | La situación actual. | Todos |
 :::
 
-El texto original no fija el orden entre Azur, Ludovico, Kramaghar y el Hechicero, que en la tabla aparecen en orden de nivel. El DJ puede ordenarlos como prefiera.
+## El reino de la Montaña
+
+Los Reyes no gobernaban solo una montaña, sino un reino, y sus restos están repartidos por todos los niveles. Conviene que el DJ los conozca: explican quién manda hoy en cada parte de la Montaña y qué esperan todos de un nuevo Rey.
+
+### Las legiones
+
+El poder de los Reyes descansaba en sus legiones, numeradas, que mantenían sometidas las tierras vecinas y aseguraban sus tributos, pagados sobre todo en comida (nivel 5). Algunas eran de una sola raza, como la XIII, de hobgoblins. La Primera Legión era la Guardia de la Montaña, acuartelada en las Barracas de la cima y mandada por el Gran Mariscal, que llevaba como emblema de su rango una gran espada vorpal. Los mariscales de las demás legiones acudían allí a recibir las órdenes del Rey. Los estandartes que guardan los hobgoblins del nivel 5 recuerdan las guerras contra los orcos rebeldes de las montañas y los humanos rebeldes del sur.
+
+Cuando el Rey Sin Rostro desapareció, el Gran Mariscal trató de mantener el orden a la espera de su regreso. En una reunión de mariscales, el de la X Legión de Baor, un orco, lo acusó de querer usurpar el trono, y la discusión terminó con la muerte del Gran Mariscal. Desde entonces varios caudillos se han proclamado Gran Mariscal con la espada en la mano. El de ahora es el goblin Nadaris, que manda en las Barracas sobre orcos, goblins, hobgoblins y gnolls, y desconfía tanto de la magia que decapita a cualquier mago o clérigo que se le cruce (nivel 9). Otras legiones se disgregaron: el centurión Norens se llevó a la XIII Legión de Kangg, de hobgoblins, a las cuevas de los micónidos, donde hoy controla el comercio de hongos con ayuda de los ogros de Oglub (nivel 5).
+
+### La corte y las órdenes
+
+* **El senescal**: el cargo es hereditario y su sede es el Gran Almacén de la cima, que fue el centro de abastecimiento de toda la Montaña y donde aún se comercia. El actual senescal, lord Iacob, es un mago semielfo que tiene a su servicio a los Monos Voladores (nivel 9).
+* **Los Leales**: descendientes de los servidores del Rey, y algunos elfos y enanos que lo sirvieron en persona. Viven agrupados en torno al Templo del Sol y esperan su regreso (nivel 9).
+* **La Orden de los Héroes**: orden de paladines fundada hace siglos por uno de los Reyes. Sobrevivió incluso a Reyes que no compartían sus fines gracias a sus antiguos privilegios. Hoy solo quedan lord Radden y tres paladines, que protegen a los Leales (nivel 9).
+* **Las Torres de la Hechicería**: dos torres gemelas que fueron una universidad de magia. En una de ellas el archimago Simplicissimus mantiene la escuela (nivel 9).
+* **Los Monos Voladores**: un pacto antiguo les permite atravesar la tormenta que rodea la cima; son los únicos que pueden hacerlo (nivel 9).
+* **Los enanos**: excavaron el Gran Pasaje entre los niveles 1 y 5 para que las carretas comerciaran con el exterior, a cambio de una moneda de plata (nivel 4), y uno de ellos, Ludovico, llegó a reinar (nivel 8).
+
+### Los dioses
+
+El libro no usa ningún panteón conocido. Estos son los dioses que aparecen en la Montaña:
+
+* **Lux**, señor del sol, al que está dedicado el Templo del Sol de los Leales (nivel 9).
+* **Kangg**, dios de la guerra de los hobgoblins, con templo y chamán propios en el nivel 5.
+* **Bargulis**, dios del comercio. Se dice que habita en un sarcófago que impide alzar un arma con violencia mientras suena su música; gracias a él, el mercado semanal del nivel 5 es un lugar de tregua.
+* **Shamarakan**, el dragón dormido al que adoran como dios los hombres lagarto (nivel 3), y **Hunker**, otro dragón al que adoran los trogloditas de la cima (nivel 9).
+
+### Más allá de la Montaña
+
+Las regiones vecinas, que antes pagaban tributo, son hoy independientes y prefieren olvidar la Montaña. El libro no les da nombre: el DJ puede situarlas en su propio mundo. Las comunidades más cercanas aparecen en _El camino hasta la Montaña_, y en Piedrainerte vive el último guardián de la Orden de los Magos Carmesíes, que encerró hace siglos al demonio que pesa sobre el pueblo.
+
+## La Montaña en otros mundos
+
+La Montaña no pertenece a ningún mundo de campaña. Basta con una cordillera remota en la frontera de tierras civilizadas, y con que el reino de los Reyes sea lo bastante antiguo para que nadie recuerde bien su historia. Sus dioses y órdenes pueden quedarse como están o cambiarse por los equivalentes del mundo del DJ. 
+
+Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas: son las que dan sentido a lo que significa ser Rey. La tabla da algunos ejemplos.
+
+::: striped span
+| En este libro | Papel | Reinos Olvidados | Greyhawk | Dragonlance |
+|:--|:--|:--|:--|:--|
+| La Montaña | Cordillera remota en una frontera | El Espinazo del Mundo | Las montañas Cristalinas | Las montañas Khalkist |
+| Lux | Dios del sol | Lathander | Pelor | Paladine |
+| Kangg | Dios de la guerra de los hobgoblins | Maglubiyet | Maglubiyet | Sargonnas |
+| Bargulis | Dios del comercio | Waukeen | Zilchus | Shinare |
+| El antiguo dios de Tobin | Dios beligerante con inquisidores | Tyr | Pholtus | Kiri-Jolith |
+| El dios del templo de Piedrainerte | Dios bondadoso y compasivo | Ilmater | Rao | Mishakal |
+| Orden de los Magos Carmesíes | Orden de magos guardianes | Orden Vigilante de Magos y Protectores | Círculo de los Ocho | Túnicas Rojas de las Órdenes de la Alta Hechicería |
+:::
 
 ## La Montaña entre incursiones
 
@@ -112,6 +162,16 @@ La leyenda basta para atraer a muchos aventureros, pero conviene dar a los perso
 | 7 | **La llave del rey enano.** En el cementerio de aventureros, al pie de la Montaña, hay enterrada una llave de hierro negro de fabricación enana. Un enano viejo sabe que abre la cripta de Ludovico, antiguo Rey de la Montaña, y busca socios para saquearla. | Exterior y nivel 8 |
 | 8 | **Expediciones rivales.** Varias compañías de aventureros han partido hacia la Montaña esta misma temporada. Los personajes viajan con una de ellas, la persiguen para cobrar una deuda o han sido contratados para adelantarse a todas. | Cualquier nivel |
 :::
+
+## Dónde empezar
+
+La aventura puede empezar en tres sitios. Cuanto más lejos de la Montaña, más tiempo hay para presentar la región antes de entrar.
+
+* **Lejos de la Montaña**: en una ciudad o una aldea de la región, donde los personajes reciben el encargo. Recorren todo _El camino hasta la Montaña_, con sus rumores y sus infortunios. Es la mejor opción para una campaña nueva, y la que mejor encaja con los ganchos de un patrón de fuera: la profecía, la vara de la cordura, los desaparecidos y las expediciones rivales.
+* **En Piedrainerte**: los personajes llegan al pueblo al final del primer tramo, que se resume en unas frases. Cada uno conoce un rumor del camino, y en la taberna de Fenn pueden oír más. Encaja con los ganchos que se reciben en el pueblo, como la reliquia perdida, y deja al DJ presentar desde el principio la base a la que volverán entre incursiones.
+* **Al pie de la Montaña**: la partida empieza en la explanada, ante la entrada del nivel 1, y Piedrainerte aparece cuando los personajes necesiten descansar. Conviene a un grupo que viene de otra aventura o a una sesión que quiera entrar en la Montaña cuanto antes. La llave del rey enano, en el cementerio de aventureros, es un buen comienzo.
+
+Si los personajes vienen de una campaña anterior, lo más sencillo es unir su historia a uno de los ganchos: un antiguo patrón que financia la expedición, un enemigo que huye hacia la Montaña o una deuda que cobrar a otra compañía.
 
 ## El final de la campaña
 
