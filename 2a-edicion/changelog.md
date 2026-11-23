@@ -19,3 +19,7 @@
 - El camino hasta la Montaña
 
   El viaje se divide en dos tramos, hasta Piedrainerte y desde el pueblo hasta la Montaña por la turbera, con una tabla propia de peligros. Los infortunios del primer tramo ocurren con un 1 o un 2 en 1d6 por día. La tabla de rumores indica qué hay de cierto en cada uno y en qué nivel, y se han sustituido los rumores absurdos por otros sacados de los niveles. Los infortunios tienen fichas de _Castles & Crusades_ y varios se enlazan con los ganchos de la introducción y con Piedrainerte; el lobo Sombra pasa a llamarse Tizón y Godofredo, Aldemar de Varn.
+
+- El exterior de la Montaña
+
+  Se ha reescrito el capítulo casi por completo, con el triple de extensión, y tiene ahora una apertura para los jugadores. La tabla de habitantes que salen de la Montaña indica quiénes son y por dónde salen, de modo que observarlos revela las salidas ocultas de los niveles 3 y 8. Se ha completado la maldición del cementerio, que estaba incompleta, y todas las tiradas son de _Castles & Crusades_. La nota sobre los vientos mágicos remite a _Sin atajos a la cima_, en la introducción. Se han añadido el puesto de guardia en ruinas de los desfiladeros, el ambiente de la explanada, lo que hacen los habitantes que salen al ver a los PJ y dos encuentros opcionales: la compañía de Aldemar de Varn y el enano Durgan, que busca la llave de Ludovico.

@@ -21,7 +21,7 @@ Uno de los cuatro senderos que salen de Piedrainerte cruza la turbera hacia la M
 En este tramo no se tira en la tabla de infortunios, sino una vez en la tabla «La turbera».
 
 ::: striped span-2-right
-#### La turbera
+##### Tabla 8: La turbera
 
 | 1d6 | Peligro |
 |:--:|:--|
@@ -40,7 +40,7 @@ Antes de partir, cada PJ tira 1d20 en la tabla de rumores: es lo que ha oído en
 Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 
 ::: striped span
-## Rumores sobre la Montaña
+##### Tabla 9: Rumores sobre la Montaña
 
 | 1d20 | Rumor | Verdad | Nivel |
 |:--:|:--|:--|:--:|
@@ -69,7 +69,7 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 ::page-break
 
 ::: striped span
-## Infortunios del camino
+##### Tabla 10: Infortunios del camino
 
 | 1d10 | Infortunio |
 |:--:|:--|

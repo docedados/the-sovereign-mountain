@@ -39,6 +39,8 @@ Hay otra cosa que los forasteros no tardan en descubrir: más allá de los hitos
 La verdad sobre las seis casas se explica más abajo, en la descripción de Ozrakhul.
 
 ::: striped span-2
+##### Tabla 7: Edificios de Piedrainerte
+
 | Mapa | Edificio                       | Quién vive o lo regenta                |
 |:----:|:-------------------------------|:---------------------------------------|
 |  1   | Templo                         | Hermano Tobin                          |
@@ -107,6 +109,8 @@ Es un clérigo bondadoso y tan ingenuo que sus vecinos, unos con cariño y otros
 
 **Secreto.** Antes de convertirse fue inquisidor de otro dios, más beligerante, y mandó a la hoguera a muchos fieles de su fe actual. Muchos familiares de aquellos ajusticiados quieren su cabeza. Tras su conversión aceptó como penitencia instalarse en Piedrainerte y fundar una misión, y en ello sigue.
 
+**Sus perseguidores.** Unos predicadores de su antiguo dios recorren la región (véase el infortunio 10 de [El camino hasta la Montaña](./camino.md)). Si los PJ les hablan del clérigo del pueblo, lo reconocen, y pueden presentarse en Piedrainerte en busca del inquisidor que traicionó su fe.
+
 ::: monster
 **Hermano Tobin** (clérigo humano de nivel 4, disposición bien/ley)
 **PG** 18 · **CA** 10 [9] · **Movimiento** 9 metros · **Bonificador al ataque** +2
@@ -125,6 +129,8 @@ Es un clérigo bondadoso y tan ingenuo que sus vecinos, unos con cariño y otros
 Es el alguacil de Piedrainerte, un hombre hosco con una cojera muy visible, al que acompaña siempre un búho hembra de pésimo carácter. Vive detrás de la casa de justicia, en la casa (c), y trata especialmente mal a los forasteros: los invita a pasar la noche en sus tiendas, fuera de los hitos, y les recuerda que allí él no tiene jurisdicción y pueden hacer lo que quieran. Dentro del pueblo es el brazo armado de la ley: se ocupa de las trifulcas y las peleas de poca monta, y mantiene a los presos hasta que se los llevan a la ciudad o quedan libres.
 
 Cuenta a todo el mundo que se quedó cojo en los niveles superiores de la Montaña. Pocos se atreven a contradecirle, y más de uno ha pasado la noche en el calabozo por intentarlo. Harlan no debe lealtad a nadie salvo a su superior, el juez Hemric Vale, con quien comparte casa.
+
+**Tom el Tuerto.** Harlan conoce bien a la banda de salteadores de Tom el Tuerto, que asalta a quienes van o vienen de la Montaña (véase el infortunio 2 de [El camino hasta la Montaña](./camino.md)), y paga un lingote de plata de 4 onzas por su cabeza.
 
 **Secreto.** Su cojera es fruto de un accidente estúpido. Nunca ha puesto un pie en la Montaña, aunque conoce bien los caminos que llevan hasta ella.
 
@@ -201,6 +207,8 @@ Lleva más de doce años en el pueblo. Llegó poco después que el hermano Tobin
 
 Es también el vecino más apreciado, porque es el único capaz de hacer la moneda del pueblo: funde los metales en su fragua, los separa de sus impurezas y de otros metales, y obtiene lingotes de oro, plata y cobre puros. Es extremadamente honrado y no cobra por su trabajo, porque el pueblo le da lo que necesita y le entrega la materia prima que Hemric recauda como impuesto.
 
+**El enano viejo.** Unos días antes de que lleguen los PJ pasó por la herrería Durgan, un enano viejo que preguntaba por el cementerio de aventureros y por las cerraduras enanas, y pagó bien por que le afilaran un pico. Fargrim se lo cuenta a los PJ si sale el tema. Si el DJ usa el gancho 7 de la introducción (_La llave del rey enano_), Durgan sigue en el pueblo buscando socios y Fargrim puede presentárselo. Si no, se ha adelantado y está cavando en el cementerio (véase [El exterior de la Montaña](./exterior.md)).
+
 Si un forastero intenta llevarse algo por la fuerza, por buen luchador que sea, Fargrim no hace nada por impedirlo: sabe que el pueblo saldrá en su defensa.
 
 ::: monster
@@ -209,7 +217,7 @@ Si un forastero intenta llevarse algo por la fuerza, por buen luchador que sea, 
 **Atributos principales** fuerza y constitución
 **Atributos destacados** fuerza 16, constitución 15
 **Armas** martillo de guerra, con especialización: +1 al ataque y al daño
-**Capacidades** de su raza: visión en la oscuridad, resistencia a la magia arcana, al miedo y al veneno, conocimiento de la piedra, sentido de la profundidad, enemistad (goblins y orcos: +1 al ataque), defensa contra gigantes y ogros (+4 a la CA), animosidad hacia los elfos (−2 a las pruebas de carisma con ellos)
+**Capacidades** de su raza: visión profunda, resistencia a la magia arcana, al miedo y al veneno, conocimiento de la piedra, sentido de la profundidad, enemistad (goblins y orcos: +1 al ataque), defensa contra gigantes y ogros (+4 a la CA), animosidad hacia los elfos (−2 a las pruebas de carisma con ellos)
 **Equipo** mandil de cuero y herramientas de la fragua; en un rincón de la herrería, una cota de malla larga (CA 15 [4]) y un escudo
 :::
 
@@ -255,6 +263,6 @@ Lo que sí puede hacer, incluso con el sello entero, es hablar en sueños. Quien
 
 ## Familias
 
-Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas.
+Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas. En su taberna corren los rumores: quien invite a una ronda oye uno por noche (véase la tabla de rumores de [El camino hasta la Montaña](./camino.md)).
 
 Para estos vecinos no hacen falta fichas propias. Los Pell, Jessa y el resto de la gente del pueblo usan las estadísticas de un humano corriente del _Monsters & Treasure_ (nivel 1, PG 5, CA 12 [7], ataque con arma); los Etnam, las de un mediano (nivel 1, PG 5, CA 16 [3], movimiento 6 metros). Los dos Farrow son guerreros humanos de nivel 3 (PG 16, CA 15 [4] con cota de malla larga, ataque +3, espada larga con especialización: +1 al ataque y al daño), y Fenn es un pícaro humano de nivel 2 (PG 7, CA 12 [7] con armadura de cuero, ataque +1, daga; capacidades de pícaro y ataque por la espalda).

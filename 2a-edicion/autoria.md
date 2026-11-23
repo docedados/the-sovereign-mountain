@@ -7,6 +7,8 @@ La primera edición la coordinó Bester, que firmó su prefacio en 2015. En juli
 La introducción se publicó sin firma.
 
 ::: striped span-2-right
+##### Tabla 1: Autores de la primera edición
+
 | Capítulo | Autor |
 |:--|:--|
 | Prefacio | Bester |
@@ -44,11 +46,17 @@ Por último, se han cambiado los nombres de casi todos sus habitantes. Muchos de
 
 El viaje tiene ahora dos tramos, hasta Piedrainerte y por la turbera hasta la Montaña, cada uno con sus propios peligros. Los rumores se han cotejado con los niveles, y los que eran solo un chiste apuntan ahora a lugares reales de la Montaña. Varios infortunios enlazan con los ganchos de la introducción y con Piedrainerte.
 
+### El exterior de la Montaña
+
+El capítulo se ha reescrito casi por completo y triplica su extensión; de la primera edición se conservan los lugares y los objetos, no el texto. Era poco más que una lista de entradas. Ahora los desfiladeros guardan las ruinas de un puesto de las legiones del Rey, el frío de la explanada anuncia lo que ocurre en la cima, y vigilarla sirve para algo: los hombres lagarto y los relojeros salen por accesos ocultos, y seguirlos revela nuevas entradas. Hay además dos encuentros opcionales que recogen hilos anteriores, la compañía de Aldemar de Varn y el enano que busca la llave de Ludovico, con indicaciones para usarlos según lo que haya pasado en la partida. La maldición del cementerio, cuyo texto había quedado incompleto, tiene ahora reglas claras.
+
 ## Nombres cambiados
 
 Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tabla recoge los que se han cambiado, capítulo a capítulo.
 
-::: striped
+::: striped keep-together
+##### Tabla 2: Nombres cambiados
+
 | Primera edición | Esta edición |
 |:--|:--|
 | **Piedrainerte** | |

@@ -11,7 +11,9 @@ Los Goblins están bastante abiertos a negociar y hacer tratos con los personaje
 
 ## Conexiones con otros niveles
 
-::: striped
+::: striped keep-together
+##### Tabla 12: Conexiones del nivel 1
+
 | Sala | Conexión |
 |:--:|:--|
 | 0 | Lleva al [exterior de la Montaña](./exterior.md) |

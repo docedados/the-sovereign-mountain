@@ -22,7 +22,7 @@ La Montaña Soberana es una megamazmorra (_megadungeon_ en inglés): un complejo
 
 * **Piedrainerte**: el pueblo más cercano a la Montaña, levantado sobre una pequeña loma de tierra firme en medio de una turbera. Allí los personajes pueden prepararse antes de la expedición y volver entre incursiones para curarse, vender lo que hayan encontrado, fundir sus monedas en lingotes (el pueblo no acepta moneda) y enterarse de rumores. Conviene que el DJ conozca la maldición de las seis casas antes de que algún personaje intente instalarse allí.
 * **El camino hasta la Montaña**: el viaje hasta Piedrainerte y, desde allí, a través de la turbera hasta la Montaña, con rumores que los personajes pueden haber oído y percances que pueden sufrir por el camino.
-* **El exterior de la Montaña**: la gran explanada al pie de la Montaña, con la entrada principal al nivel 1, un acceso oculto a las alcantarillas del nivel 2 y el cementerio de aventureros.
+* **El exterior de la Montaña**: la gran explanada al pie de la Montaña, con la entrada principal al nivel 1, un acceso a las alcantarillas del nivel 2, el cementerio de aventureros y la forma de descubrir otras entradas observando a quienes salen de la Montaña.
 * **Niveles 1 a 9**: el interior de la Montaña, desde sus salas más accesibles hasta la cima.
 
 Los niveles no forman una secuencia lineal. Cada uno incluye una sección de conexiones que indica qué salas comunican con otros niveles. El Pozo del nivel 5 es un cruce de caminos por el que pasan muchos de los habitantes de la Montaña, y la cima solo es accesible desde los ascensores del nivel 8.
@@ -33,7 +33,9 @@ Cada capítulo de nivel empieza con la historia del nivel y sus habitantes, sigu
 
 La campaña está pensada para empezar con personajes de nivel 1 a 3 y acompañarlos durante muchas sesiones. El número de cada nivel de la Montaña indica dónde está, no lo peligroso que es, y nada impide a un grupo meterse donde no debe. Como orientación:
 
-::: striped
+::: striped keep-together
+##### Tabla 3: Nivel de los personajes por zonas
+
 | Peligro | Zonas | Nivel de los PJ |
 |:--|:--|:--:|
 | Bajo | el camino, el exterior y los niveles 1 y 2 | 1 a 3 |
@@ -65,6 +67,8 @@ Esta sección reúne lo que los distintos niveles cuentan del pasado de la Monta
 Azur, Ludovico, Kramaghar y el Hechicero aparecen en la tabla por orden de nivel, no de época: nadie recuerda bien cuál vino antes. El DJ puede ordenarlos como prefiera.
 
 ::: striped span
+##### Tabla 4: Historia de la Montaña
+
 | Época | Qué ocurrió | Qué queda hoy | Dónde |
 |:--|:--|:--|:--|
 | Los primeros Reyes | Desde tiempo inmemorial, sucesivos Reyes de la Montaña gobiernan desde la cima las tierras de alrededor, con legiones a su servicio y tributos de las regiones vecinas. Uno de ellos funda la Orden de los Héroes. | La tumba de cinco reyes, los Señores del Polvo; el castillo de la Orden; los dos arcos que narran cómo llegó al poder y cómo murió cada rey. | Niveles 5 y 9 |
@@ -115,6 +119,8 @@ La Montaña no pertenece a ningún mundo de campaña. Basta con una cordillera r
 Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas: son las que dan sentido a lo que significa ser Rey. La tabla da algunos ejemplos.
 
 ::: striped span
+##### Tabla 5: La Montaña en otros mundos
+
 | En este libro | Papel | Reinos Olvidados | Greyhawk | Dragonlance |
 |:--|:--|:--|:--|:--|
 | La Montaña | Cordillera remota en una frontera | El Espinazo del Mundo | Las montañas Cristalinas | Las montañas Khalkist |
@@ -151,6 +157,8 @@ La única forma de subir es por dentro, hasta los ascensores del nivel 8 y la Es
 La leyenda basta para atraer a muchos aventureros, pero conviene dar a los personajes un motivo más concreto para ir a la Montaña. El DJ puede elegir uno de estos ganchos o tirar 1d8. Varios de ellos pueden recibirse en Piedrainerte.
 
 ::: striped span
+##### Tabla 6: Ganchos
+
 | 1d8 | Gancho | Lleva a |
 |:--:|:--|:--|
 | 1 | **Las riquezas de la Montaña.** Los personajes han oído hablar de los tesoros que esconde y la codicia les basta. Cada uno conoce un rumor (véase _El camino hasta la Montaña_). | Cualquier nivel |
