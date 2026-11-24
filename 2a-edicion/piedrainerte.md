@@ -39,7 +39,7 @@ Hay otra cosa que los forasteros no tardan en descubrir: más allá de los hitos
 La verdad sobre las seis casas se explica más abajo, en la descripción de Ozrakhul.
 
 ::: striped span-2
-##### Tabla 7: Edificios de Piedrainerte
+: Edificios de Piedrainerte {#tbl:edificios}
 
 | Mapa | Edificio                       | Quién vive o lo regenta                |
 |:----:|:-------------------------------|:---------------------------------------|
@@ -263,6 +263,6 @@ Lo que sí puede hacer, incluso con el sello entero, es hablar en sueños. Quien
 
 ## Familias
 
-Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas. En su taberna corren los rumores: quien invite a una ronda oye uno por noche (véase la tabla de rumores de [El camino hasta la Montaña](./camino.md)).
+Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas. En su taberna corren los rumores: quien invite a una ronda oye uno por noche (véase la @tbl:rumores).
 
 Para estos vecinos no hacen falta fichas propias. Los Pell, Jessa y el resto de la gente del pueblo usan las estadísticas de un humano corriente del _Monsters & Treasure_ (nivel 1, PG 5, CA 12 [7], ataque con arma); los Etnam, las de un mediano (nivel 1, PG 5, CA 16 [3], movimiento 6 metros). Los dos Farrow son guerreros humanos de nivel 3 (PG 16, CA 15 [4] con cota de malla larga, ataque +3, espada larga con especialización: +1 al ataque y al daño), y Fenn es un pícaro humano de nivel 2 (PG 7, CA 12 [7] con armadura de cuero, ataque +1, daga; capacidades de pícaro y ataque por la espalda).

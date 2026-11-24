@@ -7,7 +7,7 @@ La primera edición la coordinó Bester, que firmó su prefacio en 2015. En juli
 La introducción se publicó sin firma.
 
 ::: striped span-2-right
-##### Tabla 1: Autores de la primera edición
+: Autores de la primera edición {#tbl:autores}
 
 | Capítulo | Autor |
 |:--|:--|
@@ -55,7 +55,7 @@ El capítulo se ha reescrito casi por completo y triplica su extensión; de la p
 Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tabla recoge los que se han cambiado, capítulo a capítulo.
 
 ::: striped keep-together
-##### Tabla 2: Nombres cambiados
+: Nombres cambiados {#tbl:nombres}
 
 | Primera edición | Esta edición |
 |:--|:--|

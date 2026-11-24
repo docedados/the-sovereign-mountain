@@ -21,7 +21,7 @@ Desde aquí no hay otra forma de subir que por dentro: la tormenta de la cima y 
 Los habitantes de la Montaña salen con frecuencia. Por cada cuatro horas que los PJ pasen vigilando la explanada, con 1–2 en 1d6 ven salir a alguien. El DJ tira 1d4:
 
 ::: striped span
-##### Tabla 11: Quién sale de la Montaña
+: Quién sale de la Montaña {#tbl:quien-sale}
 
 | 1d4 | Quién sale | Qué hacen si ven a los PJ |
 |:--:|:--|:--|
@@ -43,7 +43,7 @@ A un lado de la explanada, quienes tuvieron tiempo para ello han enterrado o cub
 
 ## La piedra de las inscripciones
 
-Cerca del cementerio hay una gran piedra en la que muchos de los que estuvieron aquí dejaron escrito su paso, en varias lenguas. Un PJ que dedique una hora a leerla y supere una prueba de inteligencia (nivel de desafío 2) obtiene un rumor al azar de la tabla de [El camino hasta la Montaña](./camino.md). Cada PJ puede intentarlo una vez.
+Cerca del cementerio hay una gran piedra en la que muchos de los que estuvieron aquí dejaron escrito su paso, en varias lenguas. Un PJ que dedique una hora a leerla y supere una prueba de inteligencia (nivel de desafío 2) obtiene un rumor al azar de la @tbl:rumores. Cada PJ puede intentarlo una vez.
 
 ## Otros visitantes
 

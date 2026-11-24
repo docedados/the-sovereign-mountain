@@ -12,16 +12,16 @@ Si la aventura empieza en Piedrainerte o al pie de la Montaña, el DJ se salta l
 
 Los caminos son antiguos y la maleza los cubre en parte, pero se pueden recorrer a pie o a caballo. El trayecto dura dos días a caballo y cuatro a pie, por tierras salvajes que solo cruzan quienes van o vienen de la Montaña y quienes viven de asaltarlos. Hay huellas de humanoides, de animales y de criaturas que nadie sabría nombrar.
 
-Por cada día de viaje, a la ida o a la vuelta, el DJ tira 1d6. Con un 1 o un 2 ocurre un infortunio: tira 1d10 en la tabla de infortunios del camino. Si sale uno que ya ha ocurrido, vuelve a tirar.
+Por cada día de viaje, a la ida o a la vuelta, el DJ tira 1d6. Con un 1 o un 2 ocurre un infortunio: tira 1d10 en la @tbl:infortunios. Si sale uno que ya ha ocurrido, vuelve a tirar.
 
 ### De Piedrainerte a la Montaña
 
 Uno de los cuatro senderos que salen de Piedrainerte cruza la turbera hacia la Montaña. Fuera de él, el suelo no aguanta el peso de un hombre, y la niebla que se levanta al amanecer y al atardecer lo borra con facilidad. Los caballos pueden seguirlo, pero no salir de él. Saliendo al alba, se llega al pie de la Montaña al caer la tarde, después de atravesar los desfiladeros que llevan a su explanada (véase [El exterior de la Montaña](./exterior.md)).
 
-En este tramo no se tira en la tabla de infortunios, sino una vez en la tabla «La turbera».
+En este tramo no se tira en la @tbl:infortunios, sino una vez en la @tbl:turbera.
 
 ::: striped span-2-right
-##### Tabla 8: La turbera
+: La turbera {#tbl:turbera}
 
 | 1d6 | Peligro |
 |:--:|:--|
@@ -35,12 +35,12 @@ En este tramo no se tira en la tabla de infortunios, sino una vez en la tabla «
 
 ### Rumores
 
-Antes de partir, cada PJ tira 1d20 en la tabla de rumores: es lo que ha oído en alguna posada del camino. Algunos son útiles; otros son supersticiones o verdades a medias. En Piedrainerte se pueden oír más: quien invite a una ronda en la taberna de Fenn obtiene uno por noche, y la piedra de las inscripciones, junto al cementerio de aventureros, guarda otros (véase [El exterior de la Montaña](./exterior.md)).
+Antes de partir, cada PJ tira 1d20 en la @tbl:rumores: es lo que ha oído en alguna posada del camino. Algunos son útiles; otros son supersticiones o verdades a medias. En Piedrainerte se pueden oír más: quien invite a una ronda en la taberna de Fenn obtiene uno por noche, y la piedra de las inscripciones, junto al cementerio de aventureros, guarda otros (véase [El exterior de la Montaña](./exterior.md)).
 
 Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 
 ::: striped span
-##### Tabla 9: Rumores sobre la Montaña
+: Rumores sobre la Montaña {#tbl:rumores}
 
 | 1d20 | Rumor | Verdad | Nivel |
 |:--:|:--|:--|:--:|
@@ -69,7 +69,7 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 ::page-break
 
 ::: striped span
-##### Tabla 10: Infortunios del camino
+: Infortunios del camino {#tbl:infortunios}
 
 | 1d10 | Infortunio |
 |:--:|:--|

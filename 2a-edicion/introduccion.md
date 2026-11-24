@@ -34,7 +34,7 @@ Cada capítulo de nivel empieza con la historia del nivel y sus habitantes, sigu
 La campaña está pensada para empezar con personajes de nivel 1 a 3 y acompañarlos durante muchas sesiones. El número de cada nivel de la Montaña indica dónde está, no lo peligroso que es, y nada impide a un grupo meterse donde no debe. Como orientación:
 
 ::: striped keep-together
-##### Tabla 3: Nivel de los personajes por zonas
+: Nivel de los personajes por zonas {#tbl:zonas}
 
 | Peligro | Zonas | Nivel de los PJ |
 |:--|:--|:--:|
@@ -64,10 +64,10 @@ Imaginamos que aquí todos somos adultos y que no hace falta comentarlo, pero po
 
 Esta sección reúne lo que los distintos niveles cuentan del pasado de la Montaña. Es información para el DJ: los personajes solo conocen la leyenda.
 
-Azur, Ludovico, Kramaghar y el Hechicero aparecen en la tabla por orden de nivel, no de época: nadie recuerda bien cuál vino antes. El DJ puede ordenarlos como prefiera.
+Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, no de época: nadie recuerda bien cuál vino antes. El DJ puede ordenarlos como prefiera.
 
 ::: striped span
-##### Tabla 4: Historia de la Montaña
+: Historia de la Montaña {#tbl:historia}
 
 | Época | Qué ocurrió | Qué queda hoy | Dónde |
 |:--|:--|:--|:--|
@@ -116,10 +116,10 @@ Las regiones vecinas, que antes pagaban tributo, son hoy independientes y prefie
 
 La Montaña no pertenece a ningún mundo de campaña. Basta con una cordillera remota en la frontera de tierras civilizadas, y con que el reino de los Reyes sea lo bastante antiguo para que nadie recuerde bien su historia. Sus dioses y órdenes pueden quedarse como están o cambiarse por los equivalentes del mundo del DJ. 
 
-Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas: son las que dan sentido a lo que significa ser Rey. La tabla da algunos ejemplos.
+Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas: son las que dan sentido a lo que significa ser Rey. La @tbl:otros-mundos da algunos ejemplos.
 
 ::: striped span
-##### Tabla 5: La Montaña en otros mundos
+: La Montaña en otros mundos {#tbl:otros-mundos}
 
 | En este libro | Papel | Reinos Olvidados | Greyhawk | Dragonlance |
 |:--|:--|:--|:--|:--|
@@ -157,7 +157,7 @@ La única forma de subir es por dentro, hasta los ascensores del nivel 8 y la Es
 La leyenda basta para atraer a muchos aventureros, pero conviene dar a los personajes un motivo más concreto para ir a la Montaña. El DJ puede elegir uno de estos ganchos o tirar 1d8. Varios de ellos pueden recibirse en Piedrainerte.
 
 ::: striped span
-##### Tabla 6: Ganchos
+: Ganchos {#tbl:ganchos}
 
 | 1d8 | Gancho | Lleva a |
 |:--:|:--|:--|

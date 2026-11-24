@@ -1,3 +1,9 @@
+::: {#contents}
+:::
+
+::: {#tables}
+:::
+
 # La Montaña Soberana; un megadungeon ¿genérico?
 
 ## Prefacio a la primera edición
