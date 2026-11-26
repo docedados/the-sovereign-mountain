@@ -23,3 +23,7 @@
 - El exterior de la Montaña
 
   Se ha reescrito el capítulo casi por completo, con el triple de extensión, y tiene ahora una apertura para los jugadores. La tabla de habitantes que salen de la Montaña indica quiénes son y por dónde salen, de modo que observarlos revela las salidas ocultas de los niveles 3 y 8. Se ha completado la maldición del cementerio, que estaba incompleta, y todas las tiradas son de _Castles & Crusades_. La nota sobre los vientos mágicos remite a _Sin atajos a la cima_, en la introducción. Se han añadido el puesto de guardia en ruinas de los desfiladeros, el ambiente de la explanada, lo que hacen los habitantes que salen al ver a los PJ y dos encuentros opcionales: la compañía de Aldemar de Varn y el enano Durgan, que busca la llave de Ludovico.
+
+- Nivel 1
+
+  Nuevo título: _La guardia goblin y la puerta de plata_. Las tres facciones goblin dejan de ser corrientes filosóficas y pasan a ser los restos de la cohorte que guardaba la puerta: los del Trono, los Sin Nombre y los Siervos de la Máquina. Se cambian varios nombres y se retiran la marmota y los rasgos cómicos del rey y del bibliotecario. La Gran Máquina sostiene la puerta de plata y la fuente del jardín. Las tiradas son de _Castles & Crusades_ y el nivel tiene fichas de sus habitantes.

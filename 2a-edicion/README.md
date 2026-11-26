@@ -7,7 +7,7 @@
  * [Piedrainerte](./piedrainerte.md), por Sergio Somalo "Tremandur"
  * [El camino hasta la Montaña](./camino.md), por Bester
  * [El exterior de la Montaña](./exterior.md), por Bester
- * [Nivel 1: Filosofías enfrentadas](./nivel-01.md), por Rodrigo García Carmona
+ * [Nivel 1: La guardia goblin y la puerta de plata](./nivel-01.md), por Rodrigo García Carmona
  * [Nivel 2: Sucios, sucios, sucios](./nivel-02.md), por Jacobo Peña
  * [Nivel 3: El Dragón](./nivel-03.md), por José Manuel Palacios
  * [Nivel 4: Aire Irisado](./nivel-04.md), por Erekíbeon

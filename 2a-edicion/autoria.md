@@ -50,11 +50,15 @@ El viaje tiene ahora dos tramos, hasta Piedrainerte y por la turbera hasta la Mo
 
 El capítulo se ha reescrito casi por completo y triplica su extensión; de la primera edición se conservan los lugares y los objetos, no el texto. Era poco más que una lista de entradas. Ahora los desfiladeros guardan las ruinas de un puesto de las legiones del Rey, el frío de la explanada anuncia lo que ocurre en la cima, y vigilarla sirve para algo: los hombres lagarto y los relojeros salen por accesos ocultos, y seguirlos revela nuevas entradas. Hay además dos encuentros opcionales que recogen hilos anteriores, la compañía de Aldemar de Varn y el enano que busca la llave de Ludovico, con indicaciones para usarlos según lo que haya pasado en la partida. La maldición del cementerio, cuyo texto había quedado incompleto, tiene ahora reglas claras.
 
+### Nivel 1
+
+El nivel ya estaba muy completo, y su texto se ha conservado casi entero. Lo principal ha sido aterrizar sus componentes en la alta fantasía clásica. Las tres facciones goblin se definían por corrientes filosóficas (realistas, egalitarios y deterministas), algo que chocaba mucho con mis jugadores. Ahora son los restos de la cohorte que guardaba la puerta principal, partida en tres cuando desapareció el último Rey: los del Trono, los Sin Nombre y los Siervos de la Máquina. Cada una conserva sus costumbres y su objeto, pero ahora tienen un origen dentro de la historia de la Montaña. Por el mismo motivo se han retirado los guiños a la cultura popular, como la marmota o el bibliotecario con monóculo y sombrero de copa, y la Gran Máquina mantiene ahora abierta la puerta de plata, de modo que detenerla tiene consecuencias.
+
 ## Nombres cambiados
 
 Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tabla recoge los que se han cambiado, capítulo a capítulo.
 
-::: striped keep-together
+::: striped span-2-right
 : Nombres cambiados {#tbl:nombres}
 
 | Primera edición | Esta edición |
@@ -76,6 +80,17 @@ Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tab
 | **El camino hasta la Montaña** | |
 | [Sombra]{.sub} | Tizón |
 | [Godofredo]{.sub} | Aldemar de Varn |
+| **Nivel 1** | |
+| [Realistas]{.sub} | los del Trono |
+| [Egalitarios]{.sub} | los Sin Nombre |
+| [Deterministas]{.sub} | los Siervos de la Máquina |
+| [Hermenegildo XXXIII y sus hijos Hermenegildo, Leovigilda y Teodosio]{.sub} | Ghazrik III y sus hijos Ghazrik, Ushra y Vosk |
+| [Leovigilda]{.sub} | Ushra |
+| [Bob]{.sub} | el Marcador |
+| [Uberratte]{.sub} | Ezrin |
+| [Piedra Filosofal]{.sub} | Piedra Negra |
+| [Vestiduras del Rey]{.sub} | manto de mando |
+| [sala de la marmota]{.sub} | sala del reloj de arena |
 :::
 
 _Estas secciones se irán completando a medida que avance la revisión del resto de capítulos._
