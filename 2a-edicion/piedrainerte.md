@@ -24,7 +24,7 @@ En Piedrainerte se ven monedas, pero solo entre forasteros. Los piedrainerteños
 
 En el pueblo se cuenta que la costumbre viene de un comerciante huraño que llegó a controlar todos los negocios y fijaba el valor de las monedas a su antojo. Lo cierto es que, tras un intento de estafa de un forastero, un juez decidió que solo se aceptaría metal puro. Hubo otra razón, relacionada con unas monedas embrujadas y con Feldric, pero el pueblo la ha olvidado y el viejo no está en condiciones de recordarla.
 
-Quien quiera comprar algo o pagar un servicio tiene que fundir antes sus monedas, porque en el pueblo no se hace trueque ni se cambia moneda. Se encarga el herrero, que no cobra por ello: su trabajo se paga con el impuesto que el pueblo recauda de vez en cuando. Cada PJ decide cuántas monedas funde, y el DJ determina cuánta impureza contienen y cuánto metal puro recibe a cambio.
+Quien quiera comprar algo o pagar un servicio tiene que fundir antes sus monedas, porque en el pueblo no se hace trueque ni se cambia moneda. Se encarga el herrero, que no cobra por ello porque su trabajo ya se paga con el impuesto que el pueblo recauda de vez en cuando. Cada PJ decide cuántas monedas funde, y el DJ determina cuánta impureza contienen y cuánto metal puro recibe a cambio.
 
 ## Las seis casas
 
@@ -34,7 +34,7 @@ Todos saben lo que ocurre si se rompe. Basta con que alguien haga hogar en una d
 
 Por eso el alguacil es especialmente seco con los forasteros, y todo el pueblo invita a los aventureros que quieren quedarse, cuando la fonda está llena, a acampar fuera de los hitos. Nadie vive en las seis casas sin el permiso expreso del pueblo.
 
-Hay otra cosa que los forasteros no tardan en descubrir: más allá de los hitos no se puede construir. La loma, asentada sobre roca sólida, tiene el espacio justo para el pueblo, sus arboledas y su matorral, y los hitos marcan dónde termina la roca. Fuera, la turbera no sostiene unos cimientos; las casas se hunden, la madera se pudre con la humedad y la piedra se agrieta con las heladas. Por eso el pueblo no puede crecer. Muchos forasteros lo atribuyen también a la maldición, y los piedrainerteños no se molestan en corregirlos.
+Los forasteros no tardan en descubrir, además, que más allá de los hitos no se puede construir. La loma, asentada sobre roca sólida, tiene el espacio justo para el pueblo, sus arboledas y su matorral, y los hitos marcan dónde termina la roca. Fuera, la turbera no sostiene unos cimientos; las casas se hunden, la madera se pudre con la humedad y la piedra se agrieta con las heladas. Por eso el pueblo no puede crecer. Muchos forasteros lo atribuyen también a la maldición, y los piedrainerteños no se molestan en corregirlos.
 
 La verdad sobre las seis casas se explica más abajo, en la descripción de Ozrakhul.
 
@@ -87,7 +87,7 @@ Sus costumbres son invariables. Al amanecer sale de su casa (d), se planta con p
 
 **Secreto.** Feldric es el último guardián de la Orden de los Magos Carmesíes. Sostiene con su propia mente el sello que mantiene encerrado a Ozrakhul bajo las seis casas, y la unión con el sello la lleva colgada al cuello: una presea de plata que nunca se quita. Sostenerlo le ha ido consumiendo la cabeza; de ahí sus despistes. Custodia además el Códice Rojo, guardado en la torre-biblioteca, que contiene lo necesario para deshacer el encierro del demonio.
 
-Cuando alguien hace hogar en una de las seis casas, el sello se debilita, la unión se suelta y Feldric recupera de golpe la lucidez y todo su poder. Pasa la noche conteniendo al demonio, que intenta llegar hasta el Códice, y al amanecer el sello vuelve a cerrarse y el viejo vuelve a ser el de siempre. Su paseo de cada anochecer alrededor de las seis casas es lo único que queda de su vigilancia consciente: él mismo no sabría explicar por qué lo hace.
+Cuando alguien hace hogar en una de las seis casas, el sello se debilita, la unión se suelta y Feldric recupera de golpe la lucidez y todo su poder. Pasa la noche conteniendo al demonio, que intenta llegar hasta el Códice, y al amanecer el sello vuelve a cerrarse y el viejo vuelve a ser el de siempre. Su paseo de cada anochecer alrededor de las seis casas es lo único que queda de su vigilancia consciente, aunque él mismo no sabría explicar por qué lo hace.
 
 ::: monster
 **Feldric** (mago humano de nivel 7, disposición ley/bien)
@@ -185,7 +185,7 @@ Desde entonces dan techo, comida y bebida a los forasteros y a los vecinos que l
 
 ### Arvel
 
-Es un hombrecillo menudo y delgado que vive en una casa pequeña (e) no lejos del almacén que regenta, La Carreta Rota. Fue ladrón a sueldo y ha colgado las ganzúas. Es honesto a su manera: valora los trabajos y tasa los objetos con justicia, y si se equivoca es por falta de información, nunca por mala fe. Tiene además un código: no mata a nadie.
+Es un hombrecillo menudo y delgado que vive en una casa pequeña (e) no lejos del almacén que regenta, La Carreta Rota. Fue ladrón a sueldo y ha colgado las ganzúas. Es honesto a su manera y nunca mata a nadie. Valora los trabajos y tasa los objetos con justicia; si se equivoca es por falta de información, nunca por mala fe.
 
 En su almacén todo tiene un precio justo. Compra a su valor real y vende con un recargo de entre el 1 % y el 5 %. No pretende enriquecerse; ya tiene suficiente, y el almacén es su forma de vida.
 
@@ -209,7 +209,7 @@ Es también el vecino más apreciado, porque es el único capaz de hacer la mone
 
 **El enano viejo.** Unos días antes de que lleguen los PJ pasó por la herrería Durgan, un enano viejo que preguntaba por el cementerio de aventureros y por las cerraduras enanas, y pagó bien por que le afilaran un pico. Fargrim se lo cuenta a los PJ si sale el tema. Si el DJ usa el gancho 7 de la introducción (_La llave del rey enano_), Durgan sigue en el pueblo buscando socios y Fargrim puede presentárselo. Si no, se ha adelantado y está cavando en el cementerio (véase [El exterior de la Montaña](./exterior.md)).
 
-Si un forastero intenta llevarse algo por la fuerza, por buen luchador que sea, Fargrim no hace nada por impedirlo: sabe que el pueblo saldrá en su defensa.
+Si un forastero intenta llevarse algo por la fuerza, por buen luchador que sea, Fargrim no hace nada por impedirlo, porque sabe que el pueblo saldrá en su defensa.
 
 ::: monster
 **Fargrim** (guerrero enano de nivel 3, disposición ley/bien)
@@ -243,7 +243,7 @@ Es un elfo muy bien vestido que casi siempre habla en élfico, y su orgullo le i
 
 Ninguno de los vecinos de Piedrainerte lo ha visto nunca, y casi ninguno conoce su nombre.
 
-Hace siglos, la Orden de los Magos Carmesíes se enfrentó a un demonio al que no pudo destruir. Lo encerró por la fuerza en el cuerpo de un hombre, un cuerpo que desde entonces no envejece ni se corrompe, y lo enterró en una cámara excavada en la roca de la loma. Sobre la tumba levantó una casa, y alrededor otras cinco, cada una sobre una de las piedras del sello. Para protegerlas no puso guardias, sino una norma: esas casas no se habitan. El sello solo resiste mientras nadie haga hogar encima, y la maldición que todo el pueblo teme no es más que lo que ocurre cuando alguien lo hace.
+Hace siglos, la Orden de los Magos Carmesíes se enfrentó a un demonio al que no pudo destruir. Lo encerró por la fuerza en el cuerpo de un hombre, un cuerpo que desde entonces no envejece ni se corrompe, y lo enterró en una cámara excavada en la roca de la loma. Sobre la tumba levantó una casa, y alrededor otras cinco, cada una sobre una de las piedras del sello. Para protegerlas dictó una sola norma, que nadie las habitara. El sello solo resiste mientras nadie haga hogar encima, y la maldición que todo el pueblo teme no es más que lo que ocurre cuando alguien lo hace.
 
 Ozrakhul no puede salir. Cuando el sello se debilita, empuja desde dentro durante una noche e intenta llegar hasta el Códice Rojo; antes de que Feldric vuelva a cerrarlo, se lleva las almas de los habitantes de una casa. Al amanecer solo quedan los cuerpos y el hollín.
 
@@ -263,6 +263,6 @@ Lo que sí puede hacer, incluso con el sello entero, es hablar en sueños. Quien
 
 ## Familias
 
-Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j): un antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas. En su taberna corren los rumores: quien invite a una ronda oye uno por noche (véase la @tbl:rumores).
+Además de estos personajes, en las casas (a), (b), (g), (h) y (j) viven antiguos aventureros que se establecieron en el pueblo, algunos con familias enteras. En (a) viven los Etnam, una familia de medianos tranquila y pacífica. En (b) viven los Farrow, una familia formada por dos guerreros que volvieron de la Montaña y decidieron quedarse. En (g) viven los Pell, que tienen pleitos de tierras con los Farrow. En (h) vive Jessa, una mujer callada que trabaja de camarera en la taberna. La taberna la lleva Fenn, que vive en (j), antiguo ratero de ciudad que ha entendido que vive mejor como tabernero que como robabolsas. En su taberna corren los rumores: quien invite a una ronda oye uno por noche (véase la @tbl:rumores).
 
 Para estos vecinos no hacen falta fichas propias. Los Pell, Jessa y el resto de la gente del pueblo usan las estadísticas de un humano corriente del _Monsters & Treasure_ (nivel 1, PG 5, CA 12 [7], ataque con arma); los Etnam, las de un mediano (nivel 1, PG 5, CA 16 [3], movimiento 6 metros). Los dos Farrow son guerreros humanos de nivel 3 (PG 16, CA 15 [4] con cota de malla larga, ataque +3, espada larga con especialización: +1 al ataque y al daño), y Fenn es un pícaro humano de nivel 2 (PG 7, CA 12 [7] con armadura de cuero, ataque +1, daga; capacidades de pícaro y ataque por la espalda).

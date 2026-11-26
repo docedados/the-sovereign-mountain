@@ -2,7 +2,7 @@
 
 ## La leyenda de la Montaña
 
-La Montaña Soberana domina una vasta extensión de tierras. Es una mole agreste y afilada cuya cumbre permanece siempre oculta entre las nubes. Y no es solo su aspecto lo que amenaza: quien fija la vista en ella más de unos instantes siente un miedo abrumador y antinatural.
+La Montaña Soberana domina una vasta extensión de tierras. Es una mole agreste y afilada cuya cumbre permanece siempre oculta entre las nubes. Su aspecto es tan amenazador que quien fija la vista en ella más de unos instantes siente un miedo abrumador y antinatural.
 
 Algunos mapas señalan su ubicación, pero pocos quieren saber nada de ese lugar. Las comunidades y ciudades cercanas viven de espaldas a la Montaña e intentan olvidar que existe. Aun así, la codicia pesa más que el miedo, y en las posadas y los caminos que llevan hasta ella muchos cazadores de tesoros y aventureros hablan de la Montaña sin disimular su interés. Persisten los rumores sobre las riquezas incalculables que se ocultan en su interior.
 
@@ -14,7 +14,7 @@ Hace décadas que la Montaña carece de rey, pero los adivinos murmuran que la e
 
 Entretanto, la Montaña sigue habitada por los vestigios de las civilizaciones que ocuparon sus estancias, y por los fantasmas y las riquezas que muchas otras abandonaron en su huida. En la oscuridad de sus pasajes han encontrado hogar facciones y razas de todo tipo. Es un pequeño universo de seres extraños, niveles laberínticos y pruebas despiadadas que, según dicen, fueron concebidas para proteger la cima y sus tesoros.
 
-Una última advertencia para quienes piensen adentrarse en ella: la mayoría de los que parten hacia la Montaña nunca regresan. Se cuenta que los aventureros que mueren en sus galerías y cavernas sirven de sustento a sus actuales habitantes.
+Quien piense adentrarse en ella debe saber que la mayoría de los que parten hacia la Montaña nunca regresan. Se cuenta que los aventureros que mueren en sus galerías y cavernas sirven de sustento a sus actuales habitantes.
 
 ## Cómo usar esta aventura
 
@@ -64,7 +64,7 @@ Imaginamos que aquí todos somos adultos y que no hace falta comentarlo, pero po
 
 Esta sección reúne lo que los distintos niveles cuentan del pasado de la Montaña. Es información para el DJ: los personajes solo conocen la leyenda.
 
-Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, no de época: nadie recuerda bien cuál vino antes. El DJ puede ordenarlos como prefiera.
+Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, porque nadie recuerda bien cuál de ellos vino antes. El DJ puede ordenarlos como prefiera.
 
 ::: striped span
 : Historia de la Montaña {#tbl:historia}
@@ -82,7 +82,7 @@ Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden 
 
 ## El reino de la Montaña
 
-Los Reyes no gobernaban solo una montaña, sino un reino, y sus restos están repartidos por todos los niveles. Conviene que el DJ los conozca: explican quién manda hoy en cada parte de la Montaña y qué esperan todos de un nuevo Rey.
+Los Reyes gobernaban un reino entero, y sus restos están repartidos por todos los niveles. Conviene que el DJ los conozca, porque explican quién manda hoy en cada parte de la Montaña y qué esperan todos de un nuevo Rey.
 
 ### Las legiones
 
@@ -116,7 +116,7 @@ Las regiones vecinas, que antes pagaban tributo, son hoy independientes y prefie
 
 La Montaña no pertenece a ningún mundo de campaña. Basta con una cordillera remota en la frontera de tierras civilizadas, y con que el reino de los Reyes sea lo bastante antiguo para que nadie recuerde bien su historia. Sus dioses y órdenes pueden quedarse como están o cambiarse por los equivalentes del mundo del DJ. 
 
-Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas: son las que dan sentido a lo que significa ser Rey. La @tbl:otros-mundos da algunos ejemplos.
+Las legiones, la corte de la cima y las órdenes del reino, en cambio, son propias de la Montaña y conviene mantenerlas, porque son las que dan sentido al título de Rey. La @tbl:otros-mundos da algunos ejemplos.
 
 ::: striped span
 : La Montaña en otros mundos {#tbl:otros-mundos}
@@ -146,7 +146,7 @@ La Montaña no se detiene mientras los personajes descansan. Cada vez que vuelva
 
 Tarde o temprano, los jugadores intentarán llegar a la cima sin atravesar la Montaña. No es posible, y conviene que el DJ sepa por qué:
 
-* **Volando o trepando**: como ocurre en muchos picos altos y afilados, la cima vive dentro de un casquete de nubes de tormenta casi permanente. Los vientos que bajan de ella baten la ladera y los rayos caen una y otra vez sobre lo más alto; nada que vuele mantiene el rumbo con ese viento. Trepar tampoco sirve: la pared se vuelve vertical y en la parte alta está siempre helada.
+* **Volando o trepando**: como ocurre en muchos picos altos y afilados, la cima vive dentro de un casquete de nubes de tormenta casi permanente. Los vientos que bajan de ella baten la ladera y los rayos caen una y otra vez sobre lo más alto; nada que vuele mantiene el rumbo con ese viento. Tampoco se puede trepar, porque la pared se vuelve vertical y en la parte alta está siempre helada.
 * **La tormenta tiene quien la guíe**: Aureus, el gigante de las tormentas que vive en la cima, la dirige con la magia de la cima y la vuelve contra quien se acerca.
 * **Con magia**: los ingenios de la cima, las piedras del Laberinto de Piedra que gobiernan el clima, desordenan cualquier conjuro que intente fijar un punto de llegada en la Montaña. Un teletransporte falla, o deja al lanzador aturdido en la explanada del exterior. Es la primera prueba de que la leyenda dice la verdad.
 
@@ -183,7 +183,7 @@ Si los personajes vienen de una campaña anterior, lo más sencillo es unir su h
 
 ## El final de la campaña
 
-Saquear la Montaña no es la única meta posible. La más alta es la que persigue la leyenda: llegar a la cima y proclamarse Rey de la Montaña.
+Además de saquear la Montaña, los personajes pueden aspirar a lo que promete la leyenda: llegar a la cima y proclamarse Rey.
 
 * **El camino**: a la cima solo se llega por los ascensores del nivel 8, que desembocan en la Escalera del Rey. Según la tradición, solo puede subirla quien ha superado las pruebas de las profundidades de la Montaña.
 * **El examen**: dos gigantes de bronce custodian la Escalera y examinan a quien la sube para distinguir al verdadero Rey de un Falso Rey. En el pasado, algunos impostores lograron engañarlos.

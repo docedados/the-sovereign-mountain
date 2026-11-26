@@ -28,11 +28,11 @@ La introducción se publicó sin firma.
 
 ## Qué ha cambiado
 
-Los cambios de esta edición son de dos tipos. Unos son de forma: el tono, la redacción y la manera de nombrar las cosas, que no alteran lo que ocurre en la Montaña. Los otros son de fondo, y son los que se cuentan aquí, capítulo a capítulo.
+Además de los cambios de forma (el tono, la redacción, los nombres), que no alteran lo que ocurre en la Montaña, esta edición tiene cambios de fondo. Son los que se cuentan aquí, capítulo a capítulo.
 
 ### Introducción
 
-La leyenda de la Montaña sigue siendo la misma, contada con un tono más sobrio. Lo que cambia es todo lo que viene después. La introducción original presentaba el lugar y dejaba al director de juego a solas con nueve niveles escritos por manos distintas; ahora intenta darle una visión de conjunto antes de empezar. Reúne en una sola cronología lo que cada nivel cuenta del pasado de la Montaña, de modo que los reyes, los magos y las ruinas que aparecen dispersos por el libro encajen en una misma historia. Propone motivos concretos para que los personajes acudan a ella, sacados del propio material de los niveles. Describe también el reino que gobernaban los Reyes, con sus legiones, su corte y sus dioses, que estaban repartidos por los niveles sin que ninguno los presentara, y da ejemplos para llevar la Montaña a otros mundos de campaña. Y explica cómo cambia la vida en la Montaña mientras los personajes descansan, por qué no se puede llegar a la cima sin atravesarla (una protección que antes era arbitraria y ahora tiene causas que se pueden entender, y que sirve para descubrir que la leyenda dice la verdad) y qué significa, al final del camino, proclamarse Rey de la Montaña.
+La leyenda de la Montaña se cuenta igual, con un tono más sobrio, pero el resto del capítulo es nuevo. La introducción original presentaba el lugar y dejaba al director de juego a solas con nueve niveles escritos por manos distintas; la de esta edición intenta darle una visión de conjunto antes de empezar. Una cronología reúne lo que cada nivel cuenta del pasado de la Montaña, para que los reyes, los magos y las ruinas dispersos por el libro encajen en una misma historia. Los motivos para que los personajes acudan a ella salen del propio material de los niveles. El reino de los Reyes, con sus legiones, su corte y sus dioses, estaba repartido por los niveles sin que ninguno lo presentara; ahora tiene su apartado, con ejemplos para llevar la Montaña a otros mundos de campaña. El capítulo explica además cómo cambia la vida en la Montaña mientras los personajes descansan y qué significa, al final del camino, proclamarse Rey de la Montaña. Por último, cuenta por qué no se puede llegar a la cima sin atravesarla, una protección que antes era arbitraria y que ahora tiene causas comprensibles; descubrirlas sirve para saber que la leyenda dice la verdad.
 
 ### Piedrainerte
 
@@ -48,7 +48,7 @@ El viaje tiene ahora dos tramos, hasta Piedrainerte y por la turbera hasta la Mo
 
 ### El exterior de la Montaña
 
-El capítulo se ha reescrito casi por completo y triplica su extensión; de la primera edición se conservan los lugares y los objetos, no el texto. Era poco más que una lista de entradas. Ahora los desfiladeros guardan las ruinas de un puesto de las legiones del Rey, el frío de la explanada anuncia lo que ocurre en la cima, y vigilarla sirve para algo: los hombres lagarto y los relojeros salen por accesos ocultos, y seguirlos revela nuevas entradas. Hay además dos encuentros opcionales que recogen hilos anteriores, la compañía de Aldemar de Varn y el enano que busca la llave de Ludovico, con indicaciones para usarlos según lo que haya pasado en la partida. La maldición del cementerio, cuyo texto había quedado incompleto, tiene ahora reglas claras.
+El capítulo era poco más que una lista de entradas. Se ha reescrito casi por completo, conservando sus lugares y sus objetos, y triplica su extensión. Los desfiladeros guardan ahora las ruinas de un puesto de las legiones del Rey, y el frío de la explanada anuncia lo que ocurre en la cima. Quien vigile la explanada verá salir a los hombres lagarto y a los relojeros por accesos ocultos, y siguiéndolos encontrará nuevas entradas. Hay además dos encuentros opcionales que recogen hilos anteriores, la compañía de Aldemar de Varn y el enano que busca la llave de Ludovico, con indicaciones para usarlos según lo que haya pasado en la partida. La maldición del cementerio, cuyo texto había quedado incompleto, tiene ahora reglas claras.
 
 ### Nivel 1
 
