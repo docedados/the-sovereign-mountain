@@ -18,7 +18,7 @@ Desde aquí no hay otra forma de subir que por dentro: la tormenta de la cima y 
 
 ### Quién sale de la Montaña
 
-Los habitantes de la Montaña salen con frecuencia. Por cada cuatro horas que los PJ pasen vigilando la explanada, con 1–2 en 1d6 ven salir a alguien. El DJ tira 1d4:
+Los habitantes de la Montaña salen con frecuencia. Por cada cuatro horas que los PJ pasen vigilando la explanada, con 1–2 en 1d6 ven salir a alguien. El DJ tira 1d4 en la @tbl:quien-sale para saber quién es.
 
 ::: striped span
 : Quién sale de la Montaña {#tbl:quien-sale}

@@ -52,11 +52,11 @@ El capítulo era poco más que una lista de entradas. Se ha reescrito casi por c
 
 ### Nivel 1
 
-El nivel ya estaba muy completo, y su texto se ha conservado casi entero. Lo principal ha sido aterrizar sus componentes en la alta fantasía clásica. Las tres facciones goblin se definían por corrientes filosóficas (realistas, egalitarios y deterministas), algo que chocaba mucho con mis jugadores. Ahora son los restos de la cohorte que guardaba la puerta principal, partida en tres cuando desapareció el último Rey: los del Trono, los Sin Nombre y los Siervos de la Máquina. Cada una conserva sus costumbres y su objeto, pero ahora tienen un origen dentro de la historia de la Montaña. Por el mismo motivo se han retirado los guiños a la cultura popular, como la marmota o el bibliotecario con monóculo y sombrero de copa, y la Gran Máquina mantiene ahora abierta la puerta de plata, de modo que detenerla tiene consecuencias.
+El nivel ya estaba muy completo, y su texto se ha conservado casi entero. Lo principal ha sido aterrizar sus componentes en la alta fantasía clásica. Las tres facciones goblin se definían por corrientes filosóficas (realistas, egalitarios y deterministas), algo que chocaba mucho con mis jugadores. Ahora son los restos de la cohorte que guardaba la puerta principal, partida en tres cuando desapareció el último Rey: los del Trono, los Sin Nombre y los Siervos de la Máquina. Cada una conserva sus costumbres y su objeto, pero ahora tienen un origen dentro de la historia de la Montaña. Por el mismo motivo se han retirado los guiños a la cultura popular, como la marmota o el bibliotecario con monóculo y sombrero de copa, y la Gran Máquina mantiene ahora abierta la puerta de plata, de modo que detenerla tiene consecuencias. También se ha querido que el nivel sea más fácil de dirigir: cada facción dice qué quiere de los personajes y qué les ofrece, hay encuentros por los pasillos, y la Piedra Negra, el bucle del reloj de arena y el despertar de los orcos tienen efectos concretos donde antes quedaban a criterio del DJ.
 
 ## Nombres cambiados
 
-Muchos nombres de la primera edición escondían un chiste o un guiño. Esta tabla recoge los que se han cambiado, capítulo a capítulo.
+Muchos nombres de la primera edición escondían un chiste o un guiño. La @tbl:nombres recoge los que se han cambiado, capítulo a capítulo.
 
 ::: striped span-2-right
 : Nombres cambiados {#tbl:nombres}

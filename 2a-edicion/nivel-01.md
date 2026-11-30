@@ -7,6 +7,8 @@ Este nivel de la Montaña Soberana está caracterizado por una constante pugna e
 
 Los goblins están bastante abiertos a negociar y hacer tratos con los personajes, y no atacarán a un grupo de aventureros sin preguntar antes. Al fin y al cabo, este tipo de personas suelen ser útiles para conseguir cierta ventaja (aunque sea temporal) sobre las facciones enemigas.
 
+Un grupo de nivel bajo no puede enfrentarse abiertamente a una facción entera. Cada sala importante está bien guardada y las alarmas reúnen a decenas de goblins en pocos minutos. El nivel está pensado para negociar, engañar y enfrentar a unos goblins con otros.
+
 ::: span-2-right
 ![Mapa del nivel 1](./img/nivel-01.png){#fig:mapa-nivel-1}
 :::
@@ -75,10 +77,41 @@ En alguna parte de la Montaña Soberana (en concreto entre [las posesiones de Ul
 
 ### Los sapos sagrados
 
-A pesar de todas sus diferencias, hay algo que las tres facciones de goblins tienen en común: su respeto por los sapos, el emblema de la cohorte. Todos los goblins consideran a los sapos, en todas sus formas y colores, animales sagrados, y no les dañarán bajo ningún concepto. Tampoco tolerarán que nadie los moleste. Como consecuencia de esto, es habitual ver sapos pululando por todos los recovecos del nivel, campando a sus anchas a sabiendas de que nadie (salvo algún aventurero) les hará daño.
+A pesar de todas sus diferencias, hay algo que las tres facciones de goblins tienen en común: su respeto por los sapos, el emblema de la cohorte. Todos los goblins consideran a los sapos, en todas sus formas y colores, animales sagrados, y no les dañarán bajo ningún concepto. Tampoco tolerarán que nadie los moleste, y se lo advierten a cualquier forastero la primera vez que lo ven, casi siempre en forma de amenaza. Como consecuencia de esto, es habitual ver sapos pululando por todos los recovecos del nivel, campando a sus anchas a sabiendas de que nadie (salvo algún aventurero) les hará daño.
 
-::: span-2-right
-![Territorio de cada facción goblin](./img/nivel-01-facciones.png){#fig:facciones-nivel-1}
+### Tratos con las facciones
+
+Cada facción busca en los personajes algo distinto, y paga a su manera. La @tbl:tratos-goblin resume qué quiere cada una y qué ofrece a cambio.
+
+::: striped span
+: Tratos con las facciones goblin {#tbl:tratos-goblin}
+
+| Facción | Qué quiere de los PJ | Qué ofrece |
+|:--|:--|:--|
+| Los del Trono | Que les ayuden a tomar la Piedra Negra, que creen capaz de curar al rey y a su heredero, y que humillen o maten a los Sin Nombre. | Paso libre por su territorio, comida y agua de su balcón (cuya trampa conocen), y parte del tesoro de los arcones reales (sala 2). |
+| Los Sin Nombre | Prisioneros que «liberar», sobre todo guerreros del Trono, y el fin del manto de mando, que para ellos es una cadena. | Refugio en su territorio y lo que sepan del nivel. La asamblea vota cada trato, y lo cumple. |
+| Los Siervos de la Máquina | El Plan, que está en el [nivel 3](./nivel-03.md); piezas de metal para la Máquina (armas, armaduras, herramientas) y goblins de otras facciones para el sacrificio. | Paso por la sala de la Gran Máquina con un técnico que los guíe. Quien les devuelva el Plan tiene a toda la facción a sus órdenes. |
+:::
+
+Si los personajes hacen un trato con una facción y luego ayudan a otra, la primera los trata como enemigos. Los del Trono intentan capturarlos para que el rey los juzgue, los Sin Nombre para «liberarlos» y los Siervos para ofrecerlos a la Máquina.
+
+Cuando los personajes dan a una facción una ventaja clara, como la muerte de un líder rival, un secreto o la propia Piedra Negra, esa facción controla la sala de la Piedra (el resultado de la @tbl:piedra-negra queda fijo en ella) hasta que las otras dos se alían contra ella, lo que ocurre en 1d4 días.
+
+## Encuentros por los pasillos
+
+Por cada hora que los personajes pasen en los pasillos del nivel, con 1 en 1d6 se cruzan con alguien. El DJ tira 1d6 en la @tbl:encuentros-nivel-1 para saber con quién.
+
+::: striped span-bottom
+: Encuentros por los pasillos del nivel 1 {#tbl:encuentros-nivel-1}
+
+| 1d6 | Encuentro | Qué ocurre |
+|:--:|:--|:--|
+| 1 | Patrulla del Trono | 1d6+2 guardias goblin que exigen saber a quién sirven los personajes. Si la respuesta no es «al rey», quieren llevarlos ante él. |
+| 2 | Hermanos con un prisionero | 2d4 guardias goblin de los Sin Nombre llevan a un guerrero goblin del Trono atado a la sala de conversiones (sala 3). El prisionero suplica ayuda; sus captores invitan a los personajes a asistir. |
+| 3 | Técnicos de los Siervos | 1d4 técnicos y 2 guardias goblin que buscan metal para la Máquina. Quieren las armas y armaduras de los personajes, y las piden con educación antes de intentar robarlas. |
+| 4 | Leñadores | 2d4 obreros goblin de las tres facciones, en tregua, cargados de leña camino de la llama (sala 8). No quieren pelea y no dejan que nadie toque la leña. |
+| 5 | Sapos | Una veintena de sapos corrientes, inofensivos, cruza el pasillo. Quien no se aparte con cuidado pisa uno con 1–2 en 1d6. Si hay goblins cerca, véase la sala 6. |
+| 6 | Ezrin | Vuelve a la biblioteca (sala 10, donde está su ficha) con un libro bajo el brazo. Si alguno de los personajes tiene un atributo de 17 o 18, empieza a seguirlo. |
 :::
 
 ## Salas del nivel
@@ -91,7 +124,7 @@ La puerta de plata está compuesta de dos enormes hojas de un metal plateado que
 
 ### 1. La Piedra Negra
 
-En el centro de esta sala de bóveda alta y arqueada se encuentra la Piedra Negra, una pequeña piedra negra de un peso tal que es imposible levantarla y sacarla de la habitación. La Piedra Negra es mágica, y se dice que puede convertir el plomo en oro, curar todas las dolencias y maldiciones, y devolver la juventud. Que alguna o todas estas capacidades sean reales o no depende del DJ. Dado que las tres facciones de goblins pelean por controlar esta sala, en un momento dado la sala estará ocupada por (tirar 1d6):
+En el centro de esta sala de bóveda alta y arqueada se encuentra la Piedra Negra, una pequeña piedra negra de un peso tal que es imposible levantarla y sacarla de la habitación. La Piedra Negra es mágica, y se dice que puede convertir el plomo en oro, curar todas las dolencias y maldiciones, y devolver la juventud. Solo lo de la curación es cierto. Quien pase una noche entera con las manos sobre ella se cura de cualquier enfermedad o maldición, aunque solo una vez en la vida; no deshace una «liberación» ya completada (véase _La liberación_) ni la debilidad de la sangre real, por mucho que los del Trono crean lo contrario. Nadie ha conseguido moverla, y los goblins creen que solo el Rey de la Montaña podrá hacerlo. Dado que las tres facciones de goblins pelean por controlar esta sala, en un momento dado la sala estará ocupada por (tirar 1d6):
 
 ::: striped keep-together
 : Ocupantes de la sala de la Piedra Negra {#tbl:piedra-negra}
@@ -108,9 +141,13 @@ En el centro de esta sala de bóveda alta y arqueada se encuentra la Piedra Negr
 
 Cada bando que esté presente contará con 1d12+6 guerreros goblin, que se concentrarán en las otras facciones (si están presentes) e ignorarán a los aventureros, salvo que estos intenten acercarse a la Piedra Negra.
 
+::: span-2-right
+![Territorio de cada facción goblin](./img/nivel-01-facciones.png){#fig:facciones-nivel-1}
+:::
+
 ### 2. Sala del trono
 
-Aquí se encuentra el centro de poder de los del Trono. En esta sala vive la familia real (Ghazrik III, su esposa y hermana Ushra, y sus hijos Ghazrik, Ushra y Vosk). Los aposentos reales están en el lado noreste de la habitación, y son todo lo lujosos que un goblin podría esperar: 3 camastros en el suelo (uno de ellos de matrimonio), un par de arcones y una cómoda. Todo ello cubierto por un dosel, hecho con viejos estandartes de la legión, que proporciona cierta intimidad.
+Aquí se encuentra el centro de poder de los del Trono. En esta sala vive la familia real (Ghazrik III, su esposa y hermana Ushra, y sus hijos Ghazrik, Ushra y Vosk). Los aposentos reales están en el lado noreste de la habitación, y son todo lo lujosos que un goblin podría esperar: 3 camastros en el suelo (uno de ellos de matrimonio), un par de arcones y una cómoda. Todo ello cubierto por un dosel, hecho con viejos estandartes de la legión, que proporciona cierta intimidad. En los arcones guarda la familia real su tesoro. Hay 300 monedas de oro antiguas, acuñadas para pagar a la cohorte y con el sapo de su emblema en una cara, que valen 300 mo. Está también el cuerno de caza del último prefecto, con incrustaciones de plata, que vale 100 mo. Y está su sello, un cilindro de bronce con el que el prefecto marcaba en cera sus órdenes; no vale nada como metal, pero un estudioso de la historia de la Montaña pagaría por él unas 150 mo.
 
 En el extremo norte de la sala del trono, justo debajo del camastro de matrimonio de Ghazrik III, se encuentra una trampilla que lleva a unas estrechas escaleras que conducen a la sala de conversiones (3). Esta trampilla no está oculta ni tiene cierre alguno, pero los goblins no saben de su existencia. Es simplemente que a nadie se le ha ocurrido mirar debajo del camastro ancestral del rey. Además, cada vez que los siervos goblin barren echan más y más polvo y suciedad debajo del camastro, para ocultarlo, por lo que incluso levantándolo será difícil percibir que hay una trampilla en el suelo. Salvo que se limpie, claro está.
 
@@ -149,7 +186,7 @@ Estas dos salas están llenas de engranajes, palancas, pistones y mecanismos var
 
 Continuamente habrá un grupo de 1d4+2 «técnicos» goblin que se encargan de mantener en perfecto estado de funcionamiento a la Gran Máquina (a pesar de que no la comprenden), así como 1d10+8 guardias goblin que vigilan que ningún intruso intente dañarla.
 
-Si alguien se acerca a la Gran Máquina sin saber bien lo que está haciendo o dónde pisar, con 1–5 en 1d6 acaba golpeado por algún engranaje suelto y atrapado por la maquinaria. Para soltarse debe superar una salvación de destreza (nivel de desafío 3), que puede repetir cada asalto; mientras siga atrapado, sufre 1d6 puntos de daño por asalto. Si no consigue escapar, acabará convertido en una pulpa sanguinolenta.
+Quien se mueva entre los mecanismos sin un técnico que lo guíe, o luche o corra dentro de la sala, queda atrapado por un engranaje con 1–2 en 1d6. Para soltarse debe superar una salvación de destreza (nivel de desafío 3), que puede repetir cada asalto, y un compañero puede sacarlo con una prueba de fuerza (nivel de desafío 3). Mientras siga atrapado sufre 1d4 puntos de daño por asalto. Un técnico goblin sabe qué palanca detiene esa parte de la máquina, pero solo la mueve si se lo ordena alguien de su facción. Quien llegue a 0 PG entre los engranajes acaba convertido en una pulpa sanguinolenta.
 
 En el hipotético (e improbable) caso de que alguien consiguiera destruir o detener a la Gran Máquina, todos los Siervos caerían al suelo y allí se quedarían, sin moverse, a la espera de unas órdenes que ya no llegan; solo obedecerían a quien tuviera el Plan. Además, la Máquina es la que sube el agua de la fuente del jardín (sala 5) y la que sostiene abiertas las hojas de la puerta de plata (sala 0). Al detenerse, la fuente se seca y la puerta se cierra poco a poco, en 1d6 horas; ya no se podrá volver a abrir, y para salir de la Montaña habrá que buscar otro camino. Es posible que otros niveles de la Montaña Soberana, o incluso la propia Montaña, se vieran afectados también por esta circunstancia, a discreción del DJ.
 
@@ -159,7 +196,7 @@ Un poco al norte de la Gran Máquina se encuentra la salida sureste del nivel, r
 
 Los goblins precisan de alimento y agua para vivir, y las tres facciones obtienen ambos de esta sala. El jardín recibe su nombre porque de su techo cuelga una inmensa maraña de extrañas plantas de color rosáceo que ofrecen sustento en forma de frutos, raíces, ramas, y los hongos que crecen a su alrededor.
 
-Más desconfiados que el resto de las facciones, los del Trono han instalado una trampa de foso en su balcón, que todos ellos saben evitar. Esta trampa hace caer al personaje por un túnel de gran inclinación y muy resbaladizo que acabará en la [sala 5 del nivel 2](./nivel-02.md).
+Más desconfiados que el resto de las facciones, los del Trono han instalado una trampa de foso en su balcón, que todos ellos saben evitar. Un pícaro puede encontrarla con su capacidad de trampas; cualquier otro, con una prueba de sabiduría (nivel de desafío 3) si examina el suelo. Quien la pisa sin saberlo puede agarrarse al borde con una salvación de destreza (nivel de desafío 2). Si falla, cae por un túnel de gran inclinación y muy resbaladizo que acaba en la [sala 5 del nivel 2](./nivel-02.md), adonde llega con 1d6 puntos de daño.
 
 Esta misma vegetación baja hasta niveles inferiores, a través del abismo central de la sala. Dicho abismo está flanqueado por cuatro balcones, desde los que se puede acceder con facilidad a las plantas del jardín. Muy convenientemente, las tres facciones de goblins se han repartido estos balcones, de tal forma que todas ellas tienen acceso a los preciados recursos que la vida vegetal proporciona.
 
@@ -175,6 +212,8 @@ Ninguna de estas criaturas es hostil, y sólo recurrirán a la violencia si son 
 
 De hecho, si un goblin viera a alguien hacer daño a un sapo, o sospechara de ello, las tres facciones se aliarían para acabar con la vida del hereje. De la forma más horrible posible.
 
+A los pies de la Sapa Madre se amontonan las ofrendas de generaciones de goblins, unas 2d100 mo en monedas, cuentas y baratijas. Tocarlas es para ellos lo mismo que dañar a un sapo.
+
 Hay un 20% de posibilidades de que en esta sala se encuentre 1 sacerdote goblin y 1 guardia goblin, haciendo una ofrenda, y un 10% de posibilidades de que 2d10+10 goblins estén adorando a su diosa.
 
 ::: monster
@@ -182,6 +221,15 @@ Hay un 20% de posibilidades de que en esta sala se encuentre 1 sacerdote goblin 
 **PG** 32 · **CA** 16 [3] · **Movimiento** 6 metros, salto de 12 metros
 **Ataque** mordisco (1d4)
 **Capacidades** camuflaje, visión en penumbra; tragar (si golpea con la lengua, la víctima debe superar una salvación de fuerza o queda atrapada; si es pequeña, como un goblin o un mediano, la Sapa se la traga, y sufre 2d8 puntos de daño por asalto. Desde dentro solo puede atacar con una daga que tuviera en la mano; si le hace un daño igual a la mitad de sus PG, la Sapa muere y la víctima queda libre)
+:::
+
+::: monster
+**Sacerdote goblin** (chamán goblin de nivel 2, disposición mal/ley)
+**PG** 6 · **CA** 15 [4] · **Movimiento** 6 metros · **Bonificador al ataque** +1
+**Armas** daga (1d4)
+**Conjuros por día** nivel 0: 4 · 1.º: 3 (de la lista del clérigo)
+**Conjuros habituales** _Luz_, _Primeros auxilios_, _Purificar comida y agua_, _Conocer alineamiento_; _Bendición_, _Curar heridas ligeras_ (dos veces)
+**Capacidades** visión en la oscuridad
 :::
 
 ### 7. El bugbear que siempre miente y el bugbear que siempre dice la verdad
@@ -215,21 +263,21 @@ De hecho, cualquier personaje que se quede mirando estas sombras durante dos asa
 
 En la **sala b** se encuentra la llama mágica que proyecta estas sombras. Está atendida permanentemente por 4 fogoneros goblin y 6 guardias goblin, que se encargan de que no se apague nunca, pase lo que pase. La leña que la alimenta la traen del exterior las tres facciones, y es la única tarea en la que colaboran. Si se ven envueltos en un combate y llevan las de perder harán sonar un potente cuerno, que atraerá una ingente (2d20+10 soldados) cantidad de goblins en 1d6 minutos, de todas las facciones (unidas por una vez).
 
-Los orcos que se encuentran ensimismados son miembros de la tribu del Ojo Roto, que intentó conquistar este nivel de la Montaña Soberana, pero se vieron atrapados por la belleza y comodidad de las sombras proyectadas por la llama. Si la llama se apaga, despiertan con las armas en la mano.
+Los orcos que se encuentran ensimismados son miembros de la tribu del Ojo Roto, que intentó conquistar este nivel de la Montaña Soberana, pero se vieron atrapados por la belleza y comodidad de las sombras proyectadas por la llama. Si la llama se apaga, despiertan con las armas en la mano. Creen que no ha pasado el tiempo y siguen el asalto donde lo dejaron. Atacan a los goblins más cercanos, empezando por los fogoneros de la sala b, y en 1d6 minutos el cuerno une a las tres facciones contra ellos. Si los personajes apagan la llama a propósito y hablan con los orcos en su lengua antes de que carguen, una prueba de carisma (nivel de desafío 3) convence a su jefe de que les deben la libertad. Desde entonces los tratan como aliados, mientras les convenga, y su meta sigue siendo conquistar el nivel. Entre sus pertrechos llevan el cofre de guerra de la tribu, con 250 mo.
 
 Los orcos del Ojo Roto usan la ficha de orcos de _Personajes del camino_, en [El camino hasta la Montaña](./camino.md).
 
 ### 9. La sala del reloj de arena
 
-En el centro de esta pequeña habitación, ligeramente aislada de todas las demás, se encuentra una estatua de piedra a tamaño real de un hombre calvo que sostiene un gran reloj de arena, sin ningún adorno. Si al menos uno de los personajes pasa más de 1 minuto en esta sala, el grupo entero entrará en un bucle temporal, aunque no recibirán ninguna pista de que así ha sido.
+En el centro de esta pequeña habitación, ligeramente aislada de todas las demás, se encuentra una estatua de piedra a tamaño real de un hombre calvo que sostiene un gran reloj de arena, sin ningún adorno. Si al menos uno de los personajes pasa más de 1 minuto en esta sala, el grupo entero entrará en un bucle temporal. Al principio nada lo indica.
 
-A partir de ahora, cada vez que despierten tras una noche de descanso volverán a amanecer al comienzo del día en que entraron en la sala de la estatua. Los personajes seguirán en el estado en el que se encontraban cuando se fueron a dormir (puntos de golpe, etc.), pero todo el resto del universo de juego volverá a la situación en la que estaba al principio de aquel día.
+A partir de ahora, cada vez que despierten tras una noche de descanso volverán a amanecer al comienzo del día en que entraron en la sala de la estatua. Los personajes seguirán en el estado en el que se encontraban cuando se fueron a dormir (puntos de golpe, etc.), pero todo el resto del universo de juego volverá a la situación en la que estaba al principio de aquel día. Ellos recuerdan lo ocurrido, y pronto notan que los goblins repiten las mismas palabras en los mismos sitios. Cada amanecer la arena de la estatua vuelve a estar entera en la ampolla de arriba, y a lo largo del día va cayendo; quien la observe al volver a la sala lo nota con una prueba de sabiduría (nivel de desafío 2).
 
 Este ciclo sólo podrá romperse si los personajes hacen añicos la estatua del reloj de arena.
 
 ### 10. La biblioteca de Ezrin
 
-Las paredes de esta sala están cubiertas de estanterías llenas a rebosar de libros, que tratan casi cualquier tema concebible, desde el más místico al más mundano, escritos en una gran variedad de idiomas. Entre ellos están los registros de la cohorte. El responsable de esta biblioteca es Ezrin, un hombre rata flaco y encorvado que camina apoyado sobre un bastón coronado por una calavera plateada. Ezrin no se mostrará hostil ante los personajes, pero si alguno de ellos tiene un atributo de 17 o 18, Ezrin se obsesionará con él, siguiéndole a todas partes con una pluma y un manojo de papeles en la mano. Su objetivo es escribir para la posteridad las crónicas del «individuo excepcional» que ha elegido.
+Las paredes de esta sala están cubiertas de estanterías llenas a rebosar de libros, que tratan casi cualquier tema concebible, desde el más místico al más mundano, escritos en una gran variedad de idiomas. Entre ellos están los registros de la cohorte, que un estudioso de la Montaña pagaría a 200 mo. El responsable de esta biblioteca es Ezrin, un hombre rata flaco y encorvado que camina apoyado sobre un bastón coronado por una calavera plateada. Ezrin no se mostrará hostil ante los personajes, pero si alguno de ellos tiene un atributo de 17 o 18, Ezrin se obsesionará con él, siguiéndole a todas partes con una pluma y un manojo de papeles en la mano. Su objetivo es escribir para la posteridad las crónicas del «individuo excepcional» que ha elegido.
 
 Ezrin no molestará en ningún caso a su elegido, pero puede dar problemas al grupo, ya que no se le da bien moverse sigilosamente, no es muy rápido, y chillará como una rata al enfrentarse al peligro.
 
