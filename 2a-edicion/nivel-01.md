@@ -228,7 +228,7 @@ Hay un 20% de posibilidades de que en esta sala se encuentre 1 sacerdote goblin 
 **PG** 6 · **CA** 15 [4] · **Movimiento** 6 metros · **Bonificador al ataque** +1
 **Armas** daga (1d4)
 **Conjuros por día** nivel 0: 4 · 1.º: 3 (de la lista del clérigo)
-**Conjuros habituales** _Luz_, _Primeros auxilios_, _Purificar comida y agua_, _Conocer alineamiento_; _Bendición_, _Curar heridas ligeras_ (dos veces)
+**Conjuros habituales** _Luz_, _Primeros auxilios_, _Purificar comida y agua_, _Conocer alineamiento_; _Bendición_, _Curar heridas ligeras_ ×2
 **Capacidades** visión en la oscuridad
 :::
 
