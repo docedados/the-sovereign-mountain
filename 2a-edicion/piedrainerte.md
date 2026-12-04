@@ -96,7 +96,7 @@ Cuando alguien hace hogar en una de las seis casas, el sello se debilita, la uni
 **Atributos destacados** inteligencia 18, sabiduría 15
 **Armas** bastón y daga; no lleva armadura
 **Conjuros por día** nivel 0: 5 · 1.º: 5 · 2.º: 4 · 3.º: 3 · 4.º: 1
-**Conjuros habituales** _Luz_, _Reparar_, _Mensaje_, _Detectar veneno_, _Prestidigitación_; _Identificar_, _Comprender lenguajes_, _Leer magia_, _Dormir_, _Proyectil mágico_; _Localizar objeto_, _Detectar invisibilidad_, _PES_, _Levitar_; _Disipar magia_, _Protección contra el mal, radio 3 metros_, _Retener personas_; _Globo menor de invulnerabilidad_
+**Conjuros preparados** _Luz_, _Reparar_, _Mensaje_, _Detectar veneno_, _Prestidigitación_; _Identificar_, _Comprender lenguajes_, _Leer magia_, _Dormir_, _Proyectil mágico_; _Localizar objeto_, _Detectar invisibilidad_, _PES_, _Levitar_; _Disipar magia_, _Protección contra el mal, radio 3 metros_, _Retener personas_; _Globo menor de invulnerabilidad_
 **Equipo** presea de plata, libro de conjuros, hierbas y frascos de su herbolario
 **El sello** mientras el sello está cerrado, Feldric no prepara conjuros por encima del nivel 0. La noche en que el sello se debilita recupera la ficha completa.
 :::
@@ -118,7 +118,7 @@ Es un clérigo bondadoso y tan ingenuo que sus vecinos, unos con cariño y otros
 **Atributos destacados** sabiduría 16
 **Armas** bastón; no lleva armadura
 **Conjuros por día** nivel 0: 4 · 1.º: 4 · 2.º: 3
-**Conjuros habituales** _Primeros auxilios_, _Luz_, _Purificar comida y agua_, _Conocer alineamiento_; _Curar heridas ligeras_ ×2, _Bendición_, _Refugio_; _Ayuda_, _Veneno lento_, _Extirpar parálisis_
+**Conjuros preparados** _Primeros auxilios_, _Luz_, _Purificar comida y agua_, _Conocer alineamiento_; _Curar heridas ligeras_ ×2, _Bendición_, _Refugio_; _Ayuda_, _Veneno lento_, _Extirpar parálisis_
 **Capacidades** ahuyentar muertos vivientes
 **Equipo** símbolo sagrado de madera, hábito, unas pocas monedas
 **El símbolo** mientras Tobin esté dentro, la maldición no alcanza su casa ni el templo.
@@ -234,7 +234,7 @@ Es un elfo muy bien vestido que casi siempre habla en élfico, y su orgullo le i
 **Atributos destacados** inteligencia 17, destreza 16, carisma 14
 **Armas** daga, bastón; no lleva armadura
 **Conjuros por día** nivel 0: 5 · 1.º: 5 · 2.º: 3 · 3.º: 1
-**Conjuros habituales** _Luz_, _Detectar magia_, _Prestidigitación_, _Sonido audible_, _Marca de hechicero_; _Dormir_, _Proyectil mágico_ ×2, _Comprender lenguajes_, _Armadura_; _Detectar invisibilidad_, _PES_, _Invisibilidad_; _Disipar magia_
+**Conjuros preparados** _Luz_, _Detectar magia_, _Prestidigitación_, _Sonido audible_, _Marca de hechicero_; _Dormir_, _Proyectil mágico_ ×2, _Comprender lenguajes_, _Armadura_; _Detectar invisibilidad_, _PES_, _Invisibilidad_; _Disipar magia_
 **Capacidades** de su raza: sentidos agudos, visión en penumbra, resistencia a los conjuros de encantamiento y sueño, detectar puertas ocultas
 **Equipo** laúd, libro de conjuros, fajín carmesí de la Orden
 :::

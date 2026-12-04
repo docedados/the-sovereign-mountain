@@ -143,7 +143,7 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 **PG** 9 · **CA** 14 [5] · **Movimiento** 9 metros · **Bonificador al ataque** +1
 **Armas** maza pesada (1d8)
 **Conjuros por día** nivel 0: 4 · 1.º: 2
-**Conjuros habituales** _Conocer alineamiento_, _Luz_, _Primeros auxilios_, _Purificar comida y agua_; _Bendición_, _Curar heridas ligeras_
+**Conjuros preparados** _Conocer alineamiento_, _Luz_, _Primeros auxilios_, _Purificar comida y agua_; _Bendición_, _Curar heridas ligeras_
 **Capacidades** ahuyentar muertos vivientes
 **Equipo** cota de malla corta, símbolo sagrado
 :::

@@ -51,7 +51,7 @@ El nivel 2 se puede alcanzar desde muchos puntos de la Montaña y guarda alguna 
 * **Abreviaturas**: DJ (director de juego), PJ (personaje jugador), PNJ (personaje no jugador), PG (puntos de golpe), DG (dados de golpe), CA (clase de armadura), TS (tirada de salvación) y PX (puntos de experiencia). Las siglas no cambian en plural: _los PJ_.
 * **Clase de armadura**: _Castles & Crusades_ usa la CA ascendente: cuanto más alta, mejor. Entre corchetes se da la descendente, de ediciones anteriores de D&D y de los retroclones que las siguen.
 * **Disposición**: la de _Castles & Crusades_, equivalente al alineamiento de otras ediciones de D&D. Se da el eje principal y, tras una barra, el secundario: _ley/bien_, _mal/caos_.
-* **Conjuros**: en las fichas, _Conjuros por día_ da cuántos puede lanzar de cada nivel y _Conjuros habituales_, los que suele preparar cada día, por niveles separados por punto y coma. _×2_ indica que prepara ese conjuro dos veces.
+* **Conjuros**: en las fichas, _Conjuros por día_ da cuántos puede lanzar de cada nivel y _Conjuros preparados_, los que suele tener preparados, por niveles separados por punto y coma. _×2_ indica que prepara ese conjuro dos veces.
 * **Monedas**: mo (oro), mp (plata), mc (cobre) y me (electro).
 * **Dados**: 1d6 es un dado de seis caras y 2d6+1, dos dados de seis caras más uno. Una probabilidad de _1 en 1d6_ se resuelve tirando 1d6: ocurre si sale un 1.
 * **Tiempo**: un asalto dura 10 segundos y un turno, 1 minuto (6 asaltos).

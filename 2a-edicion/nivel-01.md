@@ -176,7 +176,7 @@ En la pared sur de esta estancia se encuentra una puerta secreta que lleva a la 
 **PG** 9 · **CA** 15 [4] · **Movimiento** 6 metros · **Bonificador al ataque** +1
 **Armas** daga (1d4)
 **Conjuros por día** nivel 0: 4 · 1.º: 3 · 2.º: 1 (de la lista del mago)
-**Conjuros habituales** _Luz_, _Mensaje_, _Sonido audible_, _Prestidigitación_; _Dormir_, _Hechizar persona_; _PES_
+**Conjuros preparados** _Luz_, _Mensaje_, _Sonido audible_, _Prestidigitación_; _Dormir_, _Hechizar persona_; _PES_
 **Capacidades** visión en la oscuridad
 :::
 
@@ -228,7 +228,7 @@ Hay un 20% de posibilidades de que en esta sala se encuentre 1 sacerdote goblin 
 **PG** 6 · **CA** 15 [4] · **Movimiento** 6 metros · **Bonificador al ataque** +1
 **Armas** daga (1d4)
 **Conjuros por día** nivel 0: 4 · 1.º: 3 (de la lista del clérigo)
-**Conjuros habituales** _Luz_, _Primeros auxilios_, _Purificar comida y agua_, _Conocer alineamiento_; _Bendición_, _Curar heridas ligeras_ ×2
+**Conjuros preparados** _Luz_, _Primeros auxilios_, _Purificar comida y agua_, _Conocer alineamiento_; _Bendición_, _Curar heridas ligeras_ ×2
 **Capacidades** visión en la oscuridad
 :::
 
