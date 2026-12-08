@@ -52,7 +52,7 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 | 6 | «Un hechicero guarda sus cosas en uno de los niveles, y lo vigilan unos ingenios mecánicos que piensan.» | Cierto. Son los gólems del depósito. | 6 |
 | 7 | «En las alcantarillas vive un monstruo que corroe el metal. Duerme escondido en su guarida.» | En parte. Es el monstruo corrosivo, pero no siempre está en su guarida. | 2 |
 | 8 | «En Piedrainerte no aceptan monedas, solo lingotes. Y hay casas vacías en las que nadie debe dormir.» | Cierto. | Piedrainerte |
-| 9 | «Una gran bestia duerme desde hace siglos dentro de la Montaña. Una raza de hombres reptil la adora y guarda tesoros a su alrededor.» | Cierto. Es el dragón Shamarakan, adorado por los hombres lagarto. | 3 |
+| 9 | «Una gran bestia duerme desde hace siglos dentro de la Montaña. Una raza de hombres reptil la adora y guarda tesoros a su alrededor.» | En parte. El dragón Shamarakan está casi convertido en piedra y nadie sabe si vive; los hombres lagarto lo adoran. Lo poco que se ha hallado de su tesoro está bajo llave en el depósito de la sala 4. | 3 |
 | 10 | «Cuidado con las flores grandes: a veces vuelan.» | Cierto. Son las flores ácidas. | 4 |
 | 11 | «Hay un altar que, si se toca con las manos desnudas, vuelve a uno inmune a las armas.» | Falso y peligroso. Con las manos desnudas provoca una furia asesina; la inmunidad, de un día, la da tocarlo con las manos manchadas de sangre humana. | 6 |
 | 12 | «Hace unos años, una tribu de orcos entró en la Montaña para conquistarla y nunca más se supo de ella.» | Cierto. Es la tribu del Ojo Roto, hechizada ante una llama. | 1 |

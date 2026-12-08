@@ -58,6 +58,10 @@ El nivel ya estaba muy completo, y su texto se ha conservado casi entero. Lo pri
 
 El alcantarillado que une media Montaña, sus peligros y las criaturas nacidas de lo que se vierte en él se mantienen tal como los planteó su autor, y su redacción se ha conservado siempre que ha sido posible. Se han retirado las bromas y los comentarios dirigidos al DJ, para que el tono encaje con el resto del libro. Las criaturas tienen ahora fichas de _Castles & Crusades_, y algunas situaciones que quedaban a criterio del DJ, como las caídas, la respiración bajo el agua o la forma de salir de las cavernas a las que se llega por el tobogán, tienen reglas concretas. Para que sea más fácil de dirigir se ha añadido cómo se reparten sus tres partes, qué conecta cada sala y qué puede encontrarse uno por sus túneles. Las quemaduras de las paredes, que el texto ya sugería, se explican ahora como las limpiezas con fuego contra el limo.
 
+### Nivel 3
+
+El dragón enterrado dentro de la Montaña, el pueblo de los hombres lagarto que lo adoran y el lago de ácido de su estómago se mantienen como los planteó su autor, y su texto se ha conservado casi entero. Lo que se ha añadido sirve para explicar al DJ lo que el original daba por sabido. El dragón quedó casi petrificado por un ritual de Azur que no llegó a completarse, lo que explica por qué los personajes caminan por dentro de su cuerpo y por qué este aún reacciona. La Vara de Archimago, enterrada en la isla, sostiene ese ritual. La llave de Ulk-Ultar, que no abría nada en ningún capítulo, abre ahora un depósito con parte del tesoro del dragón, guardado por un Rey posterior que excavó los accesos y la escalerilla de las tripas, de quien el original decía solo que «alguien» la construyó. Las criaturas tienen fichas de _Castles & Crusades_, y la Llamarada, el ácido y las pasarelas tienen reglas concretas. También se dan al DJ maneras de entrar en el pueblo sin asaltarlo, porque el clan entero es demasiado para un grupo que ataque de frente.
+
 ## Nombres cambiados
 
 Muchos nombres de la primera edición escondían un chiste o un guiño. La @tbl:nombres recoge los que se han cambiado, capítulo a capítulo.

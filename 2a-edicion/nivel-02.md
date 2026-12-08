@@ -21,7 +21,7 @@ Dado que este es un nivel no unificado, al que se puede acceder desde muy distin
 | Sala | Conexión |
 |:--:|:--|
 | 1 | Una escalerilla sube a la [sala 4 del nivel 8](./nivel-08.md), la cripta del rey Ludovico |
-| 2 | Del techo puede caer lo que hay en la [zona 4 del nivel 3](./nivel-03.md), el aparato digestivo del dragón |
+| 2 | Del techo puede caer lo que hay en la [sala 4 del nivel 3](./nivel-03.md), el aparato digestivo del dragón |
 | 4 | Una escalerilla sube a la [sección 1 del nivel 5](./nivel-05.md), el Pozo |
 | 5 | Un tobogán baja desde la trampa del balcón de la [sala 5 del nivel 1](./nivel-01.md); no se puede subir por él |
 | 7 | Un foso baja desde la [sala 12 del nivel 6](./nivel-06.md), la biblioteca del depósito del Hechicero |
@@ -31,7 +31,7 @@ Dado que este es un nivel no unificado, al que se puede acceder desde muy distin
 | 12 | El pozo baja hasta el Inframundo |
 | 14 | Un agujero tapado con tablones da al nivel 5 |
 | 15 | Una escalerilla sube a la [zona 2 del nivel 4](./nivel-04.md) |
-| 17 | Una escalerilla, hoy sin sus tramos de abajo, sube a la [zona 4 del nivel 3](./nivel-03.md) |
+| 17 | Una escalerilla, hoy sin sus tramos de abajo, sube a la [sala 4 del nivel 3](./nivel-03.md) |
 :::
 
 ## Cómo es el nivel
@@ -78,7 +78,7 @@ Cuando los personajes lleguen al piso de esta alcantarilla lo encontrarán húme
 
 En este punto los muros de refuerzo que cubren el túnel han caído en uno de los laterales y dejan al descubierto el muro de roca, que también se ha ido desprendiendo hasta quedar cóncavo. Es fácil darse cuenta de que la piedra del túnel es demasiado caliza y de que la humedad ha desprendido los bloques del recubrimiento de sillería, que ahora yacen en el suelo. Sin embargo, si no miran al techo y superan una prueba de sabiduría (nivel de desafío 2), no se darán cuenta de que está un poco abombado y agrietado hacia el interior del corredor, como si hubiera un peso importante en el nivel superior. Un enano lo nota sin tirar si mira hacia arriba.
 
-Por cada personaje que pase bajo esa zona, y por cada vez que pase, hay una probabilidad de 1 en 1d6 de que el techo ceda y deje caer sobre el desgraciado en cuestión a la criatura que está situada bajo la [zona 4 del nivel 3](./nivel-03.md). Se trata de un vejigazo biliar gigante, una vejiga del dragón dormido, esférica, amarillenta y bulbosa, de metro y medio de diámetro. Al caer estallará, causando 2d6 puntos de daño por ácido al personaje sobre el que cae y 1d6 a todos los que estén a su lado. Una salvación de destreza reduce el daño a la mitad.
+Por cada personaje que pase bajo esa zona, y por cada vez que pase, hay una probabilidad de 1 en 1d6 de que el techo ceda y deje caer sobre el desgraciado en cuestión a la criatura que está situada bajo la [sala 4 del nivel 3](./nivel-03.md). Se trata de un vejigazo biliar gigante, una vejiga del dragón dormido, esférica, amarillenta y bulbosa, de metro y medio de diámetro. Al caer estallará, causando 2d6 puntos de daño por ácido al personaje sobre el que cae y 1d6 a todos los que estén a su lado. Una salvación de destreza reduce el daño a la mitad.
 
 Si de alguna manera los personajes logran bajar el vejigazo sin que estalle, es inofensivo salvo que reciba 5 o más puntos de daño de un solo golpe o pierda todos sus PG, sumando el daño de todos los ataques que reciba. En ese caso se abre una grieta en su dura piel, de la que sale un chorro de ácido dirigido al atacante, que le causa 1d6 puntos de daño (de nuevo, la mitad con una salvación de destreza). Una vez roto, el vejigazo soltará el resto de su ácido al suelo, ya de forma suave. Bastará con no pisarlo para no sufrir daño, e incluso podría recogerse en viales de cristal. El DJ debe recordar hacer salvaciones por los objetos del equipo que hayan podido recibir ácido, sin avisar a los jugadores: si un personaje bañado en ácido no se para a mirar si su equipo está bien, puede descubrir que su cuerda está especialmente frágil justo cuando cuelgue de ella a cien metros de altura.
 
@@ -240,4 +240,4 @@ En esta sala el agua fluye peor, porque la acumulación de paja, ramitas y heces
 
 ### 17. La escalerilla del dragón
 
-Esta pequeña salita solo sirve para que descienda una escalera de mano desde el aparato digestivo del dragón, en la [zona 4 del nivel 3](./nivel-03.md). O, más bien, descendía, ya que el monstruo corrosivo de la sala 14 la ha devorado por completo hasta un metro y medio de altura. Bajar solo obliga a dejarse caer el último tramo, sin daño. Para subir hay que alcanzar el primer escalón: basta con que otro personaje aúpe al primero, o con una prueba de fuerza (nivel de desafío 1).
+Esta pequeña salita solo sirve para que descienda una escalera de mano desde el aparato digestivo del dragón, en la [sala 4 del nivel 3](./nivel-03.md). O, más bien, descendía, ya que el monstruo corrosivo de la sala 14 la ha devorado por completo hasta un metro y medio de altura. Bajar solo obliga a dejarse caer el último tramo, sin daño. Para subir hay que alcanzar el primer escalón: basta con que otro personaje aúpe al primero, o con una prueba de fuerza (nivel de desafío 1).

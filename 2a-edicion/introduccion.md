@@ -65,7 +65,7 @@ Imaginamos que aquí todos somos adultos y que no hace falta comentarlo, pero po
 
 Esta sección reúne lo que los distintos niveles cuentan del pasado de la Montaña. Es información para el DJ: los personajes solo conocen la leyenda.
 
-Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, porque nadie recuerda bien cuál de ellos vino antes. El DJ puede ordenarlos como prefiera.
+Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, porque nadie recuerda bien cuál de ellos vino antes. El DJ puede ordenarlos como prefiera; solo el Rey que excavó el dragón tiene que ir después de Azur.
 
 ::: striped span
 : Historia de la Montaña {#tbl:historia}
@@ -73,7 +73,8 @@ Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden 
 | Época | Qué ocurrió | Qué queda hoy | Dónde |
 |:--|:--|:--|:--|
 | Los primeros Reyes | Desde tiempo inmemorial, sucesivos Reyes de la Montaña gobiernan desde la cima las tierras de alrededor, con legiones a su servicio y tributos de las regiones vecinas. Uno de ellos funda la Orden de los Héroes. | La tumba de cinco reyes, los Señores del Polvo; el castillo de la Orden; los dos arcos que narran cómo llegó al poder y cómo murió cada rey. | Niveles 5 y 9 |
-| Azur I el Loco | Rey hechicero. Cría al dragón Shamarakan en los jardines del serrallo hasta que amenaza con derrumbar la Montaña. Consigue dormirlo, pero el dragón lo devora junto con su Vara de Archimago. | El dragón, en animación suspendida bajo los jardines derrumbados, y los hombres lagarto que lo adoran como a un dios. | Nivel 3 |
+| Azur I el Loco | Rey hechicero. Cría al dragón Shamarakan en los jardines del serrallo hasta que amenaza con derrumbar la Montaña. En el combate final intenta petrificarlo con un ritual, pero el dragón lo devora junto con su Vara de Archimago y el ritual queda a medias. | El dragón, casi petrificado bajo los jardines derrumbados; nadie sabe si está vivo o muerto. | Nivel 3 |
+| El Rey que excavó el dragón | Un Rey posterior, cuyo nombre se ha olvidado, manda excavar hasta el dragón y saca una parte pequeña de su tesoro. Muere en la guerra contra los hombres lagarto, que se instalan en el cuerpo del dragón y lo adoran como a un dios. | El depósito cerrado de las tripas del dragón y la llave de Ulk-Ultar. | Nivel 3 |
 | Ludovico | Rey enano. Tras décadas de reinado pierde la razón y construye su cripta; despeña a todos los que trabajaron en ella el «día en que llovían personas». | La cripta, saqueada en parte, y los relojeros que guardan lo que queda del tesoro. | Nivel 8 |
 | Kramaghar | Mago que intenta llegar a la cima. Perseguido por otros aventureros, falla un conjuro de desorientación y queda atrapado en su propio laberinto. | Su espíritu enloquecido, que sigue vagando por el laberinto. | Nivel 7 |
 | El Hechicero | Mago que usa la Montaña como almacén y laboratorio. Crea un paraíso artificial poblado de criminales sin memoria, que se arruina con la llegada del Aire Irisado. | Su depósito, cuidado por gólems, y los supervivientes del experimento. | Niveles 4 y 6 |
