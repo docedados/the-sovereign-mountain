@@ -43,7 +43,7 @@ Todo el nivel es el cuerpo del dragón, y los personajes lo recorren por dentro.
 
 El dragón es descomunal, y casi todo su cuerpo es ahora piedra fundida con la roca de la Montaña. Pero no todo: en la garganta, en el estómago y en las tripas la piedra está tibia, cede como el cuero y a veces late. Hay reacciones que no parecen de una estatua: los jugos del estómago siguen formando un lago de ácido, la vejiga de las tripas se hincha, y de vez en cuando el dragón echa fuego por la boca. Nadie sabe si Shamarakan está vivo o muerto. Los hombres lagarto creen que duerme y que un día despertará para gobernar el mundo, y que ellos estarán entre sus elegidos.
 
-Se entra por la Boca y se sigue por el Cuello hasta la Panza. Desde la Panza se pasa a las tripas (sala 4) o, cruzando el lago por unas pasarelas, al ala (sala 5).
+Se entra por la Boca y se sigue por el Cuello hasta la Panza. Desde la Panza se pasa a las Tripas (sala 4) o, cruzando el lago por unas pasarelas, al Ala (sala 5).
 
 **La Llamarada.** Del lago de ácido suben gases que se acumulan bajo la bóveda de la Panza. Varias veces al día, el dragón parece aspirar: durante un asalto, una fuerte corriente de aire entra por la Boca y baja por el Cuello. Al asalto siguiente, los gases prenden en la garganta y una lengua de fuego sube por el Cuello y sale por la Boca. En la Panza solo se ve el resplandor y se oye un rugido, que los hombres lagarto toman por la voz de su dios. Si ocurre mientras los personajes están en la Boca o en el Cuello lo decide la @tbl:encuentros-nivel-3.
 
@@ -132,7 +132,7 @@ El pueblo de los hombres lagarto acoge a un clan entero: unos 30 guerreros, 8 gu
 
 El poblado está construido sobre todo con lianas y maderas, y reforzado con todo tipo de materiales traídos de fuera. Lo rodea una empalizada de unos 2 metros de altura, coronada de púas afiladas. La puerta es muy resistente y pesa unos 200 kilos, porque tiene piedras atadas para hacerla más pesada; se abre como un rastrillo, con un torno que hay en el interior.
 
-Los hombres lagarto son xenófobos y violentos, y su religión ve a los extraños como herejes e impíos, cuando no como simple alimento. Responden con violencia y crueldad a cualquier intrusión. Si un grupo armado entra en el pueblo, los guerreros luchan a muerte mientras Ulk-Ultar siga vivo; si muere, huyen hacia la Boca o hacia las tripas. Las hembras luchan con ferocidad para defender la guardería de huevos, y las crías se esconden en ella. Si los personajes se rinden o caen, alguno puede acabar como prisionero para el sacrificio, como alimento o, si es una mujer, en el harén de Ulk-Ultar. Los sacrificios se hacen en la siguiente ceremonia, dentro de 1d6 días; hasta entonces, el prisionero espera en la prisión.
+Los hombres lagarto son xenófobos y violentos, y su religión ve a los extraños como herejes e impíos, cuando no como simple alimento. Responden con violencia y crueldad a cualquier intrusión. Si un grupo armado entra en el pueblo, los guerreros luchan a muerte mientras Ulk-Ultar siga vivo; si muere, huyen hacia la Boca o hacia las Tripas. Las hembras luchan con ferocidad para defender la guardería de huevos, y las crías se esconden en ella. Si los personajes se rinden o caen, alguno puede acabar como prisionero para el sacrificio, como alimento o, si es una mujer, en el harén de Ulk-Ultar. Los sacrificios se hacen en la siguiente ceremonia, dentro de 1d6 días; hasta entonces, el prisionero espera en la prisión.
 
 En cada visita, con 1–2 en 1d10 el pueblo está casi vacío: los hombres lagarto están en la isla, adonde llegan en canoas, sacrificando a alguien, al que sumergen poco a poco en el ácido mientras cantan, bailan y gritan en éxtasis. En ese caso solo quedan en el pueblo los guardias del almacén y de la guardería.
 
@@ -184,9 +184,9 @@ También está en el laboratorio el Plan, una gran piedra tallada que pertenece 
 
 **Prisión.** Más que una prisión es un corral donde se arroja desnudos a los prisioneros, con un grillete al cuello con el que se les encadena por la noche a una argolla en un poste central. La mitad de las veces hay un prisionero esperando a ser sacrificado o convertido en alimento, y suele haber uno o dos guerreros vigilándolo. Si los personajes vienen por los cautivos de una aldea (gancho 6 de la introducción, _Los cautivos_), están aquí.
 
-#### El Lago y la Isla
+#### El lago y la isla
 
-El lago es una ciénaga fétida de un líquido ácido que corroe enseguida todo lo que toca. En el centro hay una isla que parece hecha de huesos, rocas y todo tipo de objetos que el ácido no ha deshecho. En la orilla de la isla se levanta un patíbulo con una grúa para bajar poco a poco a una persona hasta el ácido. Unas pasarelas inestables, sobre pilares de roca, cruzan el lago desde la orilla hasta la isla y desde la isla hasta el ala (sala 5). Toda la zona apesta.
+El lago es una ciénaga fétida de un líquido ácido que corroe enseguida todo lo que toca. En el centro hay una isla que parece hecha de huesos, rocas y todo tipo de objetos que el ácido no ha deshecho. En la orilla de la isla se levanta un patíbulo con una grúa para bajar poco a poco a una persona hasta el ácido. Unas pasarelas inestables, sobre pilares de roca, cruzan el lago desde la orilla hasta la isla y desde la isla hasta el Ala (sala 5). Toda la zona apesta.
 
 Una salpicadura de ácido causa 1 punto de daño si no se supera una salvación de destreza. Meter un brazo o una pierna causa 1d4 puntos de daño por asalto; meter medio cuerpo, 2d6, y zambullirse entero, 4d6, sin salvación posible. Cada objeto que no sea mágico ni de piedra queda inservible con 1–3 en 1d6 por cada asalto que pase en el ácido.
 
@@ -196,7 +196,7 @@ En la isla hay poco o nada de valor, porque los hombres lagarto la pisan a menud
 
 Lo que no saben es que bajo la pila de huesos y rocas está enterrada la Vara de Archimago de Azur. Un mago o un ilusionista que se acerque al lago siente una llamada que viene de la isla. _Detectar magia_ muestra un brillo intenso bajo los huesos; Ulk-Ultar lo ha visto, y lo tiene por el poder del dios. La pintura de la sala común también da la pista. Para encontrarla hay que pasar una hora apartando huesos y rocas, con los pies en el borde del ácido. La Vara es un bastón +2. Le quedan 1d4 cargas, y con cada una un mago puede lanzar _Proyectil mágico_, _Levitar_ o _Bola de fuego_; gastadas las cargas, no se puede recargar. Sacarla del estómago tiene consecuencias (véase _Si la Vara sale del estómago_, en _Cómo es el nivel_).
 
-### 4. Las tripas
+### 4. Las Tripas
 
 Las tripas del dragón siguen tibias. El suelo es blando y en algunos tramos la piedra brilla, húmeda, como la carne. Los hombres lagarto vienen poco por aquí, salvo para dejar ofrendas ante el depósito.
 
@@ -206,9 +206,9 @@ Las tripas del dragón siguen tibias. El suelo es blando y en algunos tramos la 
 
 **El campamento de los excavadores.** Junto a la escalerilla hay restos de un campamento: cabos de antorcha, mangos de pico podridos, unas cuñas de hierro oxidadas y los esqueletos de varios hombres con puntas de lanza de piedra entre las costillas. Llevan escudos rotos con el emblema de las legiones del Rey. Quien los examine entiende que alguien excavó aquí y que lo mataron los hombres lagarto.
 
-**La escalerilla.** Sale de un agujero excavado en la pared de las tripas, que da a los túneles naturales de la Montaña, y baja hasta la [sala 17 del nivel 2](./nivel-02.md). Le faltan los últimos tramos: bajar exige dejarse caer 1,5 metros, sin daño. Subir desde abajo requiere que otro personaje dé impulso o una prueba de fuerza (nivel de desafío 1).
+**La escalerilla.** Sale de un agujero excavado en la pared de las Tripas, que da a los túneles naturales de la Montaña, y baja hasta la [sala 17 del nivel 2](./nivel-02.md). Le faltan los últimos tramos: bajar exige dejarse caer 1,5 metros, sin daño. Subir desde abajo requiere que otro personaje dé impulso o una prueba de fuerza (nivel de desafío 1).
 
-**El depósito.** Al fondo de las tripas, en una pared de roca firme, hay una puerta de hierro, con una cerradura en forma de calavera. Ante ella hay un montón de ofrendas: huesos, máscaras de dragón, cuencos con restos de comida. La puerta solo se abre con la llave de Ulk-Ultar o forzando la cerradura (la cerradura de un pícaro, nivel de desafío 5); derribarla es imposible.
+**El depósito.** Al fondo de las Tripas, en una pared de roca firme, hay una puerta de hierro, con una cerradura en forma de calavera. Ante ella hay un montón de ofrendas: huesos, máscaras de dragón, cuencos con restos de comida. La puerta solo se abre con la llave de Ulk-Ultar o forzando la cerradura (la cerradura de un pícaro, nivel de desafío 5); derribarla es imposible.
 
 Dentro hay una cámara pequeña excavada en la roca. En la pared del fondo, una lápida tallada dice:
 
@@ -225,7 +225,7 @@ Debajo hay una lista de lo guardado, y todo está aquí:
 
 Cada día, con 1–2 en 1d6, algún hombre lagarto viene a dejar ofrendas. Si encuentra la puerta abierta o la cerradura forzada, da la alarma. Para ellos es un sacrilegio: todo el pueblo se lanza a por los culpables, siguen su rastro con el olfato, y no hay rendición posible.
 
-### 5. Las Alas
+### 5. El Ala
 
 Al otro lado del lago, las pasarelas llegan a una pared donde se abren unas cavidades circulares: son huesos del ala del dragón, convertidos en piedra. Por la más grande cabe una criatura mediana agachada, y da al interior del ala.
 

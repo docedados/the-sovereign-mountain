@@ -32,13 +32,13 @@ Además de los cambios de forma (el tono, la redacción, los nombres), que no al
 
 ### Introducción
 
-La leyenda de la Montaña se cuenta igual, con un tono más sobrio, pero el resto del capítulo es nuevo. La introducción original presentaba el lugar y dejaba al director de juego a solas con nueve niveles escritos por manos distintas; la de esta edición intenta darle una visión de conjunto antes de empezar. Una cronología reúne lo que cada nivel cuenta del pasado de la Montaña, para que los reyes, los magos y las ruinas dispersos por el libro encajen en una misma historia. Los motivos para que los personajes acudan a ella salen del propio material de los niveles. El reino de los Reyes, con sus legiones, su corte y sus dioses, estaba repartido por los niveles sin que ninguno lo presentara; ahora tiene su apartado, con ejemplos para llevar la Montaña a otros mundos de campaña. El capítulo explica además cómo cambia la vida en la Montaña mientras los personajes descansan y qué significa, al final del camino, proclamarse Rey de la Montaña. Por último, cuenta por qué no se puede llegar a la cima sin atravesarla, una protección que antes era arbitraria y que ahora tiene causas comprensibles; descubrirlas sirve para saber que la leyenda dice la verdad.
+La leyenda de la Montaña se cuenta igual, con un tono más sobrio, pero el resto del capítulo es nuevo. La introducción original presentaba el lugar; la de esta edición añade una visión de conjunto de los nueve niveles antes de empezar. Una cronología reúne lo que cada nivel cuenta del pasado de la Montaña, para que los reyes, los magos y las ruinas dispersos por el libro encajen en una misma historia. Los motivos para que los personajes acudan a ella salen del propio material de los niveles. El reino de los Reyes, con sus legiones, su corte y sus dioses, estaba repartido por los niveles sin que ninguno lo presentara; ahora tiene su apartado, con ejemplos para llevar la Montaña a otros mundos de campaña. El capítulo explica además cómo cambia la vida en la Montaña mientras los personajes descansan y qué significa, al final del camino, proclamarse Rey de la Montaña. Por último, cuenta por qué no se puede llegar a la cima sin atravesarla, una protección que ahora tiene causas que los personajes pueden descubrir, y descubrirlas sirve para saber que la leyenda dice la verdad.
 
 ### Piedrainerte
 
 El pueblo tenía una maldición cuyo origen no terminaba de estar claro, y varias piezas sueltas que apuntaban hacia ella sin llegar a tocarse: un demonio encerrado, un viejo mago desmemoriado, un libro que nadie podía leer, un paladín que rezaba a escondidas ante una imagen que cambiaba de rostro. En esta edición esas piezas se han unido. La maldición tiene ahora un origen concreto y un lugar preciso en el mapa, y no depende de pactos: el demonio está preso contra su voluntad, y lo que ocurre en el pueblo es la consecuencia de ese encierro. Su influencia sobre los habitantes y los visitantes es más sutil y más fácil de manejar para el director de juego, y explica de paso algunas de las desgracias que el pueblo ya arrastraba.
 
-También se ha buscado que el pueblo resulte más creíble como lugar. Lo que antes era pura magia, como la imposibilidad de construir más allá de los hitos, tiene ahora una explicación física que se deduce del propio paisaje. Además, los niveles de sus habitantes se han rebajado: en la primera edición el pueblo tenía un mago de nivel 16 y un ladrón de nivel 12, más poderosos que casi todo lo que espera en la cima.
+También se ha buscado que el pueblo resulte más creíble como lugar. Lo que antes era pura magia, como la imposibilidad de construir más allá de los hitos, tiene ahora una explicación física que se deduce del propio paisaje. Además, los niveles de sus habitantes se han rebajado para que encajen con los del resto de la Montaña.
 
 Por último, se han cambiado los nombres de casi todos sus habitantes. Muchos de los originales escondían un chiste o un guiño, y desentonaban con el tono de esta edición; los nuevos son nombres al uso de los mundos de fantasía clásicos. Quien conozca la primera edición puede orientarse con la tabla de nombres del final.
 
@@ -60,7 +60,11 @@ El alcantarillado que une media Montaña, sus peligros y las criaturas nacidas d
 
 ### Nivel 3
 
-El dragón enterrado dentro de la Montaña, el pueblo de los hombres lagarto que lo adoran y el lago de ácido de su estómago se mantienen como los planteó su autor, y su texto se ha conservado casi entero. Lo que se ha añadido sirve para explicar al DJ lo que el original daba por sabido. El dragón quedó casi petrificado por un ritual de Azur que no llegó a completarse, lo que explica por qué los personajes caminan por dentro de su cuerpo y por qué este aún reacciona. La Vara de Archimago, enterrada en la isla, sostiene ese ritual. La llave de Ulk-Ultar, que no abría nada en ningún capítulo, abre ahora un depósito con parte del tesoro del dragón, guardado por un Rey posterior que excavó los accesos y la escalerilla de las tripas, de quien el original decía solo que «alguien» la construyó. Las criaturas tienen fichas de _Castles & Crusades_, y la Llamarada, el ácido y las pasarelas tienen reglas concretas. También se dan al DJ maneras de entrar en el pueblo sin asaltarlo, porque el clan entero es demasiado para un grupo que ataque de frente.
+El dragón enterrado dentro de la Montaña, el pueblo de los hombres lagarto que lo adoran y el lago de ácido de su estómago se mantienen como los planteó su autor, y su texto se ha conservado casi entero. Lo que se ha añadido sirve para explicar al DJ lo que el original daba por sabido. El dragón quedó casi petrificado por un ritual de Azur que no llegó a completarse, lo que explica por qué los personajes caminan por dentro de su cuerpo y por qué este aún reacciona. La Vara de Archimago, enterrada en la isla, sostiene ese ritual. La llave de Ulk-Ultar, que no abría nada en ningún capítulo, abre ahora un depósito con parte del tesoro del dragón, guardado por un Rey posterior que excavó los accesos y la escalerilla de las Tripas, de quien el original decía solo que «alguien» la construyó. Las criaturas tienen fichas de _Castles & Crusades_, y la Llamarada, el ácido y las pasarelas tienen reglas concretas. También se dan al DJ maneras de entrar en el pueblo sin asaltarlo, porque el clan entero es demasiado para un grupo que ataque de frente.
+
+### Nivel 4
+
+El Gran Pasaje, el valle del cielo falso, las bestias del Yermo que el agua quema y los supervivientes divididos se mantienen como los planteó su autor, igual que la mayor parte de sus salas. Lo que ha cambiado es la razón de todo ello. En la primera edición, el Hechicero hacía un experimento para averiguar si la maldad es innata; ahora el valle es la cárcel secreta del último Rey de la Montaña, donde guardaba sin memoria a unos asesinos que despertaba cuando los necesitaba. Así el nivel se une a la historia de la Montaña y el Hechicero de los niveles 4 y 6 tiene ahora nombre. Por el mismo motivo se han aterrizado en la fantasía clásica las Cornucopias, los teleportadores y el portal a otro plano, y se han retirado las bromas. Las criaturas y los cuatro criminales tienen fichas de _Castles & Crusades_, ajustadas a personajes de nivel 4 a 6, y lo que antes se dejaba a criterio del DJ, como qué hace un criminal al recuperar la memoria o cómo se cierra el agujero del techo, tiene ahora respuesta.
 
 ## Nombres cambiados
 
@@ -99,6 +103,14 @@ Muchos nombres de la primera edición escondían un chiste o un guiño. La @tbl:
 | [Piedra Filosofal]{.sub} | Piedra Negra |
 | [Vestiduras del Rey]{.sub} | manto de mando |
 | [sala de la marmota]{.sub} | sala del reloj de arena |
+| **Nivel 4** | |
+| [Conformistas]{.sub} | la gente de la Cascada |
+| [Curiosos]{.sub} | los Desterrados |
+| [Dorados]{.sub} | los Portadores |
+| [Culo Bonito]{.sub} | Paso Ligero |
+| [Ojoz Azulez]{.sub} | Ojos Azules |
+| [Orejaz Amarillaz]{.sub} | Orejas Amarillas |
+| [teleportadores]{.sub} | arcos de paso |
 :::
 
 _Estas secciones se irán completando a medida que avance la revisión del resto de capítulos._

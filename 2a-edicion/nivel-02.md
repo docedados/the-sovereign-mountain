@@ -21,7 +21,7 @@ Dado que este es un nivel no unificado, al que se puede acceder desde muy distin
 | Sala | Conexión |
 |:--:|:--|
 | 1 | Una escalerilla sube a la [sala 4 del nivel 8](./nivel-08.md), la cripta del rey Ludovico |
-| 2 | Del techo puede caer lo que hay en la [sala 4 del nivel 3](./nivel-03.md), el aparato digestivo del dragón |
+| 2 | Del techo puede caer lo que hay en la [sala 4 del nivel 3](./nivel-03.md), las Tripas del dragón |
 | 4 | Una escalerilla sube a la [sección 1 del nivel 5](./nivel-05.md), el Pozo |
 | 5 | Un tobogán baja desde la trampa del balcón de la [sala 5 del nivel 1](./nivel-01.md); no se puede subir por él |
 | 7 | Un foso baja desde la [sala 12 del nivel 6](./nivel-06.md), la biblioteca del depósito del Hechicero |
@@ -30,7 +30,7 @@ Dado que este es un nivel no unificado, al que se puede acceder desde muy distin
 | 11 | Una escalerilla sube al [exterior de la Montaña](./exterior.md) |
 | 12 | El pozo baja hasta el Inframundo |
 | 14 | Un agujero tapado con tablones da al nivel 5 |
-| 15 | Una escalerilla sube a la [zona 2 del nivel 4](./nivel-04.md) |
+| 15 | Una escalerilla sube a la [sala 2 del nivel 4](./nivel-04.md) |
 | 17 | Una escalerilla, hoy sin sus tramos de abajo, sube a la [sala 4 del nivel 3](./nivel-03.md) |
 :::
 
@@ -232,7 +232,7 @@ Los monstruos corrosivos son criaturas extrañas, parecidas a un armadillo gigan
 
 ### 15. La escalerilla roída
 
-Estas escalerillas ascienden a la [zona 2 del nivel 4](./nivel-04.md), y hasta ellas ha llegado el monstruo corrosivo, por lo que están en bastante mal estado: faltan algunos escalones y los demás pueden romperse con mucha facilidad. Hay una probabilidad de 1–8 en 1d20, invariable, de que se rompa algún escalón al paso de cada personaje. La caída es la misma que en la sala 1.
+Estas escalerillas ascienden a la [sala 2 del nivel 4](./nivel-04.md), y hasta ellas ha llegado el monstruo corrosivo, por lo que están en bastante mal estado: faltan algunos escalones y los demás pueden romperse con mucha facilidad. Hay una probabilidad de 1–8 en 1d20, invariable, de que se rompa algún escalón al paso de cada personaje. La caída es la misma que en la sala 1.
 
 ### 16. La represa
 

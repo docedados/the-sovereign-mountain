@@ -65,7 +65,7 @@ Imaginamos que aquí todos somos adultos y que no hace falta comentarlo, pero po
 
 Esta sección reúne lo que los distintos niveles cuentan del pasado de la Montaña. Es información para el DJ: los personajes solo conocen la leyenda.
 
-Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden de nivel, porque nadie recuerda bien cuál de ellos vino antes. El DJ puede ordenarlos como prefiera; solo el Rey que excavó el dragón tiene que ir después de Azur.
+Azur, Ludovico y Kramaghar aparecen en la @tbl:historia por orden de nivel, porque nadie recuerda bien cuál de ellos vino antes. El DJ puede ordenarlos como prefiera; solo el Rey que excavó el dragón tiene que ir después de Azur, y todos van antes del Rey Sin Rostro.
 
 ::: striped span
 : Historia de la Montaña {#tbl:historia}
@@ -77,10 +77,11 @@ Azur, Ludovico, Kramaghar y el Hechicero aparecen en la @tbl:historia por orden 
 | El Rey que excavó el dragón | Un Rey posterior, cuyo nombre se ha olvidado, manda excavar hasta el dragón y saca una parte pequeña de su tesoro. Muere en la guerra contra los hombres lagarto, que se instalan en el cuerpo del dragón y lo adoran como a un dios. | El depósito cerrado de las tripas del dragón y la llave de Ulk-Ultar. | Nivel 3 |
 | Ludovico | Rey enano. Tras décadas de reinado pierde la razón y construye su cripta; despeña a todos los que trabajaron en ella el «día en que llovían personas». | La cripta, saqueada en parte, y los relojeros que guardan lo que queda del tesoro. | Nivel 8 |
 | Kramaghar | Mago que intenta llegar a la cima. Perseguido por otros aventureros, falla un conjuro de desorientación y queda atrapado en su propio laberinto. | Su espíritu enloquecido, que sigue vagando por el laberinto. | Nivel 7 |
-| El Hechicero | Mago que usa la Montaña como almacén y laboratorio. Crea un paraíso artificial poblado de criminales sin memoria, que se arruina con la llegada del Aire Irisado. | Su depósito, cuidado por gólems, y los supervivientes del experimento. | Niveles 4 y 6 |
-| El Rey Sin Rostro | Último Rey de la Montaña. Muere en un ritual fallido que derrumba una de las torres de la cima, y unos demonios hacen olvidar a todos que murió allí. | La Torre Derrumbada y su cadáver. | Nivel 9 |
+| El Rey Sin Rostro | Último Rey de la Montaña, un hechicero poderoso que nunca mostró la cara. Guarda sus tesoros en un depósito cuidado por gólems y construye junto al Gran Pasaje una cárcel secreta, donde encierra sin memoria a los peores criminales de su tiempo y despierta a algunos para que hagan sus trabajos sucios. Muere en un ritual fallido que derrumba una de las torres de la cima, y unos demonios hacen olvidar a todos que murió allí. | Su depósito y su cárcel, que siguen funcionando sin él; la Torre Derrumbada y su cadáver. | Niveles 4, 6 y 9 |
 | El interregno | Hace décadas que la Montaña no tiene rey. Las regiones vecinas se han independizado y las legiones se han disgregado: el centurión Norens se llevó a la XIII Legión de Kangg a las cuevas de los micónidos, y la cima está dividida entre los Leales y las Barracas. | La situación actual. | Todos |
 :::
+
+**El Rey Sin Rostro y el Hechicero.** Los niveles 4 y 6 hablan de un hechicero sin nombre: el que guardaba sus cosas en el depósito del nivel 6, construyó los pasillos del nivel 7 y levantó la cárcel del nivel 4. Es el Rey Sin Rostro, pero ningún nivel lo dice a los personajes. Para descubrirlo tienen que juntar pistas de varios sitios: el trono de la sala de observación y el archivo de los gólems, que siempre lo llaman «el Rey» (nivel 4); los tapices con sus conquistas y el fantasma de su amante, Irenra (nivel 6), y la Torre Derrumbada, donde está su cadáver con el yelmo de espejo (nivel 9).
 
 ## El reino de la Montaña
 

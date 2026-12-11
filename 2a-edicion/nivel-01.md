@@ -20,8 +20,8 @@ Un grupo de nivel bajo no puede enfrentarse abiertamente a una facción entera. 
 |:--:|:--|
 | 0 | Lleva al [exterior de la Montaña](./exterior.md) |
 | 5 | Conecta con la [sala 5 del nivel 2](./nivel-02.md) |
-| 7 | Conecta con la [sala 1 del nivel 3](./nivel-03.md): La boca del Dragón |
-| Salida al sureste (entre las salas 4 y 13) | Desemboca en el [Gran pasaje del nivel 4](./nivel-04.md) |
+| 7 | Conecta con la [sala 1 del nivel 3](./nivel-03.md), la Boca del dragón |
+| Salida del lado este más al sur (entre las salas 4 y 13) | Desemboca en el Gran Pasaje, en la [sala 1 del nivel 4](./nivel-04.md) |
 | 11 | Tiene una trampilla oculta a la [sala 9 del nivel inferior: el nivel 2](./nivel-02.md) |
 :::
 
@@ -190,7 +190,7 @@ Quien se mueva entre los mecanismos sin un técnico que lo guíe, o luche o corr
 
 En el hipotético (e improbable) caso de que alguien consiguiera destruir o detener a la Gran Máquina, todos los Siervos caerían al suelo y allí se quedarían, sin moverse, a la espera de unas órdenes que ya no llegan; solo obedecerían a quien tuviera el Plan. Además, la Máquina es la que sube el agua de la fuente del jardín (sala 5) y la que sostiene abiertas las hojas de la puerta de plata (sala 0). Al detenerse, la fuente se seca y la puerta se cierra poco a poco, en 1d6 horas; ya no se podrá volver a abrir, y para salir de la Montaña habrá que buscar otro camino. Es posible que otros niveles de la Montaña Soberana, o incluso la propia Montaña, se vieran afectados también por esta circunstancia, a discreción del DJ.
 
-Un poco al norte de la Gran Máquina se encuentra la salida sureste del nivel, representada en el mapa con una flecha.
+Un poco al norte de la Gran Máquina está la salida que baja al Gran Pasaje: es la flecha del lado este del mapa que queda más al sur.
 
 ### 5. El jardín
 

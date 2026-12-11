@@ -46,14 +46,14 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 |:--:|:--|:--|:--:|
 | 1 | «Uno de los reyes de la Montaña arrojó al vacío a quienes le construyeron la tumba, para que nadie supiera llegar a ella. Algunos sobrevivieron.» | Cierto. Es el rey Ludovico; los supervivientes guiaron después a los saqueadores. | 8 |
 | 2 | «A quien muere en la Montaña hay que enterrarlo en el cementerio del exterior con alguna gema o algo de valor que encontrara dentro. Si no, una maldición persigue a quienes lo entierran.» | Falso. El cementerio existe y tiene su propia maldición, pero no es esa. | Exterior |
-| 3 | «Hay un pasaje que baja muy deprisa a los niveles más profundos, y es también la forma más rápida de salir de ellos. Lo cierran unas puertas enormes con relieves de enanos.» | En parte. Es el Gran Pasaje, entre los niveles 1 y 5; hoy está derrumbado. | 4 |
+| 3 | «Hay un pasaje que baja muy deprisa a los niveles más profundos, y es también la forma más rápida de salir de ellos. Lo cierran unas puertas enormes con relieves de enanos.» | En parte. Es el Gran Pasaje, entre los niveles 1 y 5. No está derrumbado, pero hoy está cortado: los arcos de paso que lo cruzaban se apagaron, y lo han invadido las bestias del Yermo. | 4 |
 | 4 | «Hay bandidos que asaltan a quienes van o vienen de la Montaña. Usan trampas.» | Cierto (infortunio 2). | Camino |
 | 5 | «En lo hondo de la Montaña hay una puerta de hierro con un rostro que plantea acertijos. Quien acierta, pasa.» | En parte. La puerta existe y le gustan los acertijos, pero no deja pasar a nadie. | 5 |
 | 6 | «Un hechicero guarda sus cosas en uno de los niveles, y lo vigilan unos ingenios mecánicos que piensan.» | Cierto. Son los gólems del depósito. | 6 |
 | 7 | «En las alcantarillas vive un monstruo que corroe el metal. Duerme escondido en su guarida.» | En parte. Es el monstruo corrosivo, pero no siempre está en su guarida. | 2 |
 | 8 | «En Piedrainerte no aceptan monedas, solo lingotes. Y hay casas vacías en las que nadie debe dormir.» | Cierto. | Piedrainerte |
 | 9 | «Una gran bestia duerme desde hace siglos dentro de la Montaña. Una raza de hombres reptil la adora y guarda tesoros a su alrededor.» | En parte. El dragón Shamarakan está casi convertido en piedra y nadie sabe si vive; los hombres lagarto lo adoran. Lo poco que se ha hallado de su tesoro está bajo llave en el depósito de la sala 4. | 3 |
-| 10 | «Cuidado con las flores grandes: a veces vuelan.» | Cierto. Son las flores ácidas. | 4 |
+| 10 | «Cuidado con las flores grandes: a veces vuelan.» | Cierto. Son las flores ácidas, unas bestias del Yermo. | 4 |
 | 11 | «Hay un altar que, si se toca con las manos desnudas, vuelve a uno inmune a las armas.» | Falso y peligroso. Con las manos desnudas provoca una furia asesina; la inmunidad, de un día, la da tocarlo con las manos manchadas de sangre humana. | 6 |
 | 12 | «Hace unos años, una tribu de orcos entró en la Montaña para conquistarla y nunca más se supo de ella.» | Cierto. Es la tribu del Ojo Roto, hechizada ante una llama. | 1 |
 | 13 | «Los hombres reptil de la Montaña raptan a gente de las aldeas cercanas y se la llevan dentro con vida.» | Cierto. Son los cautivos de Ulk-Ultar. | 3 |

@@ -1,550 +1,573 @@
 
 # Nivel 4: Aire Irisado
 
-Este nivel fue hasta hace poco una especie de campo de experimentación sociológica. Decidido a encontrar la verdadera naturaleza de los seres inteligentes, el Hechicero del nivel 7 decidió crear un ambiente aislado y autosuficiente, poblarlo con seres inteligentes y observar qué pasaba. Su teoría era que el mal y la crueldad eran consecuencia ,en un primer momento, de la lucha diaria para cubrir las necesidades básicas y, posteriormente, de la educación que las sociedades, progenitores y dioses imprimían en los seres. Pero ¿qué pasaría si se quitaran todos esos factores externos? ¿Seguiría habiendo buenos y malos, crueldad y nobleza?
+Hace siglos, los enanos excavaron un gran túnel para que las carretas subieran por dentro de la Montaña desde las granjas subterráneas hasta la puerta, a cambio de una moneda de plata por viaje. Lo llamaron el Gran Pasaje, y durante generaciones los viajeros lo recorrieron sin más peligro que el peaje. Hoy nadie lo usa. En la puerta, los goblins han pintado un aviso: «Derrumbado, no entrar, bichos derriten». Los que se han asomado cuentan que dentro el aire brilla como el aceite cuando uno se mueve, y que hay flores que vuelan.
 
-Para ello acondicionó las cuevas de este nivel y las encantó con ilusiones, de tal forma que parecieran una campiña bucólica con sus bosques, sus praderas y su río (aunque éste es real). También aprovechó el Gran Pasaje que comunicaba el nivel 1 con el 5 para crear allí la zona de mantenimiento, llena de objetos encantados y sirvientes golems que proveerían todas las necesidades básicas de los sujetos del experimento. No faltarían la comida, la bebida, la ropa y el sitio donde resguardarse. El paraíso terrenal, vamos. 
+::: span-2-right
+![Mapa del valle, salas 9 a 20](./img/nivel-04-01.png){#fig:mapa-nivel-4-a}
+:::
 
-Luego empezó a secuestrar a criminales y marginados de todas las razas inteligentes que encontró en el continente. Los traía al complejo y les borraba todos los recuerdos de sus vidas antes de soltarlos en su paraíso. Trajo especímenes masculinos y femeninos de enanos, elfos, humanos, gnomos, orcos, trasgos y grantrasgos.
+::: span-2-right
+![Mapa del Gran Pasaje y la zona de mantenimiento, salas 1 a 8 y 21 a 27](./img/nivel-04-02.png){#fig:mapa-nivel-4-b}
+:::
 
-Y sorprendentemente el experimento funcionó bastante bien, al menos al principio. Al no haber competencia por la comida ni el refugio, ni tener experiencia previa negativa sobre los demás, las relaciones eran amistosas y fluidas incluso entre individuos de distintas especies. Se fueron formando grupos simplemente por afinidad, y al no haber nada que envidiar ni que pudiera producir conflictos (ni siquiera había celos), la comunidad vivía en perfecta armonía. 
+::: striped span-top
+: Conexiones del nivel 4 {#tbl:conexiones-nivel-4}
 
-Así que la teoría era cierta, pero... ¿se podría prolongar este estado primordial? La cosa no era tan sencilla por un factor muy importante: el aburrimiento. Con nada que hacer para garantizar la subsistencia, los especímenes se aburrían. Descubrieron el sexo y se dedicaron a él con entusiasmo, pero al poco empezaron los embarazos y el problema de una súbita multiplicación de la población, que el Hechicero solucionó esterilizando mágicamente a todos los individuos. Pero también quiso ofrecerles otras distracciones, y les introdujo materiales para que desarrollaran por sí solos las artes o las competiciones deportivas. Y todo iba más o menos estable... hasta que llegó el Aire Irisado y sus horrores.
+| Sala | Conexión |
+|:--:|:--|
+| 1 | El túnel sube hasta la salida del lado este del [nivel 1](./nivel-01.md), la que está más al sur, entre las salas 4 y 13 |
+| 2 | Bajo la tapa de una alcantarilla, una escalerilla baja a la [sala 15 del nivel 2](./nivel-02.md) |
+| 7 | Una puerta enana sellada da a unas escaleras que suben a la [sala 1 del nivel 8](./nivel-08.md), la cripta del rey Ludovico. Solo se abre desde arriba |
+| 8 | La puerta de hierro da a la [sección 1 del nivel 5](./nivel-05.md), el Pozo |
+| 23 | Una rampa sube a la [sala 1 del nivel 6](./nivel-06.md), el depósito del Hechicero |
+:::
 
-¿Qué pasó con los especímenes, gentes que no sabían lo que era la violencia o el miedo? ¿Qué pasó con las instalaciones del experimento, tanto la propia utopía como todo lo que la mantenía?
+## Historia del nivel
 
-## El Aire Irisado
+Esta es la historia verdadera, para el DJ. Los personajes solo conocen lo que se cuenta del Gran Pasaje.
 
-Se trata de la atmósfera del otro plano. Es un aire menos transparente que el normal, y cualquier movimiento rápido provoca una estela de colores irisados, como si se estuviera moviendo en una balsa de aceite. No impide el movimiento ni lo dificulta, pero desde luego hace que cualquier movimiento sea más evidente. En términos de juego, supone un +2 a la tirada de sorpresa y a la de esconderse de los halflings, así como un +10% a la tirada de esconderse de los ladrones, al menos las tres primeras ocasiones que se hagan estas tiradas. Después se supone que todos los personajes han aprendido a minimizar la estela que provocan y se pueden esconder y sorprender al enemigo con normalidad.
+El Gran Pasaje unía el nivel 1 con el nivel 5. Hace más de treinta años, el último Rey de la Montaña, el Rey Sin Rostro (véase la _Historia de la Montaña_ en la [introducción](./introduccion.md)), decidió aprovecharlo. El Rey era un hechicero poderoso, el mismo que guardaba sus cosas en el depósito del nivel 6. Junto al Pasaje agrandó con magia una caverna inmensa y la encantó con un cielo y un sol falsos, bajo los que crecían la hierba, los huertos y los frutales. Después tapió un tramo del Pasaje, construyó en él una zona de mantenimiento y puso un arco de paso a cada lado del tramo, ocultos con una ilusión. Los viajeros cruzaban de un arco al otro creyendo que el túnel seguía, y nunca supieron lo que había detrás de las paredes.
 
-Esta atmósfera es la que permite que exista toda la extraña ecología que ha colonizado el nivel. La genera un gigantesco monstruo que vive en la zona 20, con lo que matarlo haría que se asfixiaran todos los demás bichos en cuestión de horas. 
+La caverna era una cárcel. El Rey encerraba en ella a quienes no le convenía ejecutar ni soltar: los peores criminales de su tiempo, traídos de todos los rincones del mundo, y un buen número de presos menores, ladrones, desertores y deudores que daban a la cárcel su apariencia corriente. A cada uno le quitaba los recuerdos y los guardaba en una figurilla de cristal. Sin memoria, bien alimentados y bajo un sol que nunca faltaba, los presos no sabían que lo eran. Creían haber vivido siempre en aquel valle, y nadie intentaba escapar. No hacían falta carceleros: unos gólems cubiertos de oro, a los que los presos llaman los Portadores, cultivaban los huertos, cuidaban los animales y les llevaban la comida tres veces al día. Otros gólems, los escribas, vigilaban el valle desde la zona de mantenimiento y lo anotaban todo.
 
-Otra de las debilidades de esta fauna es el agua, que es como un ácido para todos ellos. Rociarlos con agua hace que se quemen como si estuvieran ardiendo. Salpicarlos les provoca 1d4, un chorro desde un odre 2d6, acertarles vertiendo un caldero les haría 3d12. Esta debilidad es común a todos los bichos extraños.
+Pero la cárcel tenía además un uso secreto. Los criminales más temibles no estaban allí por sus crímenes, sino porque eran los mejores matando. El archivo de los escribas los llama los Durmientes. Cuando el Rey necesitaba un trabajo que no podía firmar con su nombre, despertaba a uno: le devolvía los recuerdos rompiendo su figurilla, lo armaba con su propio equipo, lo ataba con un conjuro de _Geas_ y lo enviaba a cumplir su encargo. Al volver, le quitaba otra vez la memoria y lo devolvía al valle.
 
-## Mapas del nivel
+Hace décadas que el Rey desapareció, y la cárcel siguió funcionando sin él. Los Portadores siguieron sembrando y repartiendo la comida, y los presos siguieron viviendo en paz, envejeciendo sin saber por qué estaban allí.
 
-![](./img/nivel-04-01.png)
+Hace tres años, la magia del cielo falso, que nadie mantenía, se rasgó. Por el desgarro se abrió un paso a otro mundo, un yermo sin agua cuyo aire brilla como el aceite al moverse, y por él cayó un Árbol Zancudo todavía pequeño. El Árbol exhala el aire de su mundo, el Aire Irisado, y con él llegaron las bestias del Yermo. Aquella noche murieron muchos presos. Los que llegaron a la cascada se refugiaron tras ella, y más tarde expulsaron a los que querían salir a enfrentarse a las bestias: hoy son la gente de la Cascada y los Desterrados.
 
-![](./img/nivel-04-02.png)
+Medio año después, uno de los Portadores enloqueció en la sala 27 y, a golpes, sacó de su sitio la bola de cuarzo que mantiene los arcos de paso. Los arcos se apagaron justo cuando los cruzaba un elfo, y el Gran Pasaje quedó cortado.
 
-## Conexiones con otros niveles
+Ahora la cárcel se muere de hambre. Las bestias devoran los huertos y los animales, y los Portadores, que llevan décadas sin que nadie los repare, se rompen uno tras otro.
 
-* Zona 1: conecta con la salida suroeste del [nivel 1](./nivel-01.md), entre la sala 4 y la sala 13.
-* Zona 2: una alcantarilla conecta con la [sala 15 del nivel 2](./nivel-02.md).
-* Zona 8: conecta con la [sección 1 del nivel 5](./nivel-05.md): el pozo.
-* Zona 23: conecta con la [sala 1 del nivel 6](./nivel-06.md).
+## Cómo es el nivel
 
-## Zona transitable del gran pasaje
+El nivel tiene tres partes:
 
-1. **La gran puerta oxidada**
+* **El Gran Pasaje (salas 1 a 8)**: el túnel enano, cortado por los arcos de paso apagados de las salas 6 y 7. El Aire Irisado ha llegado hasta aquí, y con él las bestias.
+* **El valle (salas 9 a 20)**: la caverna del cielo falso. Aquí están la gente de la Cascada, los Desterrados, las bestias del Yermo y el Árbol Zancudo.
+* **La zona de mantenimiento (salas 21 a 27)**: el tramo tapiado del Pasaje, donde viven los gólems. Se llega buceando desde el río (sala 14) o por la rampa del nivel 6 (sala 23). Aquí están las figurillas, el equipo de los presos, el archivo y el trono del Rey.
 
-   El túnel, procedente del nivel 1, acaba en una inmensa puerta de metal de doble batiente. La superficie está marrón de orín y brillante de la humedad, y el suelo cercano a la puerta está cubierto por un charco de agua, no muy extenso, de menos de un dedo de profundidad.En el relieve de la puerta, bajo dos gigantescas argollas oxidadas que cuelgan de las narices de dos rostros barbudos, aún se pueden distinguir en Enano las palabras “El gran pasaje”. Las bocas de los rostros son ranuras por las que se pueden echar monedas.
+Desde el nivel 1, los personajes entran por la sala 1. Desde el nivel 5, por la sala 8, pero con los arcos apagados solo llegan a la sala 7. Desde el nivel 2, por la alcantarilla de la sala 2. Desde el nivel 8, por la puerta enana de la sala 7.
 
-   Hace muchísimo tiempo los enanos excavaron y construyeron este túnel para comunicar el nivel 1 con el 5, donde está la granja subterránea, y facilitar el trasiego de carretas para comerciar con el exterior... a cambio de una moneda de plata.. Sin embargo, varias pintadas en las paredes en goblin avisan: “Derrumbado, no entrar, bichos derriten.”
+::: note
+**Los arcos de paso** son teleportadores. Quien cruza uno aparece al instante en el otro, y una ilusión le hace creer que sigue por el mismo túnel. Funcionan mientras la bola de cuarzo esté en su hornacina, en la sala 27. Los pequeños de la sala 15 funcionan igual, pero solo en un sentido: traen animales de fuera de la Montaña al valle.
+:::
 
-   La puerta pesa mucho pero no está atrancada. Se abrirán solas si alguien introduce una moneda de plata en la boca de un enano. También se puede utilizar la magia, aunque las hojas pueden abrirse hacia el nivel 1 tirando de las argollas... eso sí, superando una tirada de Fuerza superior a 35 para conseguir moverlas. Pueden tirar juntos hasta dos personajes.
+### El Aire Irisado
 
-   Al abrirse se revelará una fina cortinilla de agua que tendrán que atravesar si quieren pasar al otro lado. Pero tranquilos, que es agua normal y no cae tanta como para apagar las antorchas. 
+Es el aire del Yermo. Es algo más denso que el normal y lleva gases que se vuelven visibles cuando se agitan: cualquier movimiento deja en él una estela de colores, como si se moviera uno dentro de una balsa de aceite. Cuanto más rápido el movimiento, más intensa la estela. Se respira sin problemas, pero no resiste el agua: cualquier cortina de agua o nube de humedad lo detiene. Por eso no ha pasado de la cascada de la sala 1 hacia el nivel 1, ni del pasillo bajo el agua hacia la zona de mantenimiento.
 
-2. **El umbral del Gran Pasaje**
+La estela hace casi imposible pasar desapercibido, pero también permite ver desde lejos cualquier cosa que se mueva, siempre que haya luz para ver los colores. Quien se mueve a velocidad normal no puede esconderse ni sorprender a nadie. A media marcha puede intentarlo, pero el nivel de desafío de la prueba sube 2. Muy despacio, de puntillas, la prueba es normal.
 
-   Tras la puerta se abre un pasillo de piedra muy ancho, por el que cabrían sin problemas cuatro carretas puestas lado a lado. El suelo está completamente mojado por la cortina de agua que se derrama sobre la puerta, la cual mana de una grieta en el techo de medio cañón del pasillo. Sin embargo, el agua no llega a hacer charco porque se vierte por una tapa de alcantarilla, que llevará a la [sala 15 del nivel 2](./nivel-02.md) si se abre.De este lado de la puerta, a la altura de donde estarían las bocas de los enanos, hay dos cajas donde se recogían las monedas que servían para abrir las puertas. Hoy día están reventadas y saqueadas, nada más que estarán las monedas que hayan introducido los propios aventureros.
+Las bestias del Yermo cazan siguiendo las estelas, y la velocidad del grupo cambia la tirada de encuentros (véase _Encuentros en el valle_).
 
-   En cuanto los PJs se muevan notarán que aquí dejan una especie de estela de colores en el aire, como si estuvieran sumergidos en un aceite invisible. Cuanto más rápido el movimiento, más intensos los colores irisados de la estela que se formará. Esta estela es la señal de que acaban de entrar en la atmósfera que hace posible la existencia de las extrañas criaturas que han invadido este nivel. Es perfectamente respirable, pero es un poco más densa y contiene algunos gases mezclados que se hacen visibles cuando se alteran súbitamente. Sin embargo no resiste el contacto con humedad o con agua, con lo que cualquier nube o cortinilla de agua puede servir para que no se propague más allá.
+### El agua
 
-   Estaría bien que el DJ incida sobre esta estela que produce cualquier movimiento siempre que pueda, ya que es una característica de todo el nivel. Además, la estela hace muy difícil pasar desapercibido, a menos que los movimientos sean exageradamente lentos. Esto funciona en contra y a favor de los PJs, ya que también hará muy sencillo avistar cualquier movimiento a lo lejos... siempre que haya luz para ver los colores, claro.
+El agua quema a todas las criaturas del Yermo como si fuera ácido. Salpicarlas les hace 1d4 puntos de daño; un chorro desde un odre, 2d6, y vaciarles encima un caldero, 3d12. Para acertar hace falta un ataque a distancia; un odre alcanza unos 3 metros. Ninguna bestia del Yermo se acerca al río ni a las cascadas.
 
-3. **Las flores ácidas**
+### Qué puede pasar en el nivel
 
-   Tras unos metros las paredes del pasaje dejan de estar acabadas pulcramente, al estilo enano, y empiezan a parecer que están derretidas de forma irregular. Un poco más adelante verán unas grandes flores, similares a nenúfares de color pastel, en ambas paredes, suelo y techo. En cuanto pasen cerca habrá una súbita explosión irisada procedente de las flores. ¡Se mueven todas en dirección a ellos, hinchándose y deshinchándose como medusas!
+La gente de la Cascada pide a los personajes que traigan de vuelta a dos de los suyos y que tapen el agujero de la sala 4 si lo han abierto. Los Desterrados les piden ayuda para robar la comida de los de la Cascada, a cambio de enseñarles a sobrevivir a las bestias. Ninguno sabe que es un preso ni que entre ellos hay asesinos. Lo que hagan los personajes con lo que descubran es el centro del nivel:
 
-   Hay el doble de flores que de PJs.
+* **El hambre.** Si nadie hace nada, en 1d4 + 2 meses dejará de llegar comida y los presos empezarán a morir. Se puede remediar matando al Árbol, para que los huertos vuelvan a dar fruto en una estación; llevando a los Portadores rotos de la sala 22 a recargarse en el nivel 6, o sacando a los presos de la Montaña.
+* **El Árbol y el desgarro.** Matar al Árbol acaba con las bestias que hay en el valle, pero por el desgarro seguirán cayendo otras, y en ocho días puede caer otro retoño. Cerrar el desgarro desde el trono de la sala 25 impide que lleguen más, pero apaga el sol falso: sin él, los huertos mueren y el valle queda a oscuras.
+* **Las figurillas.** Romper la figurilla de un preso le devuelve los recuerdos. Para casi todos es solo una tragedia: un ladrón o un desertor descubre que lleva treinta años preso. Para los Durmientes es despertar a un asesino que ya no está atado por ningún _Geas_ ni debe obediencia a ningún Rey vivo. Cada Durmiente indica qué hace al despertar.
+* **Las recompensas.** Por algunos Durmientes todavía se ofrece una recompensa (véase la sala 26). Llevárselos supone despertarlos o arrastrar fuera a una persona que no recuerda haber hecho nada. Arlayna Meriondel es la presa del cazador de recompensas del gancho 5 de la introducción, _Los desaparecidos_.
+* **Los arcos de paso.** Volver a poner la bola de cuarzo en su sitio reabre el Gran Pasaje entre los niveles 1 y 5. El Portador loco de la sala 27 la volverá a sacar si nadie lo detiene.
 
-   **Flor ácida**
-   ```
-   Estadísticas: las de una Avispa Gigante, con el ataque especial que vemos en la descripción.
-   Descripción: A primera vista parecen flores, pero en realidad son unas criaturas bulbosas, con seis alas semejantes a pétalos que rodean un cuerpo alargado y palpitante. Aletean como si fueran medusas, y se desplazan por el aire como tales. La boca la tienen en la base, donde estaría el tallo en una flor normal, y se alimentan de la piedra y los metales férricos (pero no metales preciosos), disolviéndolos con ácido y sorbiendo los jugos. En este plano han probado la sangre y les ha gustado su sabor metálico, por lo que atacarán sin dudarlo a cualquier ser vivo. 
-   Si impactan en un ataque, las flores se enganchan a su presa y comienzan a disolver la armadura, si existe. El daño del ataque se aplica sobre la armadura (añadiendo a la CA o reduciendo el bonificador, en función del sistema que se utilice), y luego sobre la carne. Una Flor enganchada pasa a tener CA 9 para golpearla. Sólo se desengancharán si mueren. 
-   Como el resto de la fauna extraña, son vulnerables al agua, como vimos al principio.
-   No tienen tesoro.
-   ```
+## Encuentros en el valle
 
-4. **El túnel chuperreteado**
+Por cada 10 minutos que los personajes pasen en el valle fuera del río y de las cascadas, el DJ tira 1d20 en la @tbl:encuentros-nivel-4. Si el grupo va a media marcha, resta 2 a la tirada; si va muy despacio, de puntillas, resta 4, y si corre, suma 4.
 
-   Hacia la izquierda, si se viene desde la zona 3, se abre de pronto una oquedad profunda, de forma irregular, también como si se hubiera producido derritiendo la roca. Parece un túnel que retrocediera ligeramente, suficientemente alto como para que quepa perfectamente un humano desplazándose a cuatro patas. Por el suelo discurre lo que parece una formación rocosa, del grosor de un cabo marinero, que viene de más adelante del Pasaje y se introduce en la oquedad.
+::: striped span-bottom
+: Encuentros en el valle {#tbl:encuentros-nivel-4}
 
-   Pero lo que más llama la atención es que se puede escuchar claramente música y voces masculinas y femeninas cantando una canción que nadie reconocerá, sobre el rumor de una corriente de agua. El sonido parece que proviene de lo profundo del túnel...y si prestan atención (tirada de escuchar con éxito) escucharán también un leve sonido rasposo, como si algo blando rozara contra la piedra una y otra vez.
+| 1d20 | Encuentro | Qué ocurre |
+|:--:|:--|:--|
+| 2 o menos | Nada | |
+| 3–4 | Dos encuentros | El DJ tira dos veces más. Las primeras bestias están a punto de caer sobre el grupo cuando llegan las segundas y las devoran delante de los personajes. Pueden ser del mismo tipo. |
+| 5–8 | Flores ácidas | 1d10 flores ácidas posadas en el camino del grupo. |
+| 9–12 | Erizos rodantes | Entre la hierba asoman lo que parecen rocas. Son 1d6 erizos rodantes que esperan una presa. |
+| 13–14 | Langoescorpiones | 1d3 langoescorpiones tantean los matorrales. Su estela se ve desde lejos y no sorprenden. Si ven al grupo, van a por él. |
+| 15–16 | Discos translúcidos | 1d4 discos translúcidos flotan despacio sobre la zona e intentan acechar al grupo desde arriba. |
+| 17–18 | Gusanos miméticos | 1d6 gusanos miméticos. Lo primero que hacen es intentar comunicarse (véase la sala 18). |
+| 19 | Desterrados | 1d3 Desterrados que van de su campamento al claro de los dibujos (sala 17). Se mueven tan despacio que no levantan estela, y es más fácil que sorprendan ellos al grupo que al revés. |
+| 20 o más | Portadores | Una comitiva de 8 Portadores avanza con 4 cofres de comida, levantando una estela que se ve desde muy lejos. Las bestias los dejan en paz. |
+:::
 
-   La oquedad mide unos seis metros de longitud, y al final se distinguen unos pequeños agujeros en la roca derretida, que se ven perfectamente porque parece haber luz al otro lado. La música, las voces y el rumor del agua se escuchan más cercanos... y el sonido rasposo también. Desde la mitad del túnel podrán ver que en el extremo de la nervadura hay una pequeña nube irisada: hay movimiento. Si se acercan más, verán que el extremo de la nervadura rocosa se mueve como un gusano lento y gordo, empapando de líquido verdoso toda la pared final y raspándola incansablemente... 
+**La comitiva de los Portadores.** Si se dirige a la cascada (sala 9), salen de entre los matorrales seis Desterrados, se suben a tres de los cofres, los abren y tiran la comida por el suelo. Los Portadores no se defienden: recogen la comida sucia para llevársela de vuelta a la zona de mantenimiento. Los dos que llevan el último cofre corren hacia la cascada, y antes de que los Desterrados los alcancen aparecen tres langoescorpiones atraídos por el jaleo. Los Desterrados los rocían con sus odres y los langoescorpiones acaban marchándose. Esto ocurre si los personajes se limitan a mirar. Si la comitiva va al campamento de los Desterrados (sala 16), no pasa nada.
 
-   En realidad la nervadura rocosa no es tal, sino la larguísima lengua de saliva ácida del habitante de la zona 5. En su espera incansable detectó las vibraciones que producía la actividad de la zona 7 a través de la roca, y con su lengua ha ido lamiendo la pared en dirección a esas vibraciones, disolviendo la roca y haciendo un túnel suficientemente ancho como para poder sacar después cualquier presa que atrape. Los aventureros han llegado cuando queda ya muy poco para que consiga atravesar la pared del todo.
+### Las bestias del Yermo
 
-   Si la atacan, la lengua se revolverá e intentará atrapar a cualquier personaje que esté sobre ella. Empezará el combate contra la cosa de la zona 5.  
+Todas son vulnerables al agua (véase _El agua_) y se asfixian en una hora si muere el Árbol Zancudo. No tienen tesoro.
 
-   Si se las apañan, podrían echar un vistazo por alguno de los agujeros, con cuidado. Lo que se ve es... ¿un tablón de madera? (Se trata del bastidor de una cama)
+**Flores ácidas.** A primera vista parecen grandes flores de color pastel, como nenúfares. En realidad son criaturas bulbosas, con seis alas como pétalos alrededor de un cuerpo alargado que palpita. Se desplazan por el aire como medusas. Tienen la boca en la base, donde una flor tendría el tallo, y se alimentan de piedra y de metales comunes, que disuelven con ácido; no tocan el oro ni la plata. En este mundo han probado la sangre, y atacan a cualquier ser vivo.
 
-   La pared de roca es tan fina que es posible romperla con una maza o algún arma contundente. Bastará con provocar unos 20 puntos de daño para lograr abrir un hueco suficientemente ancho como para pasar a la zona 7.
+::: monster
+**Flor ácida** (nivel 1, disposición neutral)
+**PG** 5 · **CA** 14 [5] · **Movimiento** 1,5 metros, volando 9 metros · **Bonificador al ataque** +1
+**Ataque** boca (1d4 por ácido)
+**Capacidades** enganche (si acierta, se engancha a la víctima y le hace 1d4 puntos de daño cada asalto sin tirar. Si la víctima lleva armadura de metal que no sea mágica, el ácido se come primero la armadura, que pierde 1 punto de CA por asalto en lugar de hacer daño, hasta que no protege nada. Enganchada tiene CA 10 [9] y solo se suelta muerta)
+:::
 
-   Lo malo es que el estruendo sobresaltará a los habitantes de la zona 7... y, si no lo ha hecho ya, provocará el ataque del habitante de la zona 5.
+**Erizos rodantes.** Parecen piedras redondas. Cuando detectan una presa ruedan hacia ella y saltan, abriendo una boca enorme llena de dientes de la que sale una lengua en forma de red. Cazan discos translúcidos y flores ácidas, y son la presa de los langoescorpiones.
 
-5. **Los zafiros refulgentes**
+::: monster
+**Erizo rodante** (nivel 2, disposición neutral)
+**PG** 9 · **CA** 16 [3] · **Movimiento** 12 metros, rodando · **Bonificador al ataque** +2
+**Ataque** mordisco (2d4)
+**Capacidades** camuflaje (inmóviles parecen rocas; sorprenden con 1–3 en 1d6)
+:::
 
-   El Pasaje sigue adelante y la nervadura rocosa procedente del túnel 4 también. Desde aquí se puede divisar un tenue brillo de color azul proveniente de más adelante, en mitad del suelo del pasadizo. Parecen cuatro zafiros que emiten luz sobre un pequeño altillo, y más allá el túnel parece acabarse en una hornacina que parece excavada en la roca pero para acercarse a las gemas hay que subirse a un tosco escalón curvo de forma bastante irregular...
+**Langoescorpiones.** Un cruce de langosta y escorpión, con pinzas hechas para partir erizos rodantes, pero que pueden partir en dos a una persona.
 
-   En cuanto alguien suba el escalón y se acerque a coger los zafiros, la nervadura de roca cobra vida en una explosión de colores oleaginosos por el aire irisado. Y no sólo eso, ¡el techo y el suelo comienzan a cerrarse sobre el atrevido!.
+::: monster
+**Langoescorpión** (nivel 5, disposición neutral)
+**PG** 45 · **CA** 17 [2] · **Movimiento** 12 metros · **Bonificador al ataque** +5
+**Ataque** 2 pinzas (1d10) y aguijón (1d4)
+**Capacidades** atenazar (si las dos pinzas aciertan al mismo blanco en un asalto, lo sujeta y le clava el aguijón sin tirar; soltarse exige una prueba de fuerza), veneno (quien sufre el aguijón hace una salvación de constitución o sufre 4d6 puntos de daño), visión en la oscuridad
+:::
 
-   Y es que el aventurero se ha metido en la boca abierta de un bicharraco gigantesco, tan grande que ocupa todo el ancho y alto del Pasaje. Los supuestos zafiros son unas glándulas luminiscentes que atraen a las presas. No tiene dientes, sino que toda la boca actúa como una muela, triturando lo que haya dentro... y lo que intenta escapar lo captura con su lengua prensil, que exuda ácido a voluntad, para volver a arrastrarlo dentro.
+**Discos translúcidos.** Criaturas casi transparentes con el cuerpo en forma de disco chato, que flotan a unos 4 metros del suelo. Se mueven muy despacio, agitando unas vellosidades del borde, y no levantan estela. Para comer sacan dos tubos de hasta 6 metros, escupen ácido a presión y sorben el caldo que queda. Normalmente chupan la roca, pero también han descubierto la sangre y escupen sobre quien pasa por debajo. Son lentos, un blanco fácil una vez descubiertos.
 
-   **Lengua rocosa**
-   ```
-   Estadísticas: las mismas que una Pitón de las Rocas, más un ataque de ácido de 1d8 por asalto si impacta (ver la descripción)
-   Descripción: la principal misión de la lengua es atrapar a alguien (lo cual consigue si impacta sobre un objetivo) y llevarlo a la boca del bicho mientras ya lo va predigiriendo, de ahí la constricción y el extra de ácido. Este daño de ácido se aplica primero al valor de armadura y la dejará inservible cuando su valor llegue al de un hombre sin armadura. Mientras tanto la víctima se ve arrastrada hacia la boca a la velocidad de movimiento... a menos que se consiga "matar" la lengua. 
-   Si hay varios atacantes la lengua puede tratar de barrerlos, atacando a todos los que estén a su alcance como si fuera un látigo. Quienes sean impactados sufrirán el daño de barrido y deberán superar una Tirada de Salvación contra Aliento de Dragón para no ser derribados.
-   ```
+::: monster
+**Disco translúcido** (nivel 3, disposición neutral)
+**PG** 12 · **CA** 14 [5] · **Movimiento** volando 3 metros · **Bonificador al ataque** +3
+**Ataque** 2 chorros de ácido (1d6, alcance 2 metros)
+**Capacidades** transparente (sorprende con 1–5 en 1d6, salvo a quien mire hacia arriba o lo busque)
+:::
 
-   **Hipodrilo de roca**
-   ```
-   Estadísticas: Las mismas de un Elefante. 
-   Descripción: La criatura de esta zona, que recuerda vagamente a un hipopótamo pétreo con un morro muy largo, no puede avanzar hacia los aventureros porque está encajada en un hueco en el muro del Pasaje... y porque se le derritieron las patas en el río (ver zona 12), así que confía en su lengua para cazar a las presas y meterlas en su inmensa bocaza. Una víctima que haya cazado la lengua sufre el daño de Trituramiento automáticamente cuando se introduzca en la boca. Alguien que no esté preso por la lengua sólo sufrirá daño si el Hipodrilo consigue la tirada de éxito, de lo contrario habrá podido salir antes de que se cierre la boca. Es vulnerable al agua, como hemos visto al principio.
-   Tesoro: Si realizan la hazaña de matarlo podrán hacerse con los zafiros. La sorpresa es que sí que son gemas de verdad, y encima seguirán emitiendo luz 3d6 semanas después de cortadas: valen tres veces lo que un zafiro normal en monedas de oro.
-   ```
+Los hipodrilos de roca, los gusanos miméticos y el Árbol Zancudo se describen en las salas 5, 18 y 20.
 
-   Tras matar a la criatura, queda suficiente hueco entre ella y el suelo como para poder proseguir por el Pasaje, hacia la zona 6. También pueden seguir el cadáver y atravesar el muro por el gran agujero que hizo la inmensa bestia para meterse aquí. En ese caso resbalarán sobre la corta cola del monstruo y accederán directamente a los prados (zona 11).
+## El Gran Pasaje
 
-6. **El primer teleportador**
+### 1. La gran puerta oxidada
 
-   El Gran Pasaje termina abruptamente aquí, en esta ocasión en una pared de bloques de piedra sólida y excelentemente acabada. 
+El túnel que baja del nivel 1 acaba en una inmensa puerta de metal de doble hoja. Está marrón de orín y brillante de humedad, y ante ella hay un charco de agua de menos de un dedo de hondo. En el relieve, bajo dos enormes argollas oxidadas que cuelgan de la nariz de dos rostros barbudos, todavía se lee en enano «El Gran Pasaje». Las bocas de los rostros son ranuras para echar monedas. En las paredes, los goblins han pintado en su lengua: «Derrumbado, no entrar, bichos derriten».
 
-   Lo que primero llama la atención es que de la pared asoma la parte trasera de un cuerpo elfo, ricamente vestido:  la parte posterior de la cabeza, el tronco, la mano derecha y la bota izquierda. Como si se hubiera incrustado en la pared cuando caminaba hacia ella. Hay signos de golpes de pico alrededor del cadáver: alguien intentó sacarlo pero desistió. 
+La puerta pesa mucho, pero no está atrancada. Se abre sola si alguien echa una moneda de plata en la boca de uno de los enanos. También se puede abrir con magia, o tirando de las argollas hacia el nivel 1 con una prueba de fuerza (nivel de desafío 8); pueden tirar dos personajes a la vez, y cada uno suma su bonificador de fuerza.
 
-   Lo siguiente que resalta es un reborde de runas que enmarca todo el muro, por las paredes, el techo y el suelo. Un Mago o Elfo que saquen una tirada de Inteligencia ( o de alguna habilidad de conocimiento de magia relacionada) podrán dilucidar que se trata de un encantamiento bastante complicado y poderoso. Parte teleportador, parte hechizo de ilusión... y con posibilidad de ser apagado a voluntad desde otro lugar. 
+Al abrirse aparece una fina cortina de agua que hay que atravesar para pasar. Es agua normal, y no cae tanta como para apagar las antorchas.
 
-   Pero de momento no hay ninguna salida por aquí. Los aventureros tendrán que volver a la zona 5, siguiendo de vuelta el Gran Pasaje, o podrán salir a los Prados de la zona 11. A menos que consigan volver a hacer funcionar el teleportador...
+### 2. El umbral del Gran Pasaje
 
-   Lo que pasó en realidad es que hace varias décadas el Hechicero decidió utilizar el Gran Pasaje para sus propios fines. Después de ampliar con magia la gran Caverna de la zona 11, tapió los dos lados del Pasaje e instaló este teleportador y el de la zona 7. Pero los encantó con una ilusión que hacía que los viajeros vieran que el Pasaje continuaba. De esta manera no notaban que estaban entrando y saliendo de un teleportador. Los viajeros antiguos sí se daban cuenta de que el viaje tardaba bastante menos que antes, pero nunca averiguaron el motivo.
+Tras la puerta se abre un pasillo de piedra en el que cabrían cuatro carretas de lado. El suelo está mojado por la cortina de agua, que mana de una grieta en la bóveda, pero no se encharca: se va por una tapa de alcantarilla, bajo la que una escalerilla baja a la [sala 15 del nivel 2](./nivel-02.md). A este lado de la puerta, a la altura de las bocas de los enanos, hay dos cajas donde se recogían las monedas. Están reventadas y saqueadas; solo tienen las monedas que hayan echado los personajes.
 
-   Sin embargo, dos años después de la invasión la nueva fauna consiguió penetrar la roca por la zona 27, y en la refriega se cayó de su sitio la llave del teleportador... justo cuando estaba atravesándolo un Elfo. La magia se disipó y la mitad de su cuerpo quedó atrapada en esta parte, mientras que la otra mitad quedó en la otra. Una muerte horripilante. 
+En cuanto los personajes se mueven, ven que dejan en el aire una estela de colores: han entrado en el Aire Irisado. El DJ debe insistir en esa estela siempre que pueda, porque marca todo el nivel.
 
-7. **El segundo teleportador**
+### 3. Las flores ácidas
 
-   Al igual que la zona 6, aquí el Gran Pasaje acaba en un gran muro bien labrado con un reborde de runas, en cuyo centro está incrustada la parte delantera del infortunado elfo que quedó atrapado en el teleportador cuando se apagó. También hay muescas en la roca, como si hubieran intentado sacarlo de la piedra a golpe de pico.
+Tras unos metros, las paredes dejan de estar labradas al estilo enano y parecen derretidas. Un poco más adelante hay flores grandes, como nenúfares de color pastel, en las paredes, el suelo y el techo. En cuanto el grupo pasa cerca, se levanta una explosión de colores: las flores vuelan hacia ellos, hinchándose y deshinchándose como medusas.
 
-   Curiosamente la mano que se ve en este lado está cubriendo la boca. No tanto es un gesto de dolor, sino que parece más bien que el pobre elfo estaba bostezando cuando se interrumpió la magia del teleportador.
+Hay el doble de flores ácidas que de personajes.
 
-   Si se quedan en silencio suficiente tiempo, o si ponen la mano en la pared, sentirán y escucharán unos golpes lentos y rítmicos que provienen del otro lado del muro. Se trata del golem de la zona 27.
+### 4. El túnel lamido
 
-   No hay nada de valor. De hecho el cadáver ni siquiera tiene bota en el pie que se ve desde aquí.
+A la izquierda, viniendo de la sala 3, se abre una oquedad irregular, también como de roca derretida: un túnel en el que un humano cabe a gatas. Por el suelo corre una nervadura de roca, gruesa como un cabo de barco, que viene de más adelante del Pasaje y se mete en la oquedad.
 
-   Aparentemente no hay otra salida de este callejón que la zona 8. 
+Del fondo llegan música y voces de hombres y mujeres que cantan una canción que nadie reconoce, sobre el rumor del agua. Quien escuche con atención (prueba de sabiduría, nivel de desafío 2) oye también un roce áspero, como de algo blando que frota la piedra una y otra vez.
 
-8. **La gran puerta de hierro**
+La oquedad mide unos 6 metros. Al fondo hay unos agujeritos en la roca por los que entra luz, y la música, las voces y el roce se oyen más cerca. Desde la mitad del túnel se ve que en la punta de la nervadura hay una nubecilla irisada: algo se mueve. La punta se agita como un gusano gordo y lento, empapa de líquido verdoso la pared del fondo y la raspa sin parar.
 
-   La gemela idéntica de las puertas de la zona 1, pero en mejor estado de conservación porque no corre el agua sobre ellas. Eso sí, al igual que allí las cajas de recaudación de las bocas de los enanos hace tiempo que fueron saqueadas. Esta puerta sale del nivel y conduce a la [sección 1 del nivel 5](./nivel-05.md); el pozo.
+La nervadura es la lengua del hipodrilo de la sala 5. En su larga espera notó a través de la roca las vibraciones de la caverna de la gente de la Cascada (sala 9), y ha ido lamiendo la pared hacia ellas, disolviendo la piedra y abriendo un túnel por el que sacar a sus presas. Le queda muy poco para atravesarla. Si alguien ataca la lengua, se revuelve e intenta atrapar a quien esté sobre ella, y empieza el combate con el hipodrilo.
 
-## Zona del experimento
+Quien se asome con cuidado a los agujeros ve algo parecido a un tablón: es el bastidor de una cama. La pared es tan fina que se rompe con unos 20 puntos de daño de un arma contundente, y el hueco da a la sala 9. Pero el estruendo asusta a la gente de la Cascada y, si no lo ha hecho ya, despierta al hipodrilo.
 
-9. **El refugio de los Conformistas**
+### 5. Los zafiros refulgentes
 
-   **La sala**
+El Pasaje sigue, y la nervadura también. Más adelante, en mitad del suelo, brillan cuatro zafiros sobre un pequeño altillo, y detrás el túnel parece acabar en una hornacina excavada en la roca. Para llegar a las gemas hay que subir un escalón tosco y curvo.
 
-   Se trata de una gran sala cavernosa, iluminada de forma desigual con dos puntos de luz brillante, además de por la luz ¿del sol? que se cuela desde detrás de la cascada que ocupa la entrada del norte. Apilados ordenadamente por las paredes de la caverna hay alguna que otra cama que ha visto mejores tiempos, pero sobre todo jergones hechos en el suelo con ropa. Las paredes están cubiertas de pinturas que parecen representar escenas al aire libre de distintas figuras humanoides.
+En cuanto alguien sube el escalón y se acerca a los zafiros, la nervadura cobra vida en una explosión de colores, y el techo y el suelo empiezan a cerrarse sobre él. Se ha metido en la boca de un hipodrilo de roca, una bestia tan grande que ocupa todo el alto y el ancho del Pasaje. Los zafiros son unas glándulas luminosas que atraen a las presas. La boca no tiene dientes: toda ella tritura como una muela. A quien intenta escapar lo atrapa con la lengua, que suelta ácido, y lo arrastra dentro.
 
-   **Los habitantes**
+El hipodrilo recuerda a un hipopótamo de piedra con el morro muy largo. No puede avanzar: está encajado en un hueco del muro del Pasaje y perdió las patas al cruzar el río (sala 12). Por eso caza con la lengua.
 
-   De lejos lo más interesante son los propios habitantes de la caverna, 21 individuos de todas las razas y de ambos sexos. Hay 2 humanos, 1 humana, 1 elfa, 2 enanos, 1 goblin, 3 goblins hembra, 1 kobold macho, 2 kobolds hembra, 1 gnoll macho, 2 orcos macho, 1 orco hembra y 3 bugbears macho. Los humanos, orcos, gnolls, bugbears y medianos parecen cincuentones, mientras los goblins y kobolds tienen pinta de ser viejunos. Los enanos y elfos siguen pareciendo jóvenes.
+::: monster
+**Hipodrilo de roca** (nivel 6, disposición neutral)
+**PG** 33, la lengua 20 aparte · **CA** 16 [3], la lengua 15 [4] · **Movimiento** ninguno · **Bonificador al ataque** +6
+**Ataque** lengua (1d6 por constricción y 1d8 por ácido) o barrido con la lengua (1d6 a todos los que estén a su alcance), y triturar (3d8)
+**Capacidades** lengua (alcanza 9 metros; quien recibe un golpe queda atrapado y es arrastrado 3 metros por asalto hacia la boca, sufriendo el daño cada asalto, hasta que se suelte con una salvación de fuerza o la lengua muera. El ácido se come primero la armadura de metal que no sea mágica, que pierde 1 punto de CA por asalto en lugar de hacer daño), barrido (quien recibe el barrido hace una salvación de destreza o cae al suelo), triturar (quien llega a la boca arrastrado por la lengua sufre el daño sin tirar; quien está en la boca por su pie solo lo sufre si el hipodrilo acierta), atascado (si la lengua muere, el hipodrilo ya no puede atacar a nadie que no esté en su boca)
+:::
 
-   Si los observan con cuidado, todos los habitantes están participando en una extraña danza ritual, salvando el gnoll y un bugbear, que están como de guardia en la entrada de la cascada sosteniendo dos palos largos. La cristalina voz de una Elfa se entreteje con las agudas notas de un flautín, tocado con extraordinaria habilidad por un Orco al ritmo de la percusión de un anciano kobold. Todos los demás bailan formando un círculo en el centro de la caverna, alrededor de un Enano que danza ágilmente y una goblin que le sigue a duras penas, entrelazando sus pasos con rapidez y agitando en círculos sus brazos. Con la estela irisada que dejan, el espectáculo de colores y formas es verdaderamente impresionante.  Pero al poco son sustituidos por un bugbear y una humana, que también bailan de la misma forma.
+**Tesoro.** Quien mate al hipodrilo puede cortar los zafiros. Son gemas de verdad, siguen brillando 3d6 semanas después de cortadas y valen el triple que un zafiro normal.
 
-   **Hablando con ellos**
+Muerta la bestia, queda hueco entre ella y el suelo para seguir por el Pasaje hacia la sala 6. También se puede seguir el cadáver por el agujero que abrió para meterse aquí: resbalando por su cola corta se sale a los prados (sala 11).
 
-   Por supuesto, si los PJs han irrumpido con estrépito, dejarán la danza y la música y correrán a la parte más alejada, temerosos y muy sorprendidos. Incluso el gnoll y el bugbear de guardia están realmente asustados a pesar de enarbolar los palos en su dirección. 
+### 6. El primer arco de paso
 
-   Si se tranquilizan, un humano maduro se adelantará y se dirigirá a ellos en un común ceceante, presentándose como Ojoz Azulez y preguntándoles por sus intenciones. 
+El Gran Pasaje termina de golpe en una pared de bloques de piedra perfectamente labrados. De ella asoma la mitad trasera de un elfo ricamente vestido, como si se hubiera incrustado en la pared al caminar hacia ella: la nuca, la espalda, la mano derecha y la bota izquierda. Alrededor del cadáver hay golpes de pico; alguien intentó sacarlo y desistió.
 
-   Si los aventureros han entrado por la zona 4, atravesando la pared, además les preguntará “¿por qué noz habéiz condenado abriendo eze agujero a laz beztiaz?” Los habitantes de la caverna segurían asustados, gimoteando y lamentándose constantemente: “Laz beztiaz vendrán y noz matarán también, ¿por qué?, oh, ¿por qué?” Pero no harán absolutamente nada para remediarlo. Algunos hasta se golpearán con la cabeza contra la pared de pura desesperación.
+Un reborde de runas enmarca todo el muro por las paredes, el techo y el suelo. Un mago, un ilusionista o un elfo que supere una prueba de inteligencia (nivel de desafío 3) reconoce un encantamiento complejo y poderoso, mitad paso mágico, mitad ilusión, que se puede apagar a voluntad desde otro lugar.
 
-   Se tranquilizarán bastante si consiguen cubrir el agujero de una forma que parezca más o menos resistente. Apilando un par de camas o algo, por ejemplo. Pero aun así rogarán que hagan algo para taparlo definitivamente.
+No hay salida por aquí. Los personajes tienen que volver por el Pasaje o salir a los prados por el agujero del hipodrilo, salvo que consigan que el arco vuelva a funcionar (sala 27).
 
-   Si se ganan su confianza, lo cual es realmente sencillo, les relatarán su historia:
+El arco se apagó hace dos años y medio, cuando el Portador loco de la sala 27 sacó la bola de cuarzo de su sitio. En ese momento lo estaba cruzando el elfo: la magia se cortó y la mitad de su cuerpo quedó en este arco y la otra mitad en el de la sala 7.
 
-   _“Hace tiempo vivíamoz todoz en la inmenza explanada que hay al otro lado de la cazcada, bajo la luz del zol, felicez y en armonía. Loz Doradoz noz proveían de todo lo que necezitábamoz, y dedicábamoz nueztraz vidaz a laz artez y loz placerez._
+### 7. El segundo arco de paso
 
-   _Zin embargo, hace varioz mezez apareció ezta eztela en el aire - hace un rápido gesto que deja la estela irisada - y con ella llegaron laz florez y laz beztiaz que queman y comen. Perdimoz a muchoz mientraz buzcábamoz un zitio zeguro... y por fin encontramoz ézte, detráz de la cazcada._
+Como en la sala 6, el Pasaje acaba en un muro bien labrado con un reborde de runas, y en su centro está incrustada la mitad delantera del elfo. También aquí hay marcas de pico. La mano que se ve en este lado le tapa la boca: más que de dolor, parece que estaba bostezando cuando se cortó la magia.
 
-   _Pero dezde hace zemanaz loz Doradoz ya no vienen tanto como antez. A vecez pazan díaz zin venir, y cuando vienen no hay comida para todoz. Tenemoz hambre, pero zabemoz que moriríamoz ahí fuera._
+Quien guarde silencio un rato o ponga la mano en la pared nota unos golpes lentos y rítmicos que vienen del otro lado. Son los del Portador de la sala 27.
 
-   _Por zi fuera poco, hace unaz nochez dezaparecieron doz de nozotroz, Cabello de oro y Culo bonito. Encontramoz unaz huellaz mojadaz en la entrada, pero nada maz..._
+En una de las paredes hay una puerta de piedra sin cerradura ni tirador, con el relieve de un reloj de sol bajo una corona enana: es el emblema de Ludovico, el rey enano del nivel 8. Es la entrada a unas escaleras que suben a la [sala 1 del nivel 8](./nivel-08.md), y solo se abre desde arriba. Una vez abierta, queda abierta.
 
-   _Vozotroz habéiz zobrevivido a laz beztiaz. ¿Noz ayudaréiz?”_
+No hay nada de valor. El cadáver ni siquiera tiene bota en el pie que se ve desde este lado.
 
-   Por supuesto, no se lo están contando todo. En la zona 13 está el resto de “la verdad”.
+### 8. La gran puerta de hierro
 
-   **Rasgos de los Conformistas**
+Es la gemela de la puerta de la sala 1, mejor conservada porque no le cae agua encima. Las cajas de las monedas también fueron saqueadas hace tiempo. Esta puerta sale del nivel y da a la [sección 1 del nivel 5](./nivel-05.md), el Pozo.
 
-   Todos, sin importar la raza, se muestran amistosos y muy curiosos, sobre todo con las armas, armaduras y vestimentas, que no han visto antes jamás. Pese a cecear en común, como Ojoz Azulez, utilizan palabras muy cultivadas y desconocen los tacos. “Albriciaz” o “cázpita” son lo más soez para ellos. Al igual que Ojoz Azulez, todos hablan el común ceceando. No saben que son de razas distintas, así que no saben que son “humanos” “orcos” o “gnolls”, y sus nombres hacen referencia a alguna característica física que les distinga de los demás. Morro Ancho (una orca), Pequeño Rojizo (un kobold), Pelo Amarillo (una elfa), Oreja Mellada (el gnoll), cosas así. El DJ debería enfatizar lo extraño que es ver un orco, un elfo y un humano departiendo tan amigablemente.
+## El valle
 
-   Eso sí, un personaje con una Sabiduría muy alta descubrirá que tienen una sombra en la mirada. Casi como si se sintieran culpables por algo... (ver más adelante)
+### 9. El refugio de la Cascada
 
-   No disponen de armas de ningún tipo, y la ropa que llevan no pasa de ser túnicas.
+Es una gran caverna con dos puntos de luz brillante y una luz que parece de sol y se cuela por la cascada que tapa la entrada norte. Junto a las paredes hay algunas camas que han conocido tiempos mejores y, sobre todo, jergones de ropa en el suelo. Las paredes están cubiertas de pinturas de figuras humanoides al aire libre.
 
-   Si se les pregunta pueden describir físicamente las Flores y los Langoescorpiones, pero no han visto ningún otro tipo de criatura. No tienen nombres para ellos, son colectivamente “laz beztiaz”. Ninguno sabe cómo acabaron llegando a estas cuevas en primer lugar. Si se les pregunta, todos creen que siempre han estado aquí...
+**Los habitantes.** Aquí viven 20 personas de todas las razas: 2 humanos, 1 humana, 1 elfa, 2 enanos, 1 goblin, 3 goblins hembra, 1 kobold, 2 kobolds hembra, 1 gnoll, 2 orcos, 1 orca y 3 bugbears. Los humanos, los orcos, el gnoll y los bugbears aparentan unos cincuenta años; los goblins y los kobolds, bastantes más. Los enanos y la elfa siguen pareciendo jóvenes. Entre ellos hay dos Durmientes, Fargal Maar y Alastair Burlenque (véase la sala 26).
 
-   **La llegada de los Dorados**
+Si el grupo llega en silencio, los encuentra bailando. Todos salvo el gnoll y un bugbear, que vigilan la entrada con dos palos largos, forman un corro en el centro de la caverna. La voz clara de la elfa se trenza con un caramillo que un orco toca con una habilidad extraordinaria y con el tambor de un anciano kobold. En el centro del corro, un enano baila con agilidad y una goblin le sigue a duras penas, cruzando los pies muy deprisa y moviendo los brazos en círculo. Con la estela que levantan, el espectáculo de colores es impresionante. Al poco los relevan un bugbear y la humana.
 
-   En cuanto el DJ considere que ha pasado suficiente tiempo, entran por la cascada dos figuras metálicas y de color dorado, de 1,50 de altura, bellamente esculpidas como seres antropomorfos de raza indefinida. No hablan ni se comunican con nadie. Portan un cofre hermético enorme (similar al Arca de la Alianza de Indiana Jones), que colocarán en el centro de la sala, después de lo cual volverán junto a la cascada y esperarán. El cofre contiene 5 bandejas tapadas con comida recién hecha y humeante: carnes asadas, pescados, verduras... en general platos no muy elaborados pero sabrosos, suficientes para hacer una comida normal de 5 personas.
+**Hablando con ellos.** Si los personajes irrumpen con estrépito, la música y el baile se cortan y todos huyen al fondo, asustados y muy sorprendidos. Hasta los dos de la entrada tiemblan mientras les apuntan con los palos.
 
-   Los habitantes cuchichean entre sí, quejándose de que tendrán que repartirse la comida y quedará muy poco para cada uno, insuficiente para calmar el hambre. Hay miradas de suspicacia hacia los PJs, por si ellos también quieren una parte, mientras se reparten pacíficamente las escasas raciones. Si los aventureros comparten su comida serán festejados por todo lo alto. 
+Cuando se calman, un humano maduro se adelanta, se presenta como Ojos Azules y les pregunta qué quieren. Si el grupo ha entrado rompiendo la pared de la sala 4, añade: «¿Por qué nos habéis condenado abriendo ese agujero a las bestias?». Los demás gimen y se lamentan («Vendrán las bestias y nos matarán también»), pero no hacen nada; alguno hasta se golpea la cabeza contra la pared. Se calman bastante si el grupo tapa el agujero de forma que parezca resistente, por ejemplo con un par de camas, pero piden que lo cierren del todo.
 
-   Las figuras doradas permanecen totalmente quietas durante la triste comida. Si se las examina de cerca, puede verse que están chapadas en oro, pero presentan varios arañazos a la altura de los antebrazos revelan que en realidad están hechas en piedra. Soportan sin inmutarse que les toquen o examinen de cerca, y tampoco se defienden si se les ataca. Pero en este último caso todos los habitantes se pondrán en pie y les preguntarán a los agresores "¿Por qué atacáiz a loz doradoz?"
+Ganarse su confianza es muy fácil. Entonces cuentan su historia:
 
-   En el momento en que se vacíe de comida la última de las cinco bandejas, las figuras se vuelven a animar: Recogen las bandejas, las introducen de nuevo en el cofre y cargan con él por donde han venido, en dirección a la zona 15.
+> Hace tiempo vivíamos todos en la gran explanada del otro lado de la cascada, bajo el sol, felices y en armonía. Los Portadores nos traían todo lo que necesitábamos, y dedicábamos la vida a las artes y a los placeres.
+>
+> Pero hace unos años apareció esta estela en el aire —hace un gesto rápido que deja un rastro de colores— y con ella llegaron las flores y las bestias que queman y devoran. Perdimos a muchos mientras buscábamos un sitio seguro, hasta que encontramos este, detrás de la cascada.
+>
+> Desde hace semanas, los Portadores ya no vienen como antes. A veces pasan días sin aparecer, y cuando vienen no hay comida para todos. Tenemos hambre, pero sabemos que ahí fuera moriríamos.
+>
+> Y hace unas noches desaparecieron dos de los nuestros, Cabello de Oro y Paso Ligero. Encontramos huellas mojadas en la entrada, y nada más.
+>
+> Vosotros habéis sobrevivido a las bestias. ¿Nos ayudaréis?
 
-   Ojoz Azulez volverá a suplicar la ayuda de los PJs.
+No lo cuentan todo: la otra mitad de la historia está en el campamento de los Desterrados (sala 16).
 
-   **Tesoros**
+**Cómo son.** Todos, sean de la raza que sean, son amables y muy curiosos, sobre todo con las armas, las armaduras y la ropa de los personajes, que no han visto nunca. Hablan la lengua común con palabras muy cultas y no conocen los insultos: «¡Albricias!» o «¡Cáspita!» es lo más fuerte que dicen. No saben que son de razas distintas, y se llaman por algún rasgo físico: Morro Ancho (una orca), Pequeño Rojizo (un kobold), Pelo Amarillo (la elfa), Oreja Mellada (el gnoll). El DJ debe subrayar lo extraño que resulta ver a un orco, un elfo y un humano charlando como viejos amigos.
 
-   En realidad no tienen nada de valor. Ni oro, ni joyas ni vestimentas costosas. Pero la caverna está llena de pinturas (32) y pequeñas estatuas hechas de piedra (15) y barro (45) que tienen un estilo que no existe en ninguna otra parte. Sin influencias externas y con todo el tiempo dedicado al arte, han alcanzado un nivel de plasticidad y representatividad que volvería locos a los entendidos en tierras civilizadas. Cada pintura se vendería por 15 mo, las de piedra a 25 y las de barro a 10.
+Quien los observe con atención (prueba de sabiduría, nivel de desafío 3) nota una sombra en su mirada, como si se sintieran culpables de algo: expulsaron a los Desterrados.
 
-10. **El exterior de la cascada**
+No tienen armas, y su ropa no pasa de túnicas. Pueden describir las flores y los langoescorpiones, pero no han visto otras criaturas, y para ellos todas son «las bestias». Ninguno sabe cómo llegó aquí: todos creen que siempre han vivido en el valle.
 
-    Si vienen de la zona 9, en cuanto atraviesen la cascada no podrán creer lo que están viendo. Una inmensa extensión, con prados y árboles y ¡un sol en el cielo azul! ¿No estaban bajo tierra?
+**La llegada de los Portadores.** Cuando el DJ lo crea oportuno, entran por la cascada dos figuras doradas de metro y medio, esculpidas como seres de raza indefinida. No hablan ni se comunican. Cargan un gran cofre hermético de bronce, con varas para llevarlo, que dejan en el centro de la caverna antes de volver junto a la cascada a esperar. Dentro hay cinco bandejas tapadas con comida recién hecha y humeante, carne asada, pescado, verduras, platos sencillos pero sabrosos que dan para cinco personas.
 
-    De la cascada nace un río bastante ancho, pero no muy profundo, que va hacia el noreste... y a lo lejos se ven por allí y por allá estelas de color. Parece que hay mucho movimiento tanto en la tierra como en el cielo. 
+Los habitantes cuchichean que, repartida, tocarán a muy poco, y miran con recelo a los personajes por si ellos también quieren su parte. Luego se reparten las raciones en paz. Si el grupo comparte su comida, lo festejan por todo lo alto.
 
-    En cuanto salgan, llamarán la atención de 1d6 Flores Ácidas.
+Mientras comen, las figuras no se mueven. De cerca se ve que están chapadas en oro, pero tienen arañazos en los antebrazos que dejan ver la piedra de debajo. Se dejan tocar y examinar, y no se defienden si se les ataca, pero en ese caso todos los habitantes se ponen en pie y preguntan: «¿Por qué atacáis a los Portadores?».
 
-11. **Los prados**
+Cuando se vacía la última bandeja, las figuras se animan, guardan las bandejas en el cofre y se lo llevan por donde han venido, hacia el río (sala 14). Ojos Azules vuelve a suplicar ayuda al grupo.
 
-    Cuando los aventureros entren en esta zona apenas les costará creer lo que ven. A todas luces parece que han salido al aire libre, a algún valle de paredes abruptas. El suelo está alfombrado de hierba verde y trufado aquí y allá con árboles y rocas, como en el exterior... salvo por el aire quieto y el ocasional brillo irisado de algún movimiento repentino por aquí y por allá. 
+**Tesoro.** No tienen nada de valor en monedas, joyas ni ropa. Pero la caverna está llena de pinturas (32) y estatuillas de piedra (15) y de barro (45) con un estilo que no existe en ninguna otra parte: sin influencias de fuera y con todo el tiempo dedicado al arte, han llegado a una maestría que volvería locos a los entendidos. Cada pintura se vendería por 15 mo, cada estatuilla de piedra por 25 y cada una de barro por 10.
 
-    En realidad siguen bajo tierra, en una inmensa caverna que está bajo un encantamiento permanente de ilusión, una obra maestra del arte arcano. Basándose en el principio de que "las mejores mentiras son las que contienen algo de verdad", la ilusión comienza a unos 3 metros de altura, como si toda la caverna fuera un valle al aire libre del que no se pudiera escapar, ya que las paredes de la cueva parecen laderas cortadas a pico. Por encima de los tres metros está el azul del cielo y un sol que realmente parece que calienta y se mueve por el cielo. Por si fuera poco, incluso la luz cambia entre iluminación de primavera y de verano cada tres meses.
+### 10. El exterior de la cascada
 
-    Por todas partes verán que la singular ecología ha invadido el nivel...y si no van con cuidado la experimentarán mucho más de cerca. Cada turno (10 minutos) que pasen en esta zona hay que hacer una tirada en la Tabla de Encuentros:
+Quien sale de la sala 9 atravesando la cascada no puede creer lo que ve: una extensión inmensa de prados y árboles, y un sol en un cielo azul. ¿No estaban bajo tierra?
 
-    **Tabla de encuentros (1d20)**
-    ```
-    0 - 2: No hay encuentro.
-    3 - 4: Tirar dos veces en la tabla: Los aventureros están a punto de ser emboscados, pero entonces vienen otras criaturas y se zampan a las primeras. Los primeros bichos que salgan son comidos por los segundos delante del grupo. Sí, puede salir el mismo tipo de bestia las dos veces...
-    5 – 8: Hay una bandada de 1d10 flores ácidas posadas justo en el camino del grupo. Las mismas estadísticas y descripciones que vimos en la zona 3.
-    9 – 12: Entre la hierba asoman lo que parecen unas rocas de regular tamaño. En realidad son 1d6 erizos rodantes que esperan una presa para lanzarse sobre ella.
-    13 – 14: 1d3 langoscorpiones están tanteando los matojos, delatándose desde lejos por la intensa estela irisada que dejan sus movimientos (vamos, que no sorprenden). Si perciben a los aventureros irán a por ellos. Saben más ricos que el resto de la fauna de por aquí.
-    15 – 16: 1d4 discos translúcidos sobrevuelan la zona, moviéndose lentamente y permaneciendo semiocultos gracias a su transparencia. Tratarán de acechar sigilosamente a los aventureros. 
-    17- 18: 1d6 gusanos miméticos. Como se verá en la zona 18, lo primero que harán es intentar comunicarse. 
-    19: Encuentro con 1d3 Curiosos (ver más detalles en la zona 13) Van desde su campamento hacia la zona del Encuentro (zona 17). Se mueven tan lentamente que no provocan estela irisada en el aire, con lo que es más probable que sorprendan a los aventureros que al revés. 
-    20:Una comitiva de 8 golems dorados avanza despreocupadamente, acarreando 4 cofres con comida y dejando una gran estela que se ve  bastante lejos. La nueva fauna, curiosamente, les deja en paz. 
-    ```
+De la cascada nace un río ancho y poco profundo que corre hacia el noreste. A lo lejos se ven estelas de colores aquí y allá, en el suelo y en el aire: hay mucho movimiento.
 
-    **Erizo Rodante**
-    ```
-    Estadísticas: las de un escarabajo tigre
-    Descripción: exteriormente parecen piedras redondas, pero en cuanto detectan una presa ruedan hacia ella y saltan, abriendo una inmensa boca con dientes que despliega una lengua en forma de red. Normalmente cazan discos flotantes y flores ácidas, y son la presa natural de los langoescorpiones
-    ```
+En cuanto el grupo sale, llama la atención de 1d6 flores ácidas.
 
-    **Largoescorpión**
-    ```
-    Estadísticas: las de un escorpión gigante. 
-    Descripción: Son como un cruce de langosta y escorpión, con pinzas diseñadas para trocear erizos rodantes, pero podrían partir en dos a un humano sin problemas. No tienen tesoro, pero también son vulnerables al agua.
-    ```
+### 11. Los prados
 
-    **Disco translúcido**
-    ```
-    Estadísticas: las de un cangrejo gigante. 
-    Descripción: Son unas criaturas casi totalmente transparentes, con un cuerpo en forma de disco chato, que flotan a unos cuatro metros del suelo y se desplazan muy lentamente en el aire pesado aleteando imperceptiblemente unas vellosidades que tienen en la circunferencia, con lo que no provocan el revuelo irisado habitual. La combinación de ambos factores hace que sorprendan muy fácilmente (con 1-5 en 1d6), a menos que alguien esté mirando directamente arriba o los esté buscando activamente. 
-    Para alimentarse simplemente sacan dos tubos translúcidos de hasta 6 metros de longitud, expulsan su ácido a presión (hasta unos 2 metros de alcance) y luego succionan el caldo resultante. Normalmente chupan la roca, pero al igual que las flores ácidas han descubierto el buen sabor de la sangre y también intentarán alimentarse de aventureros incautos, escupiendo su ácido sobre ellos desde arriba. Tienen la desventaja de que no se mueven con rapidez, con lo que son un blanco estático. 
-    ```
+Todo parece el aire libre: un valle de paredes cortadas a pico, con el suelo cubierto de hierba y salpicado de árboles y rocas. Solo el aire quieto y algún destello de colores delatan que algo va mal. Entre la hierba quedan los restos de los huertos y los frutales que cuidaban los Portadores, pisoteados y roídos por las bestias.
 
-    Dependiendo de dónde tenga lugar el encuentro, la comitiva irá hacia el campamento de los Curiosos (zona 16)  o a la cueva de los Conformistas (zona 9). En el primer caso no pasará gran cosa, pero en el segundo caso saldrán seis Curiosos de entre los matojos, se suben a tres de los cofres, los abren y desparraman la comida que contienen por todo el campo. Los golems no se defienden, sólo recogen la comida sucia para llevársela de nuevo a la zona de mantenimiento. Los dos golems que quedan con el cofre corren hacia la cascada, y antes de que los Curiosos puedan hacer alcanzarles les atacan tres langoscorpiones, atraídos por el jaleo. Los Curiosos empezarán a lanzarles agua con sus odres, y los langoescorpiones acabarán largándose. Todo esto si los aventureros se limitan a mirar, claro... 
+Siguen bajo tierra, en una caverna inmensa bajo una ilusión permanente, una obra maestra del arte arcano. La ilusión empieza a unos 3 metros de altura, de modo que las paredes de la cueva parecen laderas a pico de las que no se puede salir. Por encima está el cielo azul y un sol que calienta de verdad y recorre el cielo; cada tres meses, la luz cambia de primavera a verano. Ese sol es el que hace crecer los huertos.
 
-    La Tabla de Encuentros asume que los aventureros van por ahí a la velocidad normal, lo que hace que dejen una estela de color bastante amplia. Una estela que las criaturas están adaptadas para atacar, porque suele ser comida. 
+Las bestias del Yermo están por todas partes. Aquí el DJ tira en la @tbl:encuentros-nivel-4.
 
-    Si toman alguna precaución y reducen la velocidad a la mitad, la tirada en la tabla se hace con un -2. Si se desplazan de puntillas y muy lentamente, la tirada se hace con un -4. Pero si corren entonces hay que añadir +4 al resultado.
+### 12. El río
 
-12. **El río**
+En las orillas del río no merodean las bestias. Hay restos de langoescorpiones y de flores ácidas, todos como derretidos. Es una pista de lo que el agua les hace. Al hipodrilo de la sala 5 le pasó lo mismo, pero era tan grande que cruzó arrastrándose sobre los muñones y llegó a perforar la pared del Pasaje.
 
-    Curiosamente, en los alrededores del río no merodean los nuevos animales. Hay restos de cuerpos de Langoescorpiones o de Flores, pero todos como si hubieran sido derretidos...
+### 13. Las antiguas viviendas
 
-    Es una pista sobre el efecto del agua en la nueva fauna. Lo mismo le pasó al hipodrilo de la zona 5, pero al ser una criatura tan masiva consiguió cruzar arrastrándose sobre sus muñones y desintegrar la pared del túnel.
+Casas sencillas de adobe, de una sola habitación, y unos corrales vacíos. Aquí vivía toda la comunidad. Cuando llegaron las bestias mataron y devoraron a muchos, y algunas siguen esperando aquí a que vengan más presas.
 
-13. **Las antiguas viviendas de la comunidad**
+Antes de que los personajes entren en una casa, el DJ tira en la @tbl:encuentros-nivel-4; si sale el resultado de los Portadores, vuelve a tirar. Contra una de las casas alguien ha apoyado unos palos a modo de tendedero, con pieles de conejo, ciervo y cabra a medio secar. Es el secadero de los Desterrados: en su campamento, junto al río, las pieles no se secan.
 
-    Unas sencillas casas de adobe de una sola habitación. En el pasado era aquí donde vivía toda la comunidad. Cuando llegaron las bestias mataron a un montón de individuos y se los comieron, y algunas siguen esperando aquí a que vengan más presas. 
+### 14. La entrada de los Portadores
 
-    Antes de que los aventureros entren en una casa hay que hacer una tirada en la Tabla de Encuentros de la Zona 11. Si sale 20, tirar de nuevo (no hay golems dorados). Apoyados contra una de las casas alguien ha puesto unos palos como si fuera un tendedero. Sobre estos palos hay varias pieles de conejos, ciervos y cabras en distintos grados de secado. Se trata del secadero de pieles de los Curiosos (ver zona 16), ya que su campamento está al lado del río y no se secan con la humedad. 
+En este tramo del río, los Portadores se meten en el agua y siguen el cauce hundiéndose poco a poco hasta desaparecer. Más adelante hay una entrada bajo el agua, por la que llegan a la zona de mantenimiento (sala 21).
 
-14. **La entrada de los Dorados**
+Por eso están chapados en oro: tienen que pasar por el agua tres veces al día, y el oro los protege del óxido. También los ha protegido de las bestias, que disuelven la piedra y el metal común, pero no el oro.
 
-    Esta es la zona del río donde los Dorados entran y salen del río. Se meten en el curso de agua y siguen su lecho, hundiéndose progresivamente hasta que desaparecen de la vista. El truco está en que más adelante hay una entrada bajo el agua, por donde los golems acceden a la zona 21, dentro de la zona de mantenimiento 
+El pasillo bajo el agua mide varias decenas de metros, demasiado para recorrerlo aguantando la respiración: así se evitaba que los presos siguieran a los Portadores. Se puede cruzar con magia, con los odres de los Desterrados llenos de aire o con cualquier otro recurso que se les ocurra a los personajes. Quien está bajo el agua aguanta la respiración tantos asaltos como su constitución dividida entre tres; después pierde 1d6 PG por asalto hasta salir o morir.
 
-    Esta es la razón por la que los golems están recubiertos de oro: para evitar que se oxiden, teniendo que pasar por el agua tres veces al día. Y esta característica también les ha protegido de la nueva fauna, capaz de disolver roca y metales férricos, pero no joyas o materiales preciosos.
+### 15. Los arcos pequeños
 
-    El pasillo subacuático se extiende varias decenas de metros, suficientes para que sea imposible recorrerlo a pulmón, y así disuadir a los sujetos del experimento para que los sigan. Pero podría hacerse con magia o con los odres que los Curiosos utilizan para llevar agua... o cualquier otro recurso que los aventureros se saquen de la manga.
+En cada uno de estos puntos hay un arco de piedra del tamaño de una puerta pequeña. Son la salida de unos arcos de paso que el Rey repartió por los alrededores de la Montaña Soberana para traer al valle animales pequeños: conejos, cabras, ardillas, asnos y pájaros de todo tipo, con los que llenaba los corrales y daba vida al valle.
 
-15. **Teleportadores de pequeños hervíboros**
+Los arcos siguen funcionando, pero alrededor de cada uno acechan ahora docenas de bocas (el DJ tira en la @tbl:encuentros-nivel-4 y usa la primera bestia que salga), listas para devorar al siguiente animal en cuanto aparezca. Lo cual ocurre en cuanto hay algún personaje cerca.
 
-    En estas zonas el Hechicero ubicó las llegadas de unos teleportadores que esparció por todo el área circundante a la Montaña Solitaria. Su objetivo era traer cualquier pequeño hervíboro (conejos, cabras, ardillas, asnos, pájaros de cualquier clase) para dotar de una pequeña fauna inocua a la zona de experimentación. 
+### 16. El campamento de los Desterrados
 
-    Los teleportadores siguen funcionando, pero alrededor de cada uno hay ahora docenas de bocas acechantes (tirar en la Tabla de Encuentros y utilizar el primer monstruo que salga), listas para devorar al siguiente animalillo en cuanto aparezca. Lo cual ocurrirá en cuanto haya algún aventurero cerca.
+Junto a la última cascada del río está el campamento de los presos a los que la gente de la Cascada expulsó. Las gotas que salpican la zona queman a las bestias, y los Desterrados lo saben: por eso se instalaron aquí.
 
-16. **El campamento de los Curiosos**
+**Los alrededores.** Fuera de la zona húmeda rondan dos langoescorpiones que buscan erizos rodantes o flores ácidas. Los Desterrados los domaron echándoles agua cada vez que intentaban comérselos, y ahora dejan en paz a cualquier cosa de dos patas; a cambio, mantienen a raya a otras bestias. En una grieta de la roca, a unos 4 metros de altura, hay siempre un vigía con muchos odres de agua, atento a lo que se acerca, también por el aire. En cuanto ve al grupo, avisa sin disimulo a los de abajo: «¡Eh, viene gente!».
 
-    Cerca de la última cascada del río está el campamento de los habitantes que fueron expulsados del refugio de los Conformistas de la Zona 9. Las gotitas de agua que salpican la zona queman a las nuevas bestias, y los Curiosos lo saben y lo aprovechan. Por eso han elegido este lugar para establecerse.
+**El campamento.** Siete lechos junto al río, cubiertos con pieles sin curtir como las del secadero de la sala 13. Siempre hay gente trabajando las pieles: unos raspan el interior con piedras, otros desuellan una cabra, otros cosen dos pieles con agujas de hueso y tripa, y otros rematan un odre.
 
-    **Los alrededores**
+**Los habitantes.** Son once: 2 humanas de unos cincuenta años (una de ellas es Cabello de Oro), 2 elfos (uno es Paso Ligero), 1 elfa, 1 bugbear hembra de mediana edad, 2 kobolds ancianos, 2 orcas de mediana edad y 1 goblin muy viejo. Hacen de portavoz la bugbear, Morro Moteado, por las pintas negras del hocico. La elfa es Arlayna Meriondel y uno de los kobolds es Knguz Morropodrido, dos de los Durmientes (véase la sala 26). Están en el campamento todos los que no se hayan encontrado ya por el valle.
 
-    Fuera de la zona de humedad habrá dos Langoescorpiones rondando, buscando Erizos rodantes o Flores ácidas para alimentarse. Los Curiosos consiguieron domesticarlos a base de echarles agua cuando intentaban ir a comérselos, y ahora dejan en paz a cualquier cosa de dos patas. Pero sirven para mantener otras bestias a raya.
+Todos llevan palos de distintos tamaños y al menos tres odres de agua. Como la gente de la Cascada, se quedan fascinados con las armaduras, la ropa y las armas del grupo, y comparten casi todos sus rasgos, salvo que siempre llevan los odres encima y que su mirada es mucho más limpia: no tienen nada de qué avergonzarse. Si los atacan se defienden, y si se ven superados huyen a las antiguas viviendas (sala 13).
 
-    Subido a una hendedura en la roca, a unos cuatro metros de altura, hay a todas horas un vigía con numerosos pellejos de agua, atento a lo que haya en la zona, incluyendo las posibles amenazas voladoras. Avisará con un "Eeehhh, viene gente" sin disimular a los que están más abajo.
+**Hablando con ellos.** Si el grupo viene de parte de la gente de la Cascada y pregunta por Cabello de Oro y Paso Ligero, un elfo y una de las humanas se levantan y se acercan. Está claro que no están aquí contra su voluntad. Morro Moteado se presenta como «la voz de todos» y cuenta encantada su versión:
 
-    **El campamento**
+> La noche en que llegaron las bestias murieron muchos antes de que alcanzáramos la cascada. Temíamos que los Portadores no supieran encontrarnos, pero nos encontraron y nos trajeron la comida a la cueva, y allí nos quedamos.
+>
+> Algunos salíamos cada día de la cascada para aprender cómo eran las bestias, para ver cómo vivir con ellas o protegernos. Pero Ojos Azules y los demás tenían mucho miedo. Querían quedarse en la cueva para siempre, y creían que atraeríamos a las bestias y que nos matarían a todos. También es verdad que en cada salida perdíamos a alguien. Aun así...
+>
+> Aun así, lo que hicieron fue imperdonable. Esperaron a que nos durmiéramos y nos sacaron a empujones de la cascada. No nos dejaban volver a entrar. Con el alboroto llegaron unos discos y unas flores y empezaron a derretirnos. Perdimos a muchos antes de darnos cuenta de que en el agua no nos atacaban. Seguimos el río hasta aquí y aquí nos quedamos. Y los Portadores siguen trayéndonos comida.
+>
+> Desde entonces hemos aprendido mucho. Sabemos que las bestias ven las estelas y que el agua las quema. Cazamos los animales normales para hacer odres con su piel, y siempre los llevamos llenos. Hemos domado a dos bestias para que no ataquen a la gente. Conocemos a la gente gusano. Ya no tenemos miedo.
+>
+> Y ahora podemos ocuparnos de los de la cueva. Les quitamos la comida que les llevan los Portadores, para que cuando tengan hambre salgan y entiendan lo que sufrimos aquella noche. Pero siempre se nos escapa algún cofre. Ahora Nariz Grande ha recuperado a su Cabello de Oro, y Orejas Amarillas a su Paso Ligero, así que estamos listos para que no se nos escape ninguno.
+>
+> ¿Nos ayudaréis? Si lo hacéis, os enseñaremos a sobrevivir a las bestias.
 
-    La zona central del asentamiento está al lado del río y está compuesto por unos siete lechos al lado del río, cubiertos con pieles crudas como las que encontraron secándose en la zona 13.
+Nariz Grande es el otro elfo, y Orejas Amarillas, el anciano goblin. Los Desterrados están tan cegados por la venganza que no han pensado en nada más: no saben qué harían con los de la Cascada ni qué pasaría si les pidieran perdón.
 
-    Por los alrededores hay siempre diez personas, menos los que se hayan encontrado en la Tabla de Encuentros. Todas están ocupadas haciendo cosas con pieles: Unos están raspando los interiores con piedras, otros más allá están desollando una cabra, otros están uniendo dos pieles utilizando agujas de hueso y tripas, aquellos están terminando de rematar un odre... la actividad es constante.
+**Consejos de los Desterrados.** Si el grupo cumple su parte del trato, o los obliga a hablar, le dan estos consejos:
 
-    **Los habitantes**
+* Llevar siempre un odre de agua y salpicar con él cualquier cosa que se acerque.
+* No levantar estela: atrae a todas las bestias.
+* Mirar arriba cada poco: hay seres casi invisibles que atacan desde allí. Por suerte, son lentos.
+* Alejarse de las gemas azules que brillan: son bocas de bestias. Y tener cuidado alrededor, porque sus lenguas atrapan.
+* Al norte hay una criatura enorme con muchas patas y un cuerpo inmenso, como un árbol con muchos troncos. Por unos agujeros del cuerpo echa el aire de colores.
+* Hay unos gusanos que también son gente. Vienen de un agujero en el cielo, justo al lado del árbol, e intentan imitar y comunicarse para aprender. Nunca han hecho daño a nadie.
 
-    En total son 2 humanas cincuentonas (una de ellas es Cabello de oro), 2 elfos (uno de ellos es Culo Bonito), 1 elfa, 1 Bugbear hembra madurita, 2 viejos kobolds macho, 2 orcos hembra  de mediana edad y 1 venerable goblin macho. La Bugbear, Morro Moteado (por las pintitas negras sobre el morro), es quien hace de portavoz frente a los aventureros. 
+De su propia historia saben lo mismo que la gente de la Cascada, es decir, nada: no pueden explicar desde cuándo están aquí ni qué son los Portadores.
 
-    Todos llevan palos de distintos tamaños y cada uno lleva al menos tres odres de agua.  
+**Tesoro.** Aparte de las pieles, poca cosa. Sus consejos son lo más valioso que tienen.
 
-    Al igual que a los Conformistas, les impresionará muchísimo ver gente nueva con armaduras, vestiduras y armas que no han visto jamás. De hecho comparten casi todos los rasgos de los Conformistas (hablar ceceante, curiosidad, vestiduras, etc) salvo que todos llevan los odres de agua siempre encima y que tienen la mirada mucho más limpia. Al fin y al cabo no tienen nada de lo que avergonzarse.
+### 17. El claro de los dibujos
 
-    Si son atacados se defenderán, pero si se ven muy superados huirán, en principio a las antiguas viviendas de la zona 13.
+La hierba desaparece y deja un gran claro de tierra suelta, lleno de dibujos. Ahora mismo hay trazos de humanos, elfos, enanos y goblins, y un dibujo bastante siniestro de una especie de árbol gigantesco con doce troncos, con unos humanoides diminutos debajo. Es la primera noticia que tendrán del Árbol Zancudo.
 
-    **Hablando con ellos**
+Aquí se encuentran los gusanos miméticos y los Desterrados, que se entienden con dibujos.
 
-    Si vienen por encargo de Los Conformistas y preguntan por Culo Bonito y Cabello de oro, el elfo y una de las humanas se pondrán en pie y se acercarán a ellos. No parece que estén aquí contra su voluntad, todo lo contrario. 
+### 18. La avanzadilla de los gusanos
 
-    Morro Moteado se presentará como la “voz de todos” y estará deseosa de contarles a los aventureros toda la historia, desde su punto de vista. 
+Antes de llegar al Árbol Zancudo, los gusanos miméticos mantienen aquí una pequeña avanzadilla.
 
-    _“La nochze que llegaron loz nuevoz animalez muchoz murieron antez de que llegaramoz a la cazcada. Todoz temíamoz que loz Doradoz no zupieran encontrarnoz, pero lo hicieron y noz trajeron la comida a la cueva. Allí noz quedamoz._
+Si ven al grupo, 1d6 gusanos reptan hacia él levantando un revuelo de colores. Al llegar se enroscan unos con otros hasta formar un amasijo que palpita y tiene vagamente forma humana, extienden algo parecido a un brazo y sacan cinco protuberancias: una mano abierta en señal de saludo. Y esperan a que los personajes hagan lo mismo.
 
-    _Unoz cuantoz zalíamoz de la cazcada todoz loz díaz para zaber máz zobre loz nuevoz animalez, para ver cómo podríamoz vivir con elloz o protegernoz de elloz. Pero Ojoz Azulez y loz demáz zeguían muy azuztadoz. Querían quedarze en la cueva para ziempre, y penzaban que íbamoz a atraer laz beztiaz a la cueva y que noz matarían a todo. También ez verdaz que ziempre perdíamoz a alguien en laz zalidaz. Aún azí..._
+Los gusanos son la única especie inteligente del Yermo. Encontrar otros seres inteligentes los tiene fascinados, y quieren aprender todo lo posible para comunicarse. Como su trato con los Desterrados ha sido amistoso, creen que todos los seres de dos patas son así. Si se les ataca, cuentan como sorprendidos. Solo luchan para defenderse.
 
-    _Aún azí lo que hicieron fue imperdonable. Ezperaron a que noz durmiéramoz y entoncez noz zacaron de la cazcada. No noz dejaban entrar, noz empujaban fuera... con el alboroto, al poco vinieron unoz Dizcoz y unaz Florez y empezaron a derretirnoz. Perdimoz a muchoz antez de que noz diéramoz cuenta de que no noz atacaban en el agua. Zeguimoz por el río abajo hazta que encontramoz ezte lugar y noz eztablecimoz aquí. Y loz Doradoz ziguen viniendo a nozotroz con comida..._
+::: monster
+**Gusano mimético** (nivel 3, disposición neutral)
+**PG** 15 · **CA** 16 [3] · **Movimiento** 9 metros, también por paredes y techo · **Bonificador al ataque** +3
+**Ataque** tentáculos (1d4 por ácido)
+**Capacidades** mímica (imitan formas y gestos), vulnerables al agua
+:::
 
-    _Dezde entoncez hemoz aprendido mucho zobre loz nuevoz animalez. Dezcubrimoz que ven laz eztelaz, que el agua lez hace daño. Cazamoz loz animalez normalez para quitarlez la piel y hacer bolzaz para llevar agua, que ziempre llevamoz con nozotroz. Hemoz domezticado doz beztiaz para que no ataquen gente, ahí fuera. Hemoz conocido a la gente guzano. Ya no tenemoz miedo._
+Si el grupo intenta comunicarse, los gusanos toman una ramita y dibujan en la tierra. No entienden ninguna lengua. El DJ puede hablar con los jugadores solo con dibujos y pedirles que contesten de la misma forma; los gusanos son listos y entienden enseguida lo que se les quiere decir, dibujen lo que dibujen los jugadores. No es imprescindible para la aventura que se entiendan. Lo que quieren saber los gusanos:
 
-    _Y ahora ya podemoz encargarnoz de loz de la cueva..._
+* ¿Qué es eso que lleváis encima? (las armaduras y las armas) ¿Para qué sirve?
+* ¿Podemos tocarlo y ponérnoslo?
+* ¿Dónde están los otros? (los Desterrados)
+* ¿Qué buscáis en esta parte del valle?
+* ¿Venís de un sitio sin agua?
+* ¿Nos enseñáis por dónde habéis venido?
 
-    _Eztamoz quitándolez la comida que le llevan loz Doradoz, para que cuando tengan hambre zalgan y comprendan lo que nozotroz zufrimoz aquella nochze. Pero ziempre ze noz ezcapa alguno de loz cofrez. Ahora Nariz Grande (un elfo) tiene a zu Cabello de Oro y Orejaz Amarillaz (el anciano goblin macho) a zu Culo Bonito... azí que ya eztamoz liztoz para hacer todo lo pozible para que no ze noz ezcape ningún cofre._
+No se oponen a que el grupo vaya al Árbol (sala 20); al contrario, lo siguen con curiosidad. Solo intentan detenerlo si los han atacado.
 
-    _¿Noz ayudaréiz? Zi lo hacéiz, oz enzeñaremoz a zobrevivir a laz criaturaz..."_
+### 19. La guarida de los hipodrilos
 
-    Los Curiosos están cegados con la venganza que no tienen pensado nada más alla. No saben qué harían con los supervivientes, o qué pasaría si los Conformistas les pidieran perdón...
+En cada uno de estos puntos de la pared brillan unos zafiros azules, y el suelo está surcado de nervaduras de roca difíciles de ver entre la hierba. En cada uno hay un hipodrilo de roca encajado en la pared, con la boca abierta y la lengua tendida para atrapar lo que pase. Un pícaro descubre las lenguas con su capacidad de trampas; cualquier otro, con una prueba de sabiduría (nivel de desafío 3). Quien haya visto el hipodrilo de la sala 5 tiene un +3.
 
-    **Consejos de los Curiosos sobre el entorno**
+### 20. El Árbol Zancudo
 
-    Si cumplen su parte del trato o son obligados a ello, los Curiosos les darán las siguiente sindicaciones:
+Esta parte de la caverna está envuelta en una nube de colores, por todo lo que se mueve en ella. A más de unos 20 metros no se distingue lo que hay dentro.
 
-    * Siempre llevar un odre de agua, y emplearlo para salpicar a cualquier cosa que se acerque.
-    * Tratar de no levantar la estela Irisada, atrae a todas las bestias.
-    * Cada poco mirar hacia arriba, hay seres casi invisibles que te atacan desde allí. Afortunadamente no son muy rápidos.
-    * Alejarse de las gemas brillantes azules, son bocas de monstruos. También tener cuidado por los alrededores, sus lenguas son prensiles.
-    * Hay una gran criatura extraña en la zona del norte, con muchas patas y un corpachón inmenso, como si fuera un árbol con muchos troncos. Es la que produce el aire irisado por unos agujeros de su cuerpo.
-    * Hay unos gusanos que son gente también. Vienen de un agujero en el techo, justo al lado de la gran criatura árbol, y tratan de imitar y comunicarse para aprender cosas nuevas. Nunca han hecho daño. 
+Más cerca se ven 1d10 flores ácidas y 1d8 discos translúcidos flotando alrededor de doce troncos enormes, distintos de cualquier árbol conocido. Uno de los troncos se levanta despacio y vuelve a bajar un poco más allá. Los troncos sostienen un cuerpo inmenso lleno de agujeros por los que entra y sale un gas. De él cuelgan unos tentáculos espinosos que, de vez en cuando, atrapan al vuelo alguna de las criaturas que caen por un agujero del cielo, ahora mismo un langoescorpión. Entre las dos patas más alejadas hay un montón de piedrecitas brillantes de unos 3 metros de alto.
 
-    Aparte de todo esto, saben lo mismo que los Conformistas sobre su historia. Es decir, nada: tampoco podrán explicar desde cuándo están en este lugar ni quiénes son los Dorados. 
+Encima, el cielo falso tiene un desgarro por el que se ve una luz parda y polvorienta: es el paso al Yermo. Por él cayó el Árbol, todavía pequeño, hace tres años, y desde entonces no ha dejado de crecer. Nadie sabe hasta dónde llegará si se le deja.
 
-    Tesoro: aparte de las pieles, poca cosa hay. Los consejos son el principal tesoro del que disponen. 
+::: monster
+**Árbol Zancudo** (nivel 8, disposición neutral)
+**PG** cuerpo 40, cada tentáculo 1d8 · **CA** 18 [1] · **Movimiento** 6 metros · **Bonificador al ataque** +8
+**Ataque** 8 tentáculos (1d10 por constricción cada uno)
+**Capacidades** tentáculos (cada uno ataca a un blanco distinto y se puede atacar y matar por separado; quien recibe un golpe queda atrapado y sufre 1d10 puntos de daño cada asalto hasta que se suelte con una salvación de fuerza o el tentáculo muera), zancos (el cuerpo está a 6 metros del suelo; para alcanzarlo hay que atacar a distancia o trepar por uno de los troncos, con una prueba de destreza de nivel de desafío 3 por asalto), vulnerable al agua (el agua que entra por los agujeros del cuerpo le hace el doble de daño), muerte (muere si su cuerpo llega a 0 PG o si mueren todos sus tentáculos)
+:::
 
-17. **La zona de encuentro**
+**Si muere el Árbol.** Las criaturas que revolotean a su alrededor caen al suelo y empiezan a asfixiarse. En una hora muere toda la fauna del Yermo que haya en el nivel, y los gusanos miméticos intentan volver por el desgarro a su mundo antes de que se les acabe el aire. Si el desgarro sigue abierto, seguirán cayendo bestias, que morirán asfixiadas en pocos asaltos. Pero en ocho días caerá un nuevo retoño del Árbol y crecerá, y todo volverá a empezar.
 
-    En esta zona la hierba desaparece y da lugar a un gran claro de tierra suelta. En cuanto se acerquen se puede apreciar que la misma está llena de dibujos. 
+**El desgarro.** Está a unos 30 metros del suelo, demasiado alto para alcanzarlo sin magia. Solo se cierra desde el trono de la sala 25.
 
-    En este momento hay trazos representando a humanos, elfos, enanos y trasgos, y un dibujo bastante siniestro representando una especie de arbol gigantesco con doce troncos y debajo una representación más burda de humanoides, muy pequeños en comparación. Es la primera referencia que encontrarán al Árbol Zancudo.
-
-    Este lugar sirve como lugar de encuentro para los gusanos miméticos y los Curiosos, entendiéndose a través de dibujos. 
-
-18. **Avanzadilla de los gusanos**
-
-    En este lugar, antes de llegar a donde está el Árbol Zancudo, los Gusanos Miméticos mantienen una pequeña avanzadilla. 
-
-    Si detectan a los aventureros, 1d6 Gusanos reptarán hacia ellos formando un revuelo aceitoso. En cuanto estén a su lado se enroscarán unos con otros para formar con sus cuerpos un amasijo palpitante de forma vagamente humanoide, extenderán una especie de brazo y sacarán cinco protuberancias: una mano abierta en señal de saludo. Y esperarán a que los PJs hagan lo mismo.
-
-    Los Gusanos son la única especie inteligente en el plano del que proviene toda esta fauna extraña. Al encontrar otros seres inteligentes en este plano se sienten completamente fascinados y entusiasmados, y tratan de aprender todo lo que puedan para comunicarse. Como han establecido contacto amistoso con los Curiosos piensan que todos los seres de dos patas son así, y por eso intentarán comunicarse con los aventureros.
-
-    Contarán como sorprendidos si se les ataca. Sus estadísticas, las de los gusanos carroñeros, con el tema de la vulnerabilidad al agua y ácido en lugar de parálisis.
-
-    Si intentan comunicarse, cogerán una ramita y se pondrán a dibujar en el suelo terroso. El DJ debería intentar comunicarse con los jugadores sólo a base de dibujos, en plan Pictionary, y obligar a los jugadores a hacer lo mismo cuando intenten comunicarse con los gusanos, ya que no entienden el idioma. Pero son bastante listos, así que entenderán lo que quieren decir los aventureros bastante rápido, independientemente de los monigotes que sean capaces de dibujar los jugadores.
-
-    Las preguntas de los gusanos son difíciles de expresar en dibujos... pero así el DJ conseguirá reflejar lo difícil que es la comunicación y los vericuetos de unas mentes alienígenas.
-
-    Lo que quieren decir los gusanos:
-
-    * ¿Qué es eso que lleváis encima? (Se refieren a las armaduras y las armas) ¿Para qué sirven?
-    * ¿Podemos tocarlas y ponérnoslas?
-    * ¿Dónde están los otros? (preguntan por los Curiosos)
-    * ¿Qué estáis buscando por esta zona del valle?
-    * ¿Venís de una zona sin agua?
-    * ¿Podéis enseñarnos por dónde habéis venido?
-
-    Recuerda, DJ, nada de hablar :-P Hazlo lo mejor que puedas, pero recuerda que no es imprescindible para la aventura el que te entiendan. 
-
-    No se opondrán a que vayan a la zona 20 y de hecho les seguirán con curiosidad. A menos que les hayan atacado, en cuyo caso sí intentarán detenerles.
-
-19. **Guarida de Hipodrilos de roca**
-
-    En la pared de esta zona refulgen seis montoncitos de zafiros azules, y el suelo está plagado de nervaduras rocosas que resultan difíciles de ver entre la hierba. 
-
-    Seis hipodrilos de roca se han establecido aquí, abriendo sus bocazas y estirando sus lenguas para atrapar cualquier cosa que camine por aquí. Pueden detectarlas superando una tirada de Detectar Trampas, con un +3 si ya han pasado por la zona 5. 
-
-20. **El Árbol Zancudo**
-
-    Este punto de la caverna está envuelto en una nube multicolor, producto de la cantidad de movimiento que hay en esta zona. Tal revuelo de colores oculta lo que hay aquí desde una distancia de unos 20 metros.
-
-    Si se llega a una distancia más cercana, se verá que hay 1d10 Flores Ácidas y 1d8 Discos Translúcidos flotando y nadando alrededor de doce inmensos troncos, muy distintos a los de cualquier árbol que hayan visto en su vida. Es más, uno de los troncos se alza lentamente y baja un poco más allá.
-
-    Los troncos sostienen un inmenso corpachón lleno de agujeros por los que parece salir y entrar un gas. De él cuelgan unos tentáculos espinosos que, de vez en cuando, atrapan al vuelo alguno de los seres (en este caso un Langoescorpión) que van cayendo desde un agujero en la ilusión del cielo de la cueva. Y entre las dos patas más lejanas se puede ver una pila de piedrecitas brillantes de unos tres metros de altura.
-
-    Este inmenso ser es el que produce la atmósfera que hace posible que exista aquí toda esta extraña fauna. Hace tiempo cayó por el agujero del techo, un portal dimensional que se abrió desde el nivel H. Desde entonces ha ido creciendo hasta su actual tamaño, y quién sabe qué dimensión puede adquirir si se le deja crecer más. 
-
-    ```
-    Estadísticas: Las de una Hidra de 12 cabezas. En lugar de mordiscos el daño es de constricción.
-    Ah, y hay que recordar que el agua también le afecta como si fuera ácido.
-    Tesoro: las piedrecitas brillantes son pepitas de un metal desconocido: aluminio. hay unas 20.000, y cada una valdría en torno a 1 m.o.
-    ```
-
-    Si consiguen derrotar al Árbol, los seres que revolotean a su alrededor caen al suelo y comienzan a asfixiarse. En el plazo de una hora toda la fauna extraña del nivel morirá, y los Gusanos Miméticos intentarán volver al agujero y a su plano antes de que se les acabe el aire.
-
-    A menos que cierren el agujero del techo, periódicamente seguirán cayendo bichos por él, que morirán en pocos asaltos asfixiados. En ocho días volverá a caer un retoño de un Árbol y crecerá de nuevo, con lo que todo volverá a empezar.  
+**Tesoro.** Las piedrecitas son pepitas de un metal blanco y muy ligero que nadie sabe trabajar. Hay unas 20.000, y cada una vale alrededor de 1 mo.
 
 ## La zona de mantenimiento
 
-Toda esta zona está contenida en el Gran Pasaje, en el hueco entre los dos teleportadores. El estilo vuelve a ser Enano, con el suelo adoquinado y las paredes principales talladas en la roca. 
+Toda esta zona está dentro del Gran Pasaje, en el tramo entre los dos arcos de paso. El estilo vuelve a ser enano, con el suelo adoquinado y las paredes labradas en la roca. El Rey construyó aquí las estancias que sostenían la cárcel y que sirven de base a los Portadores. La entrada bajo el agua, pensada para que no llegaran los presos, es mortal para las bestias y frena el Aire Irisado: aquí todo sigue como lo dejó el Rey, y los movimientos no dejan estela.
 
-El mago aprovechó el pasaje para construir las estancias que dan soporte al experimento, y sirven de “base” para los Dorados. La entrada acuática, originalmente pensada para evitar que vinieran aquí los sujetos del experimento, resulta letal para la nueva fauna e impide la filtración del Aire Irisado, por lo que de momento todo está tal y como lo dejó el Hechicero. Y además, los movimientos ya no dejan estelas irisadas en el aire. 
+La iluminan los huesos de luz azulada del nivel 6, y no hay ni una puerta: los gólems no necesitan intimidad. Los gólems de aquí son de dos tipos, iguales que los del [nivel 6](./nivel-06.md):
 
-Los “habitantes” de esta zona son golems de dos tipos: 
+* **Los Portadores** son gólems de carga tallados con forma humanoide, para que los presos no los temieran, y chapados en oro. Ya no se pueden reparar aquí: los que se rompen se quedan tirados en la sala 22. En la sala 3 del nivel 6 se les puede cambiar la cabeza por una recargada, como al resto de los gólems de aquel nivel.
+* **Los escribas** son gólems de archivo, como los del nivel 6. Vigilan el valle, lo anotan todo y no tienen otra tarea. Igual que allí, provocan dolor de cabeza a quien está cerca, y solo se puede hablar con ellos por un vínculo telepático: basta con concentrarse en uno de ellos para abrirlo.
 
-* Los Dorados no son otra cosa que Golems de Carga (descritos en el nivel 5) hechos para entrar en la zona del experimento. Se les cinceló con apariencia humanoide, para resultar más amigables a los sujetos, y (como hemos visto en la zona 14) se les recubrió de una fina lámina de oro para evitar la oxidación y el deterioro de sumergirse tres veces al día en el agua del riachuelo.
-* También hay aquí Golems de Mantenimiento y de Archivo como los del nivel 6, dedicados a hacer pequeñas reparaciones y documentar el experimento sin supervisión. Siguen provocando las migrañas ante los seres inteligentes y conservan la posibilidad de comunicación por vía telepática.  
+Ninguno hace caso a los intrusos mientras no les impidan hacer su trabajo.
 
-El complejo está iluminado también por los huesos de luz azulados descritos en el nivel 6, y no hay ni una sola puerta. Los golems no necesitan intimidad, después de todo... 
+::: monster
+**Portador** (gólem de carga, constructo, nivel 3, disposición neutral)
+**PG** 16 · **CA** 13 [6] · **Movimiento** 12 metros · **Bonificador al ataque** +3
+**Ataque** 2 puños (1d4+3 cada uno)
+**Capacidades** abrazo (si los dos puños golpean al mismo blanco en un asalto, lo sujeta y le causa 1d4+3 puntos de daño cada asalto, sin necesidad de tirar, hasta que se suelte con una salvación de fuerza), chapado en oro (las bestias del Yermo no lo atacan)
+:::
 
-21. **La entrada subacuática**
+::: monster
+**Escriba** (gólem de archivo, constructo, nivel 2, disposición neutral)
+**PG** 9 · **CA** 13 [6] · **Movimiento** 12 metros · **Bonificador al ataque** +2
+**Ataque** 2 puños (1d4 cada uno)
+**Capacidades** telepatía (solo se comunica por un vínculo telepático), dolor de cabeza (quien está cerca de varios nota un malestar que crece con su número)
+:::
 
-    El pasillo subacuático descrito en la zona 15 asciende en rampa hasta que sale del agua en esta habitación, en lo que parece una piscina. No hay mucho más, es una simple zona de paso.
+### 21. La entrada bajo el agua
 
-22. **La fuente de comida**
+El pasillo bajo el agua que sale de la sala 14 sube en rampa hasta salir del agua en esta sala, en lo que parece una piscina. No hay nada más: es una sala de paso.
 
-    Esta gran habitación con puertas dobles tiene seis grandes banastas rectangulares pegadas a las paredes. Cada banasta es tan grande como un ataúd, con asas a ambos lados, y están vacías. Parecen hechas de mimbre, aunque tienen unos adornos de plata engarzados con motivos de frutas, pollos asados, tenedores y demás motivos relacionados con la comida.
+### 22. Los hornos y los graneros
 
-    Además, en una de las paredes hay una pintada de la cara de un muñecote-palo: Un círculo grande por cabeza, dos puntos como ojos y una femenina boca sonriente. Sin embargo, la boca está dibujada de forma muy realista, simulando incluso el volumen de los labios.
+Una gran sala con puertas dobles, con hornos de pan a un lado, una piedra de molino en el centro y, al fondo, unos graneros de madera y unas tinajas que conservan el grano y el aceite sin que se pudran, gracias a un conjuro del Rey. Por aquí pasan los Portadores con lo que recogen en el valle: muelen, cuecen el pan, asan la carne y lo cargan todo en los cofres herméticos de bronce con los que salen tres veces al día hacia los refugios.
 
-    Cada cesta es en realidad una [Cornucopia](http://www.enworld.org/forum/showthread.php?156986-In-the-spirit-of-thanksgiving-The-Cornucopia), un objeto mágico que crea comida y bebida para 10 personas cada vez que se pronuncia la palabra de mando. La comida es sencilla, muy nutritiva y bastante sabrosa. Nunca se produce el mismo tipo exacto de comida: hay asados, guisos, fruta, postres como arroz con leche o natillas... pero siempre está muy buena. La comida dura unas 48 horas antes de que se estropee. 
+Los graneros están casi vacíos, y de los tres hornos solo uno está encendido. En un rincón hay doce Portadores rotos, apilados donde cayeron; quedan ocho en pie. Lo que sale de aquí cada día da de comer a unas quince personas, y en el valle quedan treinta y una.
 
-    La detallada boca del muñegote es en realidad una Boca Mágica hecha Permanente. Su única función es gritar cada ocho horas con voz femenina una sola letra: “A“. Es la palabra de mando de las Cornucopias, con lo que cada vez que se pronuncia la comida aparece en las cestas. Inmediatamente después aparecen los golems dorados con los cofres herméticos, los llenan con la comida de las cestas y abandonan la sala para dirigirse a los enclaves de los supervivientes. No vuelven aquí hasta que no pasen otras ocho horas.
+Los Portadores no dejan que nadie se lleve la comida ni los cofres. Si alguien lo intenta, primero le cierran el paso y, si insiste, le atacan.
 
-    El Hechicero pensó que las Cornucopias iban a estar en un complejo donde sólo habría golems sin voz y por eso no se complicó la vida cuando decidió la palabra de mando. Pero... ¿qué pasará si alguien se pone a hablar al lado de las cestas? Pues que el DJ tendrá que contar cuántas “aes” se pronuncian en la habitación. Con la segunda “a” las tapas de las cestas se abren, la tercera “a” hace que las raciones se desparramen por el suelo. Con 6 “aes” la comida llega por las rodillas de un humano normal, con 9 por el pecho y con 12 se llena la habitación y empieza a derramarse por los pasillos
+### 23. La rampa al nivel 6
 
-    **Ejemplo:**
+Una rampa sube a la [sala 1 del nivel 6](./nivel-06.md). Por aquí suben los gólems que necesitan reparación o recarga.
 
-    “¿Qué hay aquí?” (las tapas de las cestas se abren, repletas)
+### 24. La sala de recepción
 
-    “No sé, parecen cestas llenas de comida (la comida se desparrama y llega hasta las rodillas) ... espera, ¿qué está pasando? (los aventureros sólo asoman la cabeza entre los pollos asados, y tienen la ropa mojada con de cocido y flan) ¡Salid de aquí, rápido! (tienen que empezar a nadar entre la comida)
+Hay cuatro mesas con correas de cuero en tres de los lados, para sujetar los brazos y las piernas, y tres grandes armarios contra las paredes. Las mesas no tienen manchas de sangre ni señales de violencia.
 
-    Más allá de 14 “aes” la comida se sale por los pasillos y empiezan a venir golems para llevarse la comida hacia la sala de limpieza (el cubo gelatinoso) del nivel 5. Si los aventureros siguen hablando, los golems tratarán de hacerles callar tapándoles la boca, y si ni aun así se callan tratarán todos de realizar en enlace telepático para comunicarse con los aventureros y explicarles el motivo. 
+Ninguno de los armarios está cerrado. El primero tiene estanterías con unas ciento veinte figurillas de cristal, con forma de humanos, elfos, enanos, goblins, orcos y otras razas. Treinta y una tienen dentro una neblina luminosa que se mueve y muestra imágenes si se mira de cerca. Los otros dos armarios guardan armas, armaduras y objetos que parecen mágicos.
 
-    Los golems no permitirán que se lleven las cestas.
+Aquí traía el Rey a los presos. Los dormía con magia, los traía a esta sala y los ataba a una mesa. Después les sacaba los recuerdos y los guardaba en una figurilla, y cuando acababa los llevaba al valle. Aquí también los despertaba, cuando necesitaba a alguno.
 
-23. **Hacia el nivel 6**
+**Las figurillas.** Las que tienen niebla guardan los recuerdos de los presos que siguen vivos, y están talladas a su imagen. De cerca, en la niebla se ven recuerdos desvaídos: días de fiesta, jornadas de trabajo en el campo, un primer beso, amaneceres. Quien mire un rato más ve también crímenes. En la mayoría, robos, deserciones, deudas, peleas de taberna. En las de los Durmientes, asesinatos, matanzas, una aldea entera envenenada, niños devorados.
 
-    Una rampa lleva desde este nivel a la [sala 1 del nivel 6](./nivel-06.md). Por aquí circulan los golems que necesitan reparación o recarga. 
+Si se rompe una figurilla, el preso recupera de golpe todos sus recuerdos, sus conocimientos y su forma de ser. Lo que hace después depende de quién sea. Un preso menor suele quedar destrozado: descubre que lleva treinta años encerrado y que quizá nadie lo espera ya. Los Durmientes se describen en la sala 26.
 
-24. **La habitación de recepción**
+Las figurillas vacías valen unas 15 mo cada una, y las que tienen niebla, unas 200 mo.
 
-    La habitación contiene cuatro mesas con correas de cuero en tres de los lados, como si fueran sujecciones para las extremidades. También hay tres grandes armarios contra las paredes. Las camas no presentan signos de violencia ni de sangre.
+**El equipo de los presos.** Los otros dos armarios guardan el equipo más valioso que llevaban los presos cuando los capturaron. Lo de los Durmientes está siempre limpio y a punto, porque el Rey lo usaba para armarlos cuando los despertaba:
 
-    Ninguno de los armarios está cerrado. El primero contiene estanterías con una colección de figuritas de cristal, moldeadas para representar humanos, elfos, enanos, trasgos, orcos, etc. La cuarta parte de las figuritas contiene una neblina luminosa que fluctúa y que muestra imágenes si se mira de cerca. Los otros dos armarios están llenos de armas, armaduras y objetos que tienen pinta de mágicos. 
+* **El arco de Arlayna Meriondel.** Arco largo +1 con el retrato de una mujer tallado en la empuñadura. Contra humanos hace 2 puntos más de daño.
+* **La daga de Fargal Maar.** Daga +1 con el pomo en forma de calavera. Le quedan 3 cargas de veneno: quien sufre daño con ella hace una salvación de constitución o sufre 4d6 puntos de daño más, y la daga gasta una carga. Sin cargas, es una daga +1.
+* **El escudo de Knguz Morropodrido.** Escudo pequeño +1, redondo, con el frente tallado en forma de telaraña. Una vez al día, quien lo lleva puede decir la palabra de mando grabada por dentro y el escudo lanza _Telaraña_.
+* **La espada de Alastair Burlenque.** Espada bastarda +1 con un sol grabado en la hoja. A voluntad de quien la empuña se enciende con una luz que alumbra 10 metros.
 
-    Aquí es donde el mago traía a los especímenes después de secuestrarlos. Normalmente dormía al sujeto que quería, luego lo teleportaba a esta habitación y lo ataba a una de las mesas mientras estaba inconsciente. Después le extraía los recuerdos, transfiriéndolos a una de las figurillas de cristal, y cuando terminaba el proceso lo teleportaba hasta la zona de experimentación.
+Del resto solo queda una parte; lo demás se lo llevaron los gólems al depósito del [nivel 6](./nivel-06.md). El DJ tira 1d12 en la @tbl:armeria-nivel-4 una vez por cada personaje que registre los armarios. Si sale un objeto que ya ha salido, no se encuentra nada más. No hay monedas ni gemas, solo equipo.
 
-    Las figuras con niebla luminosa contienen los recuerdos de los especímenes que aún siguen vivos, y están modeladas para parecérseles. Si se acercan a mirar de cerca, se pueden ver en la niebla imágenes desvaídas de recuerdos: días de fiesta, jornadas de duro trabajo en el campo, un primer beso, amaneceres... y si pasan un cierto tiempo acabarán viendo uno o varios crímenes de sangre. Un asesinato, una violación con muerte, varios asesinatos simultáneos, etc etc. 
+::: striped span
+: Equipo de los presos {#tbl:armeria-nivel-4}
 
-    Y es que todos los especímenes que el Hechicero se traía eran los peores criminales violentos de cada especie...
+| 1d12 | Objeto | Efecto |
+|:--:|:--|:--|
+| 1 | Hacha de batalla con hojas de roble cinceladas | +1. A más de 20 kilómetros del poblado más cercano, +2. |
+| 2 | Hacha de mano con la palabra «vuelve» grabada en gnomo | +1. Al lanzarla, vuelve a la mano de quien la lanzó. |
+| 3 | Maza con un ataúd grabado en la empuñadura | +1, y +2 contra muertos vivientes. |
+| 4 | Lanza con la punta en forma de cabeza de dragón echando fuego | +1, y +3 contra dragones. |
+| 5 | Escudo rectangular con el frente lleno de espinas | Escudo pequeño +1. Tres veces al día dispara una espina con el alcance de una daga lanzada, que hace 1d6 puntos de daño. Las espinas vuelven a crecer. |
+| 6 | Armadura de cuero negro | Armadura de cuero +1. Quien la lleva suma 2 a las pruebas para esconderse y moverse en silencio. |
+| 7 | Cota de malla de talla enana | Cota de malla +1, solo para un enano o alguien de su tamaño. Suma 2 a las salvaciones contra conjuros. |
+| 8 | Coraza con un grifo cincelado en el pecho | Coraza +1. Con la palabra de mando grabada por dentro se convierte en la ropa que quiera quien la lleva, y sigue protegiendo igual. |
+| 9 | Libro de conjuros | Contiene cuatro conjuros de mago de nivel 1, tres de nivel 2 y dos de nivel 3, a elección del DJ. |
+| 10 | Anillo de madera azul | Quien lo lleva puede respirar bajo el agua. |
+| 11 | Anillo de plata con un libro en miniatura | Anillo de guardar conjuros: un lanzador puede guardar en él conjuros hasta un total de 3 niveles, y quien lo lleve puede lanzarlos con solo pensarlo. |
+| 12 | Guantes de papel | Guantes de destreza +2. Se deshacen si se mojan. |
+:::
 
-    Si en algún momento se rompe una de las figurillas, todos los recuerdos vuelven a la mente original. Los sujetos que recuperen sus recuerdos recuperarán también sus conocimientos y sus actitudes originales, pero lo que ocurra a partir de entonces se deja en manos del DJ.  Tal vez prefiera que el sujeto “despertado” mate a sangre fría a gran parte de sus compañeros, o tal vez disimule para intentar pillar por sorpresa a los aventureros, o quizás se limite a intentar escapar del experimento para no volver... lo que le venga mejor en función del drama que quiera desarrollar o de cómo vea a sus jugadores.
+### 25. La sala de observación
 
-    Tesoro:
+En el centro hay un trono lujoso, con joyas engastadas, en lo alto de un pedestal de tres escalones. En cada esquina de la sala hay un escriba escribiendo en un atril, delante de seis espejos.
 
-    * Las estatuillas de cristal están muy bien talladas. Las “vacías” podrían alcanzar las 15 m.o., las “con niebla” se podrían vender por 200 m.o. 
+En los espejos se ve el valle: la caverna de la Cascada, el campamento de los Desterrados y todos los lugares de interés, incluidos los arcos pequeños. Los escribas escriben a toda velocidad en pergaminos, con la escritura ininteligible de la sala 5 del nivel 6, usando unos palos de los que mana tinta sin fin. Cuando llenan uno, otro escriba lo recoge y lo lleva al archivo (sala 26).
 
-    Los otros armarios contienen el equipo más importante que portaban los sujetos en el momento de su captura. Su calibre e importancia da una idea de lo peligrosos que eran:
+Desde este trono vigilaba el Rey a sus presos y elegía a quién despertar. En el brazo derecho tiene engastada una gema azul del tamaño de un puño: es el foco del cielo falso. Quien la arranque, la rompa o lance sobre ella _Disipar magia_ deshace el encantamiento. En 1d6 asaltos, el sol se apaga, el cielo se desvanece y vuelve a verse la roca, y el desgarro se cierra. Lo que esté a medio pasar cae al valle, y los gusanos miméticos que no hayan vuelto antes a su mundo se quedan aquí para siempre. Los espejos se apagan con el cielo. Sin sol, el valle queda a oscuras y los huertos mueren.
 
-    * Espada bastarda con un sol grabado en la hoja: +3, con hechizo de luz: a voluntad la espada se enciende con una luz que ilumina hasta una distancia de 10 metros.
-    * Hacha de Batalla con hojas de roble cinceladas en el metal +3, aunque su bonus sólo se aplica cuando se halla a 20 kilómetros del asentamiento poblado más cercano.
-    * Arco largo con un retrato de una mujer tallada en la empuñadura: +2, +4 contra humanos
-    * Hacha de mano con la palabra “vuelve” grabada en idioma Gnomo: +2, si falla vuelve a la mano del lanzador
-    * Maza con un ataúd marcado en la empuñadura: +2, +4 contra muertos vivientes
-    * Lanza con la cabeza labrada en forma de cabeza de dragón exhalando su aliento: +4 contra dragones
-    * Daga con un pomo en forma de calavera: robavidas: Matará instantáneamente cualquier cosa que alcance, salvo que consiga Salvar contra Petrificación. Originalmente se creó para matar a diez criaturas, pero ya sólo le quedan tres “cargas” por gastar. Después se convertirá en una daga normal y corriente.
-    * Escudo rectangular, con el frente lleno de espinas:  tres veces al día el portador puede disparar una espina, con el mismo alcance que una daga, pero que causa 1d10 de daños. Las espinas se regeneran.
-    * Escudo circular, con el frente tallado en forma de telaraña: Una vez a la semana el portador puede emplear la palabra de mando (Aracne) que aparece grabada en la cara interna. El escudo lanzará una telaraña igual que el hechizo de mago.
-    * Armadura de cuero negro: +4, otorga un bono de 15% a las habilidades del Ladrón que tengan que ver con el sigilo.
-    * Cota de malla tamaño enano, +3, +5 a la salvación contra cualquier efecto mágico.
-    * Coraza con un grifo cincelado en el pectoral: +2. Además, si se dice la palabra de mando “Golfo”, la coraza se transforma en la ropa que el portador quiera, aunque éste seguirá manteniendo la misma puntuación de Clase de Armadura.
-    * Libro de Magia con 5 hechizos de nivel 1, 6 de nivel 2, 4 de nivel 3, 3 de nivel 4, 5 de nivel 5
-    * Libro de Magia con 9 hechizos de nivel 1, 2 de nivel 2, 5 de nivel 3, 3 de nivel 4, 2 de nivel 5, 4 de nivel 6, 3 de nivel 7
-    * Anillo de madera sencillo, de color azul: es un anillo de Respirar bajo el agua
-    * Anillo de plata con una miniatura de un libro: es un anillo de almacenaje de conjuros, con capacidad para guardar 4 niveles de conjuro.
-    * Bola de cristal de detección de pensamientos
-    * Guantes de papel: son de Destreza +3, pero especialmente frágiles... 
+Los escribas se oponen con violencia a todo lo que interfiera con su trabajo: descolgar espejos, quitarles los palos de tinta o tocar la gema.
 
-    No hay monedas ni gemas, sólo equipo.
+**Tesoro.** Los palos de tinta sin fin valen unas 100 mo cada uno a quien sepa dónde venderlos. Los espejos son de plata fina y valen unas 1.000 mo cada uno, pero en cuanto se descuelgan dejan de mostrar el valle.
 
-25. **La sala de observación**
+### 26. El archivo
 
-    En el centro de la habitación hay un lujoso trono enjoyado, situado en lo alto de un pedestal de tres escalones. Está orientado hacia una de las esquinas de la sala, donde hay un golem escribiendo en un atril, mirando uno de los seis espejos que tiene delante. Y lo mismo pasa en todas las esquinas de la habitación: en todas hay golems escribiendo mientras miran sus seis espejos.
+Las paredes están cubiertas de estanterías en cuadrícula, del suelo al techo, casi todas llenas de pergaminos perfectamente ordenados. En el centro espera un escriba, inmóvil, mientras otros llegan de la sala 25 a dejar sus pergaminos en la cuadrícula que toca. No hay forma de contar cuántas están llenas, pero a simple vista queda vacía más de la mitad de la sala.
 
-    Y en los espejos hay imágenes de la zona del experimento. Se puede ver la caverna de los Conformistas y el campamento de los Curiosos, pero también todas las zonas de interés que hemos visto anteriormente, incluyendo los teleportadores de pequeños mamíferos.
+Las estanterías llevan símbolos con la escritura de la sala 5 del nivel 6, y todos los pergaminos están escritos con ellos, con una letra tan pequeña que hay que acercarse mucho para verla. Aquí se guarda todo lo que escriben los escribas de la sala 25, por orden de fecha. El escriba del centro es el archivero: si se le pide por el vínculo telepático, busca cualquier información y traduce, también telepáticamente, los pergaminos que la contienen.
 
-    Los golems escriben velozmente en pergaminos, en la escritura indescifrable que vimos en la sala 5 del nivel 6, utilizando unos palos de los que mana tinta sin fin. En cuanto terminan de rellenar uno de los pergaminos, otro golem se lo coge y lo lleva a la sala 26. 
+Esto es lo más interesante que se puede sacar:
 
-    En esta sala el mago pasaba horas observando a sus especímenes, fascinado por el desarrollo del experimento. Los golems recopilan todo lo importante que pasa en la zona, escribiéndolo velozmente con los palos de tinta. 
+* **Quiénes son los presos.** Dos tercios eran presos menores: ladrones, desertores, deudores. El otro tercio, criminales muy buscados hace treinta años, venidos de todos los rincones del mundo. Conviene que sean del mundo de campaña, y el DJ puede cambiar alguno por un criminal célebre de su mundo.
+* **Los Durmientes.** Los cuatro criminales que el Rey usaba, con lo que se ofrece todavía por ellos. Sus fichas están al final de esta sala.
+* **Los despertares.** Durante unos cinco años, el Rey despertó a los Durmientes siete veces. Arlayna salió tres veces, Fargal dos, Burlenque dos. Knguz nunca. Cada entrada anota la fecha en que el Rey se llevó al Durmiente, la fecha en que volvió y, a veces, una palabra: un nombre de persona, un nombre de lugar, «hecho». Los tapices del nivel 6 muestran tres reyes que rinden pleitesía al Hechicero y luego mueren de formas atroces. Fueron trabajos de los Durmientes.
+* **El Rey.** Los pergaminos no dan su nombre: lo llaman siempre «el Rey». La última vez que vino a la sala fue hace unos veinticinco años. Después no hay ni una visita más.
+* **La invasión.** Empezó hace tres años. Lo primero fue un agujero en el cielo, del que cayó el Árbol Zancudo todavía pequeño. El archivo recoge también que los presos descubrieron que el agua mata a las bestias.
+* **Los arcos de paso.** Se apagaron hace dos años y medio, cuando el Portador de la sala 27 sacó la bola de cuarzo de su sitio.
 
-    Aquí los golems se opondrán violentamente a todo lo que interfiera con su labor: descolgar espejos, quitar los palos de tinta, etc. 
+El archivo recoge además casi todo lo que ocurre en el nivel: cómo se partió la comunidad, dónde están las bestias y sus guaridas, e incluso lo que los propios personajes han hecho aquí. Es como tener lo que sabe el DJ, siempre que se hagan las preguntas adecuadas.
 
-    Tesoro: los palos de tinta infinita pueden valer 100 m.o. si saben dónde venderlos. Los espejos son de plata fina y pueden ir perfectamente por 1000 m.o, aunque en cuanto los descuelguen se 
+**Los Durmientes.** Mientras no recuperan la memoria, son presos como los demás: amables, curiosos e inofensivos, y luchan con palos. Sus fichas son las de después de despertar. Llevan treinta años sin luchar y han envejecido, pero no han olvidado nada.
 
-26. **Los archivos**
+**Arlayna Meriondel, la Genocida Sonriente.** Elfa, ahora con los Desterrados. Con su eterna sonrisa dirigió una banda de elfos que arrasó en secreto treinta granjas humanas cerca de su reino, para librarlo de lo que ella llamaba la contaminación humana. Su propio pueblo la encarceló, pero cuando el Rey la sacó de su prisión, los humanos creyeron que la habían liberado los elfos, y estalló una guerra. Todavía se ofrecen por ella 5.000 mo, viva o muerta, en tierras humanas, y la mitad en tierras élficas. Al despertar busca su arco en la sala 24 y sale de la Montaña para volver con los suyos. Si alguien se cruza en su camino, lo mata sin dejar de sonreír, sobre todo si es humano.
 
-    Las paredes de esta sala están cubiertas del suelo al techo con estanterías cuadriculares, la mayor parte llena ya de pergaminos perfectamente ordenados. En el centro aguarda un golem, impertérrito, mientras otros vienen de la sala de al lado con pergaminos para depositarlos en la misma cuadrícula. No hay manera de contar cuántas cuadrículas hay rellenas de pergaminos, pero a primera vista parece que aún queda más de la mitad de la sala con cuadrículas vacías. 
+::: monster
+**Arlayna Meriondel** (elfa, montaraz de nivel 6, disposición mal/ley)
+**PG** 39 · **CA** 12 [7] · **Movimiento** 9 metros · **Bonificador al ataque** +5
+**Atributos destacados** destreza 17, sabiduría 14
+**Ataque** arco largo +1 (+8 a distancia, 1d6+1; contra humanos, 1d6+3) o palo (+6, 1d6+1); +6 al daño contra humanoides
+**Capacidades** enemigo predilecto (humanos: +2 al ataque y a la CA), rastrear, esconderse y moverse en silencio en el campo, visión en penumbra, sentidos agudos, resistencia a los conjuros de encantamiento y sueño
+**Equipo** arco largo +1 y flechas (en la sala 24)
+:::
 
-    Las estanterías presentan símbolos en el mismo lenguaje que en la sala 5 del nivel 6, y de hecho todos los pergaminos están garabateados con ellos, utilizando símbolos tan pequeños que es necesario acercarse muchísimo para distinguirlos.  
+**Fargal Maar.** Bugbear, ahora con la gente de la Cascada. Envenenó todas las monedas de un tesoro que reclamaba como suyo y que su rey se había quedado. Murieron unas 300 personas: bugbears de su clan, rey incluido, y enanos, elfos, humanos y medianos de las comunidades donde se gastó el oro. Estaba en busca y captura cuando lo atrapó el Rey, y su clan todavía paga 2.500 mo por él. Al despertar finge seguir sin memoria, recupera su daga y espera la ocasión de matar a quien sepa lo que es.
 
-    En esta sala se archivan todos los escritos de los golems de la sala 25, ordenados por fecha. El golem que aguarda pacientemente es una suerte de bibliotecario: si se le pide (vía telepática, como el resto de golems) busca cualquier información y traduce (también telepáticamente) los pergaminos que la contengan o que se le pida. 
+::: monster
+**Fargal Maar** (bugbear, asesino de nivel 6, disposición mal/caos)
+**PG** 27 · **CA** 13 [6] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Atributos destacados** fuerza 16, destreza 15
+**Ataque** daga +1 (+5, 1d4+3 y veneno) o palo (+4, 1d6+2)
+**Capacidades** ataque furtivo (+2 al ataque y +4 al daño contra quien no lo espera), ataque mortal (si estudia a su víctima durante 3 asaltos y le hace daño con un ataque furtivo, la víctima hace una salvación de constitución o muere), disfrazarse, esconderse, moverse en silencio, venenos, visión en la oscuridad
+**Equipo** daga de calavera +1 con 3 cargas de veneno (en la sala 24)
+:::
 
-    Alguna información interesante que se puede entresacar:
+**Knguz Morropodrido.** Kobold, ahora con los Desterrados. Convenció a una comunidad kobold para que torturase de formas horribles y devorase a todos los niños humanos, medianos, goblins y bugbears de una comarca. Nunca lo atraparon, y por él se ofrecen todavía 4.000 mo. Es el único Durmiente al que el Rey nunca despertó. Al despertar no huye: los Desterrados le escuchan, y empieza a convencerlos de que la gente de la Cascada merece algo peor que pasar hambre.
 
-    * Quiénes eran realmente los sujetos. Las dos terceras partes eran sujetos marginados en sus respectivas sociedades, gente a la que nadie echaría de menos. Pero la idea original del Hechicero era secuestrar a las personas más malvadas de la época para probar su teoría sobre el bien y el mal innatos. Por eso la otra tercera parte eran criminales muy buscados en su momento, hace 30 años, provenientes de todos los rincones del mundo (sería conveniente que fueran del mundo de campaña, y es más que recomendable sustituir algún criminal por alguno de los más célebres del mundo de campaña). Algunos todavía tienen una recompensa sobre sus cabezas, las más jugosas: 
+::: monster
+**Knguz Morropodrido** (kobold, clérigo de nivel 5, disposición mal/ley)
+**PG** 22 · **CA** 13 [6] con escudo, 11 [8] sin él · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Atributos destacados** destreza 14, carisma 15
+**Ataque** palo (+1, 1d6−1)
+**Conjuros por día** nivel 0: 4 · 1.º: 3 · 2.º: 2 · 3.º: 1
+**Conjuros preparados** _Primeros auxilios_, _Detectar veneno_, _Conocer alineamiento_, _Detectar magia_; _Orden_, _Curar heridas ligeras_, _Protección contra el bien_; _Retener personas_, _Silencio_; _Plegaria_
+**Capacidades** visión en la oscuridad, sensibilidad a la luz (bajo el sol falso, −1 al ataque)
+**Equipo** escudo de telaraña +1 (en la sala 24)
+:::
 
-      * _Arlayna Meriondel_: Elfa (Nivel 10, ahora mismo con los Curiosos) alias “la Genocida Sonriente”. Con su eterna sonrisa lideró una banda de elfos que en secreto arrasó treinta granjas humanas en las cercanías de su reino, para evitar la “contaminación cultural humana” que ella aborrecía. Su propio pueblo la encarceló, pero cuando el Hechicero la secuestró de su prisión los humanos supusieron que los elfos la habían liberado y estalló una guerra. Aún se ofrece por ella una recompensa de 5.000 m.o, viva o muerta, en tierras humanas. En las tierras elfas la mitad.
-      * _Fargal Maar_: Bugbear (Nivel 9, actualmente parte de los Conformistas) envenenó todas las monedas de un tesoro que él reclamaba como suyo pero que su rey se apropió. Mató a unas 300 personas entre bugbears del clan (incluyendo al rey), enanos, elfos, humanos y halflings que recibieron esas monedas en las comunidades cercanas por donde se gastó el oro. Estaba en búsqueda y captura cuando lo pilló el Hechicero. Su recompensa asciende a 2.500 m.o. para su clan.
-      * _Knguz Morropodrido_: Kobold macho (actualmente parte de los Curiosos) responsable de que una comunidad kobold torturara de formas horribles y se comiera a todos los niños humanos, halflings, trasgos y bugbear de una comarca. Nunca consiguieron pillarle, pero su recompensa está por las 4.000 m.o.
-      * _Alastair Burlenque_: Guerrero Humano (Nivel 13, actualmente con los Conformistas), conocido como el Carroñero, un pirata conocido por su barbarie y por practicar el canibalismo con sus presas. Desapareció hace treinta años, pero los desmanes que provocó hacen que aún se le busque, a él y a su tesoro. Varias naciones ofrecen por él unas 15.000 m.o. 
+**Alastair Burlenque, el Carroñero.** Humano, ahora con la gente de la Cascada. Fue un pirata famoso por su barbarie y por comerse a sus presas. Desapareció hace treinta años, pero todavía se le busca a él y a su tesoro, y varias naciones ofrecen por él unas 15.000 mo. Al despertar quiere salir de la Montaña y recuperar su tesoro. Si los personajes le ayudan, puede ofrecerles una parte, y cumplirá el trato mientras le convenga.
 
-    * La última vez que visitó el Hechicero el complejo: hace diez años
-    * El inicio de la invasión extraplanar: hace tres años. Lo primero que ocurrió fue un agujero en el techo, del que cayó el árbol zancudo cuando era chiquitín. También se refleja el descubrimiento de que el agua los mata. 
-    * Cuándo dejó de funcionar el teleportador: Hace dos años y medio. Ver la siguiente numeración para ver el motivo. 
+::: monster
+**Alastair Burlenque** (humano, guerrero de nivel 7, disposición mal/caos)
+**PG** 52 · **CA** 10 [9] · **Movimiento** 9 metros · **Bonificador al ataque** +7
+**Atributos destacados** fuerza 17, constitución 16
+**Ataque** espada bastarda +1 (+12, 1d10+5) o palo (+9, 1d6+2)
+**Capacidades** especialización en la espada bastarda (+2 al ataque y al daño, ya sumado)
+**Equipo** espada bastarda +1 con un sol grabado (en la sala 24)
+:::
 
-    Los archivos también incluyen prácticamente toda la información relativa al nivel: el suceso que escindió a los supervivientes, la ubicación actual de todos los monstruos y las guaridas... incluso el propio avance de los aventureros y lo que han hecho aquí. En definitiva, es como tener acceso a la misma información que tiene el DJ... siempre que se hagan las preguntas adecuadas, claro.
+### 27. La llave de los arcos
 
-27. **El interruptor del teleportador**
+En este callejón sin salida, un Portador golpea la pared, que es la misma de la sala 7, con el puño de piedra desgastado, a un ritmo lento y constante. Donde caen los golpes hay un agujero de casi medio metro de hondo: lleva mucho tiempo haciéndolo.
 
-    En este callejón sin salida hay un golem dorado que golpea la pared (que es la misma de la zona 7) con el puño rocoso y deslustrado a un ritmo lento y deliberado. El lugar donde aterrizan los golpes es un agujero en la pared de piedra de casi medio metro de profundidad, lo que da una idea del tiempo que podría llevar el golem haciendo esto. 
+El cuerpo del gólem no llega a tapar una hornacina en esa misma pared. En la hornacina hay un hueco con forma de media esfera, con un poco de agua encharcada. En la esquina opuesta, en el suelo, hay una bola de cuarzo rosa del tamaño de una cabeza. Si alguien abre un vínculo telepático con el gólem, solo recibe incoherencias, entre las que se repite una palabra: «Salir».
 
-    El corpachón del golem no llega a ocultar una hornacina que hay en esa misma pared. En dicha hornacina hay una depresión semiesférica, con un pequeño charco en él. 
+La hornacina y la bola son la llave de los arcos de paso. El Rey la puso aquí por si alguna vez había que cortar el camino a los niveles más profundos de la Montaña. Hace dos años y medio, el Portador enloqueció y empezó a golpear la pared, y sus golpes sacaron la bola de su sitio.
 
-    Justo en la esquina opuesta al golem, en el suelo, descansa una bola de cuarzo rosa del tamaño de una cabeza humana. 
+Basta con secar la hornacina y poner la bola en ella para que se ilumine con un fulgor azul eléctrico y los arcos vuelvan a funcionar. Desde este lado no hay ninguna señal de que funcionen. Si se pone la bola sin secar el agua, salta un chisporroteo mágico que hace 2d6 puntos de daño a todos los que estén a menos de 3 metros, gólem incluido; la mitad con una salvación de destreza.
 
-    Un enlace telepático con el golem sólo revelará incoherencias, entre las que se distingue la palabra “Salir”, repetidamente. 
-
-    En realidad la hornacina y la bola son el “interruptor” del teleportador, un mecanismo que instaló el Hechicero en su momento por si hiciera falta cortar el acceso a los niveles más profundos de la Montaña. Hace un par de años el Golem enloqueció y comenzó a golpear la pared, y fueron sus golpes los que sacaron la bola de cuarzo de su sitio, interrumpiendo el teleportador. 
-
-    Bastaría con poner la bola en la hornacina, seca, eso sí, para que la bola se iluminara con un fulgor azul eléctrico y el teleportador volviera a funcionar. Desde este lado de la pared no hay más indicaciones que avisen del funcionamiento del teleportador. 
-
-    Si se coloca la bola sin sacar el agua de la hornacina, salta un chisporroteo eléctrico-mágico que hace 2d6 de daño al que no pase la tirada de salvación apropiada en un radio de 3 metros, incluyendo al Golem. 
-
-    Por cierto, que si no hacen nada para detener al Golem, la bola acabará volviendo a salirse en 1d4 semanas por las vibraciones que provocan los golpes en la pared. El Golem no se defenderá, seguirá con su tarea imperturbable hasta que se vuelva a quedar sin “batería”. En esos momentos vuelve a la sala 1 del nivel 5, se recarga y vuelve de nuevo al mismo sitio, a seguir haciendo exactamente lo mismo. 
-
+Si nadie detiene al gólem, las vibraciones de sus golpes volverán a sacar la bola en 1d4 semanas. No se defiende: sigue con lo suyo hasta que se le acaba la carga. Entonces sube por la rampa de la sala 23 a la sala 3 del nivel 6, se recarga y vuelve aquí a seguir golpeando.
