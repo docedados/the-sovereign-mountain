@@ -59,9 +59,9 @@ Desde el nivel 1, los personajes entran por la sala 1. Desde el nivel 5, por la 
 
 Es el aire del Yermo. Es algo más denso que el normal y lleva gases que se vuelven visibles cuando se agitan: cualquier movimiento deja en él una estela de colores, como si se moviera uno dentro de una balsa de aceite. Cuanto más rápido el movimiento, más intensa la estela. Se respira sin problemas, pero no resiste el agua: cualquier cortina de agua o nube de humedad lo detiene. Por eso no ha pasado de la cascada de la sala 1 hacia el nivel 1, ni del pasillo bajo el agua hacia la zona de mantenimiento.
 
-La estela hace casi imposible pasar desapercibido, pero también permite ver desde lejos cualquier cosa que se mueva, siempre que haya luz para ver los colores. Quien se mueve a velocidad normal no puede esconderse ni sorprender a nadie. A media marcha puede intentarlo, pero el nivel de desafío de la prueba sube 2. Muy despacio, de puntillas, la prueba es normal.
+La estela hace casi imposible pasar desapercibido, pero también permite ver desde lejos cualquier cosa que se mueva, siempre que haya luz para ver los colores. Quien se mueve a velocidad normal no puede esconderse ni sorprender a nadie. A media marcha (la mitad de su movimiento) puede intentarlo, pero el nivel de desafío de la prueba sube 2. Muy despacio, de puntillas (la cuarta parte de su movimiento), la prueba es normal.
 
-Las bestias del Yermo cazan siguiendo las estelas, y la velocidad del grupo cambia la tirada de encuentros (véase _Encuentros en el valle_).
+Las bestias del Yermo cazan siguiendo las estelas, y la velocidad del grupo cambia la probabilidad de encuentros (véase _Encuentros en el valle_).
 
 ### El agua
 
@@ -69,35 +69,61 @@ El agua quema a todas las criaturas del Yermo como si fuera ácido. Salpicarlas 
 
 ### Qué puede pasar en el nivel
 
-La gente de la Cascada pide a los personajes que traigan de vuelta a dos de los suyos y que tapen el agujero de la sala 4 si lo han abierto. Los Desterrados les piden ayuda para robar la comida de los de la Cascada, a cambio de enseñarles a sobrevivir a las bestias. Ninguno sabe que es un preso ni que entre ellos hay asesinos. Lo que hagan los personajes con lo que descubran es el centro del nivel:
+La gente de la Cascada y los Desterrados piden a los personajes cosas opuestas (@tbl:tratos-nivel-4). Ninguno sabe que es un preso ni que entre ellos hay asesinos. Lo que hagan los personajes con lo que descubran es el centro del nivel.
 
-* **El hambre.** Si nadie hace nada, en 1d4 + 2 meses dejará de llegar comida y los presos empezarán a morir. Se puede remediar matando al Árbol, para que los huertos vuelvan a dar fruto en una estación; llevando a los Portadores rotos de la sala 22 a recargarse en el nivel 6, o sacando a los presos de la Montaña.
-* **El Árbol y el desgarro.** Matar al Árbol acaba con las bestias que hay en el valle, pero por el desgarro seguirán cayendo otras, y en ocho días puede caer otro retoño. Cerrar el desgarro desde el trono de la sala 25 impide que lleguen más, pero apaga el sol falso: sin él, los huertos mueren y el valle queda a oscuras.
+::: striped span
+: Tratos con los presos {#tbl:tratos-nivel-4}
+
+| Bando | Qué quiere de los PJ | Qué ofrece |
+|:--|:--|:--|
+| La gente de la Cascada (sala 9) | Que traigan de vuelta a Cabello de Oro y Paso Ligero, que tapen el agujero de la sala 4 si lo han abierto y que acaben con los robos de comida. | Refugio tras la cascada, lo que saben de las flores ácidas y los langoescorpiones, y sus pinturas y estatuillas. |
+| Los Desterrados (sala 16) | Ayuda para quitar a los de la Cascada toda la comida que les llevan los Portadores, hasta que salgan de la cueva. | Sus consejos para sobrevivir a las bestias, odres de piel y el trato con los gusanos miméticos. |
+:::
+
+Si los personajes ayudan a un bando, el otro deja de fiarse de ellos: la gente de la Cascada no les deja volver a pasar tras la cascada, y los Desterrados se guardan sus consejos. Ninguno de los dos llega a atacarlos.
+
+* **El hambre.** Los Portadores que quedan dan de comer a unas quince de las treinta y una personas del valle (sala 22), y siguen rompiéndose. Si nadie hace nada, al cabo de un mes los Desterrados ya no dejan escapar ningún cofre y en la Cascada enferman los más viejos. Al segundo mes, la gente de la Cascada sale desesperada a buscar comida y las bestias matan a varios. En 1d4 + 2 meses deja de llegar comida y los presos empiezan a morir.
+
+  El valle no puede volver a ser lo que era. Matar al Árbol Zancudo acaba con las bestias y los huertos vuelven a dar fruto en una estación, pero mientras el desgarro siga abierto caerán otros retoños (sala 20), y hay que matarlos a medida que caen. Cerrar el desgarro desde el trono de la sala 25 acaba con las bestias para siempre, pero apaga el sol falso, y sin él los huertos mueren y el valle queda a oscuras. Llevar a recargar al nivel 6 los Portadores rotos de la sala 22 da más comida, pero no impide que las bestias arrasen los huertos. La salida más segura es sacar a los presos de la Montaña: treinta y una personas mayores, de todas las razas, que no recuerdan el mundo de fuera y entre las que van cuatro asesinos dormidos. Adónde los llevan y qué hacen con ellos queda en manos de los personajes; si los llevan a Piedrainerte, el pueblo no los recibe con los brazos abiertos.
 * **Las figurillas.** Romper la figurilla de un preso le devuelve los recuerdos. Para casi todos es solo una tragedia: un ladrón o un desertor descubre que lleva treinta años preso. Para los Durmientes es despertar a un asesino que ya no está atado por ningún _Geas_ ni debe obediencia a ningún Rey vivo. Cada Durmiente indica qué hace al despertar.
-* **Las recompensas.** Por algunos Durmientes todavía se ofrece una recompensa (véase la sala 26). Llevárselos supone despertarlos o arrastrar fuera a una persona que no recuerda haber hecho nada. Arlayna Meriondel es la presa del cazador de recompensas del gancho 5 de la introducción, _Los desaparecidos_.
-* **Los arcos de paso.** Volver a poner la bola de cuarzo en su sitio reabre el Gran Pasaje entre los niveles 1 y 5. El Portador loco de la sala 27 la volverá a sacar si nadie lo detiene.
+* **Las recompensas.** Por algunos Durmientes todavía se ofrece una recompensa (véase la sala 26). Llevárselos supone despertarlos o arrastrar fuera a una persona que no recuerda haber hecho nada. Arlayna Meriondel es la presa del cazador de recompensas del gancho 5 de la introducción (véase _El cazador de recompensas_).
+* **Los arcos de paso.** Volver a poner la bola de cuarzo en su sitio reabre el Gran Pasaje entre los niveles 1 y 5. El Portador loco de la sala 27 la volverá a sacar si nadie lo detiene. Con el paso abierto, la noticia corre por el mercado del nivel 5: los hobgoblins y los mercaderes vuelven a usar el Pasaje, y los goblins del nivel 1 ven pasar carretas por su puerta, de las que cada facción querrá su parte.
+
+### El cazador de recompensas
+
+Si el DJ usa el gancho 5 de la introducción, _Los desaparecidos_, el cazador es Corwin Hask, un humano de unos cuarenta años, nieto de una de las familias de las treinta granjas que arrasó la banda de Arlayna. Lleva años detrás de un rastro viejo: un pastor que, hace veintisiete años, vio a una elfa sonriente entrar en la Montaña junto a un hombre que se tapaba la cara. No sabe nada de la cárcel. Quiere a Arlayna viva, para verla ahorcada, y ofrece a los personajes la mitad de los 5.000 mo de la recompensa.
+
+Si la encuentran convertida en una anciana amable que no recuerda nada, los personajes tendrán que decidir si se la entregan. Corwin no duda: para él, la memoria no devuelve las granjas.
+
+::: monster
+**Corwin Hask** (humano, guerrero de nivel 5, disposición neutral)
+**PG** 32 · **CA** 15 [4] · **Movimiento** 9 metros · **Bonificador al ataque** +5
+**Atributos destacados** fuerza 15, destreza 13, constitución 14
+**Ataque** espada larga (+7, 1d8+2) o ballesta pesada (+6, 1d10, alcance 36 metros)
+**Capacidades** especialización en la espada larga (+1 al ataque y al daño, ya sumado), dominio del combate (un ataque más por asalto contra criaturas de nivel 1 o menos)
+**Equipo** cota de malla, espada larga, ballesta pesada, grilletes, cuerda y un retrato de Arlayna joven
+:::
 
 ## Encuentros en el valle
 
-Por cada 10 minutos que los personajes pasen en el valle fuera del río y de las cascadas, el DJ tira 1d20 en la @tbl:encuentros-nivel-4. Si el grupo va a media marcha, resta 2 a la tirada; si va muy despacio, de puntillas, resta 4, y si corre, suma 4.
+Cada vez que los personajes pasan de una sala del valle a otra, y cada media hora que pasen en la misma, el DJ tira 1d6, salvo junto al río y las cascadas. Hay encuentro con 1–2 si el grupo va a velocidad normal, con 1 si va a media marcha o muy despacio, y con 1–3 si corre. Entonces tira 1d20 en la @tbl:encuentros-nivel-4. A velocidad normal, cruzar el valle de punta a punta lleva una media hora; a media marcha, una hora, y muy despacio, dos.
 
 ::: striped span-bottom
 : Encuentros en el valle {#tbl:encuentros-nivel-4}
 
 | 1d20 | Encuentro | Qué ocurre |
 |:--:|:--|:--|
-| 2 o menos | Nada | |
-| 3–4 | Dos encuentros | El DJ tira dos veces más. Las primeras bestias están a punto de caer sobre el grupo cuando llegan las segundas y las devoran delante de los personajes. Pueden ser del mismo tipo. |
-| 5–8 | Flores ácidas | 1d10 flores ácidas posadas en el camino del grupo. |
-| 9–12 | Erizos rodantes | Entre la hierba asoman lo que parecen rocas. Son 1d6 erizos rodantes que esperan una presa. |
-| 13–14 | Langoescorpiones | 1d3 langoescorpiones tantean los matorrales. Su estela se ve desde lejos y no sorprenden. Si ven al grupo, van a por él. |
-| 15–16 | Discos translúcidos | 1d4 discos translúcidos flotan despacio sobre la zona e intentan acechar al grupo desde arriba. |
-| 17–18 | Gusanos miméticos | 1d6 gusanos miméticos. Lo primero que hacen es intentar comunicarse (véase la sala 18). |
-| 19 | Desterrados | 1d3 Desterrados que van de su campamento al claro de los dibujos (sala 17). Se mueven tan despacio que no levantan estela, y es más fácil que sorprendan ellos al grupo que al revés. |
-| 20 o más | Portadores | Una comitiva de 8 Portadores avanza con 4 cofres de comida, levantando una estela que se ve desde muy lejos. Las bestias los dejan en paz. |
+| 1–2 | Dos encuentros | El DJ tira dos veces más, repitiendo hasta que salgan dos bestias (3 a 15). Las primeras están a punto de caer sobre el grupo cuando llegan las segundas y las devoran delante de los personajes. |
+| 3–7 | Flores ácidas | 1d10 flores ácidas posadas en el camino del grupo. |
+| 8–11 | Erizos rodantes | Entre la hierba asoman lo que parecen rocas. Son 1d6 erizos rodantes que esperan una presa. |
+| 12–13 | Langoescorpiones | 1d3 langoescorpiones tantean los matorrales. Su estela se ve desde lejos y no sorprenden. Si ven al grupo, van a por él. |
+| 14–15 | Discos translúcidos | 1d4 discos translúcidos flotan despacio sobre la zona e intentan acechar al grupo desde arriba. |
+| 16–17 | Gusanos miméticos | 1d6 gusanos miméticos. Lo primero que hacen es intentar comunicarse (véase la sala 18). |
+| 18–19 | Desterrados | 1d3 Desterrados que van de su campamento al claro de los dibujos (sala 17). Se mueven tan despacio que no levantan estela, y es más fácil que sorprendan ellos al grupo que al revés. |
+| 20 | Portadores | Una comitiva de 4 Portadores avanza con 2 cofres de comida, levantando una estela que se ve desde muy lejos. Las bestias los dejan en paz. |
 :::
 
-**La comitiva de los Portadores.** Si se dirige a la cascada (sala 9), salen de entre los matorrales seis Desterrados, se suben a tres de los cofres, los abren y tiran la comida por el suelo. Los Portadores no se defienden: recogen la comida sucia para llevársela de vuelta a la zona de mantenimiento. Los dos que llevan el último cofre corren hacia la cascada, y antes de que los Desterrados los alcancen aparecen tres langoescorpiones atraídos por el jaleo. Los Desterrados los rocían con sus odres y los langoescorpiones acaban marchándose. Esto ocurre si los personajes se limitan a mirar. Si la comitiva va al campamento de los Desterrados (sala 16), no pasa nada.
+**La comitiva de los Portadores.** Si va hacia la cascada (sala 9), seis Desterrados salen de los matorrales, vuelcan uno de los cofres y tiran la comida por el suelo. Los Portadores no se defienden: recogen la comida sucia y se la llevan de vuelta a la zona de mantenimiento, y solo el otro cofre llega a la cascada. Si la comitiva va al campamento de los Desterrados (sala 16), no pasa nada.
 
 ### Las bestias del Yermo
 
@@ -252,6 +278,15 @@ Quien los observe con atención (prueba de sabiduría, nivel de desafío 3) nota
 
 No tienen armas, y su ropa no pasa de túnicas. Pueden describir las flores y los langoescorpiones, pero no han visto otras criaturas, y para ellos todas son «las bestias». Ninguno sabe cómo llegó aquí: todos creen que siempre han vivido en el valle.
 
+Si hay que luchar con ellos, la gente de la Cascada y los Desterrados que no son Durmientes usan esta ficha:
+
+::: monster
+**Preso** (de cualquier raza, nivel 1, disposición neutral)
+**PG** 4 · **CA** 10 [9] · **Movimiento** 9 metros · **Bonificador al ataque** +0
+**Ataque** palo (1d6)
+**Capacidades** las de su raza, como la visión en la oscuridad
+:::
+
 **La llegada de los Portadores.** Cuando el DJ lo crea oportuno, entran por la cascada dos figuras doradas de metro y medio, esculpidas como seres de raza indefinida. No hablan ni se comunican. Cargan un gran cofre hermético de bronce, con varas para llevarlo, que dejan en el centro de la caverna antes de volver junto a la cascada a esperar. Dentro hay cinco bandejas tapadas con comida recién hecha y humeante, carne asada, pescado, verduras, platos sencillos pero sabrosos que dan para cinco personas.
 
 Los habitantes cuchichean que, repartida, tocarán a muy poco, y miran con recelo a los personajes por si ellos también quieren su parte. Luego se reparten las raciones en paz. Si el grupo comparte su comida, lo festejan por todo lo alto.
@@ -292,7 +327,7 @@ Antes de que los personajes entren en una casa, el DJ tira en la @tbl:encuentros
 
 En este tramo del río, los Portadores se meten en el agua y siguen el cauce hundiéndose poco a poco hasta desaparecer. Más adelante hay una entrada bajo el agua, por la que llegan a la zona de mantenimiento (sala 21).
 
-Por eso están chapados en oro: tienen que pasar por el agua tres veces al día, y el oro los protege del óxido. También los ha protegido de las bestias, que disuelven la piedra y el metal común, pero no el oro.
+Por eso están chapados en oro: tienen que pasar por el agua tres veces al día, y el oro impide que el agua desgaste la piedra. También los ha protegido de las bestias, que disuelven la piedra y el metal común, pero no el oro.
 
 El pasillo bajo el agua mide varias decenas de metros, demasiado para recorrerlo aguantando la respiración: así se evitaba que los presos siguieran a los Portadores. Se puede cruzar con magia, con los odres de los Desterrados llenos de aire o con cualquier otro recurso que se les ocurra a los personajes. Quien está bajo el agua aguanta la respiración tantos asaltos como su constitución dividida entre tres; después pierde 1d6 PG por asalto hasta salir o morir.
 
@@ -312,19 +347,17 @@ Junto a la última cascada del río está el campamento de los presos a los que 
 
 **Los habitantes.** Son once: 2 humanas de unos cincuenta años (una de ellas es Cabello de Oro), 2 elfos (uno es Paso Ligero), 1 elfa, 1 bugbear hembra de mediana edad, 2 kobolds ancianos, 2 orcas de mediana edad y 1 goblin muy viejo. Hacen de portavoz la bugbear, Morro Moteado, por las pintas negras del hocico. La elfa es Arlayna Meriondel y uno de los kobolds es Knguz Morropodrido, dos de los Durmientes (véase la sala 26). Están en el campamento todos los que no se hayan encontrado ya por el valle.
 
-Todos llevan palos de distintos tamaños y al menos tres odres de agua. Como la gente de la Cascada, se quedan fascinados con las armaduras, la ropa y las armas del grupo, y comparten casi todos sus rasgos, salvo que siempre llevan los odres encima y que su mirada es mucho más limpia: no tienen nada de qué avergonzarse. Si los atacan se defienden, y si se ven superados huyen a las antiguas viviendas (sala 13).
+Todos llevan palos de distintos tamaños y al menos tres odres de agua. Como la gente de la Cascada, se quedan fascinados con las armaduras, la ropa y las armas del grupo, y comparten casi todos sus rasgos, salvo que siempre llevan los odres encima y que su mirada es mucho más limpia: no tienen nada de qué avergonzarse. Si los atacan se defienden (usan la ficha de preso de la sala 9), y si se ven superados huyen a las antiguas viviendas (sala 13).
 
 **Hablando con ellos.** Si el grupo viene de parte de la gente de la Cascada y pregunta por Cabello de Oro y Paso Ligero, un elfo y una de las humanas se levantan y se acercan. Está claro que no están aquí contra su voluntad. Morro Moteado se presenta como «la voz de todos» y cuenta encantada su versión:
 
-> La noche en que llegaron las bestias murieron muchos antes de que alcanzáramos la cascada. Temíamos que los Portadores no supieran encontrarnos, pero nos encontraron y nos trajeron la comida a la cueva, y allí nos quedamos.
+> La noche en que llegaron las bestias nos refugiamos todos tras la cascada. Algunos salíamos cada día a aprender cómo eran las bestias y cómo vivir con ellas, aunque en cada salida perdíamos a alguien. Ojos Azules y los demás tenían miedo de que las atrajéramos a la cueva.
 >
-> Algunos salíamos cada día de la cascada para aprender cómo eran las bestias, para ver cómo vivir con ellas o protegernos. Pero Ojos Azules y los demás tenían mucho miedo. Querían quedarse en la cueva para siempre, y creían que atraeríamos a las bestias y que nos matarían a todos. También es verdad que en cada salida perdíamos a alguien. Aun así...
+> Lo que hicieron fue imperdonable. Esperaron a que nos durmiéramos y nos echaron a empujones, y no nos dejaron volver. Unos discos y unas flores empezaron a derretirnos, y perdimos a muchos antes de descubrir que en el agua no nos atacaban. Seguimos el río hasta aquí, y aquí nos quedamos. Los Portadores siguen trayéndonos comida.
 >
-> Aun así, lo que hicieron fue imperdonable. Esperaron a que nos durmiéramos y nos sacaron a empujones de la cascada. No nos dejaban volver a entrar. Con el alboroto llegaron unos discos y unas flores y empezaron a derretirnos. Perdimos a muchos antes de darnos cuenta de que en el agua no nos atacaban. Seguimos el río hasta aquí y aquí nos quedamos. Y los Portadores siguen trayéndonos comida.
+> Desde entonces hemos aprendido mucho. Sabemos que las bestias ven las estelas y que el agua las quema. Hacemos odres con la piel de los animales que cazamos y siempre los llevamos llenos. Hemos domado a dos bestias para que no ataquen a la gente, y conocemos a la gente gusano. Ya no tenemos miedo.
 >
-> Desde entonces hemos aprendido mucho. Sabemos que las bestias ven las estelas y que el agua las quema. Cazamos los animales normales para hacer odres con su piel, y siempre los llevamos llenos. Hemos domado a dos bestias para que no ataquen a la gente. Conocemos a la gente gusano. Ya no tenemos miedo.
->
-> Y ahora podemos ocuparnos de los de la cueva. Les quitamos la comida que les llevan los Portadores, para que cuando tengan hambre salgan y entiendan lo que sufrimos aquella noche. Pero siempre se nos escapa algún cofre. Ahora Nariz Grande ha recuperado a su Cabello de Oro, y Orejas Amarillas a su Paso Ligero, así que estamos listos para que no se nos escape ninguno.
+> Ahora les quitamos la comida a los de la cueva, para que cuando tengan hambre salgan y entiendan lo que sufrimos aquella noche. Pero siempre se nos escapa algún cofre. Nariz Grande ha recuperado a su Cabello de Oro, y Orejas Amarillas a su Paso Ligero, así que ya somos bastantes para que no se nos escape ninguno.
 >
 > ¿Nos ayudaréis? Si lo hacéis, os enseñaremos a sobrevivir a las bestias.
 
@@ -383,22 +416,22 @@ En cada uno de estos puntos de la pared brillan unos zafiros azules, y el suelo 
 
 Esta parte de la caverna está envuelta en una nube de colores, por todo lo que se mueve en ella. A más de unos 20 metros no se distingue lo que hay dentro.
 
-Más cerca se ven 1d10 flores ácidas y 1d8 discos translúcidos flotando alrededor de doce troncos enormes, distintos de cualquier árbol conocido. Uno de los troncos se levanta despacio y vuelve a bajar un poco más allá. Los troncos sostienen un cuerpo inmenso lleno de agujeros por los que entra y sale un gas. De él cuelgan unos tentáculos espinosos que, de vez en cuando, atrapan al vuelo alguna de las criaturas que caen por un agujero del cielo, ahora mismo un langoescorpión. Entre las dos patas más alejadas hay un montón de piedrecitas brillantes de unos 3 metros de alto.
+Más cerca se ven 1d6 flores ácidas y 1d4 discos translúcidos flotando alrededor de doce troncos enormes, distintos de cualquier árbol conocido. Uno de los troncos se levanta despacio y vuelve a bajar un poco más allá. Los troncos sostienen un cuerpo inmenso lleno de agujeros por los que entra y sale un gas. De él cuelgan unos tentáculos espinosos que, de vez en cuando, atrapan al vuelo alguna de las criaturas que caen por un agujero del cielo, ahora mismo un langoescorpión. Entre las dos patas más alejadas hay un montón de piedrecitas brillantes de un metro de alto.
 
 Encima, el cielo falso tiene un desgarro por el que se ve una luz parda y polvorienta: es el paso al Yermo. Por él cayó el Árbol, todavía pequeño, hace tres años, y desde entonces no ha dejado de crecer. Nadie sabe hasta dónde llegará si se le deja.
 
 ::: monster
 **Árbol Zancudo** (nivel 8, disposición neutral)
 **PG** cuerpo 40, cada tentáculo 1d8 · **CA** 18 [1] · **Movimiento** 6 metros · **Bonificador al ataque** +8
-**Ataque** 8 tentáculos (1d10 por constricción cada uno)
-**Capacidades** tentáculos (cada uno ataca a un blanco distinto y se puede atacar y matar por separado; quien recibe un golpe queda atrapado y sufre 1d10 puntos de daño cada asalto hasta que se suelte con una salvación de fuerza o el tentáculo muera), zancos (el cuerpo está a 6 metros del suelo; para alcanzarlo hay que atacar a distancia o trepar por uno de los troncos, con una prueba de destreza de nivel de desafío 3 por asalto), vulnerable al agua (el agua que entra por los agujeros del cuerpo le hace el doble de daño), muerte (muere si su cuerpo llega a 0 PG o si mueren todos sus tentáculos)
+**Ataque** 4 tentáculos por asalto (1d10 por constricción cada uno)
+**Capacidades** tentáculos (tiene ocho; cada asalto atacan cuatro, cada uno a un blanco distinto, y los que sujetan a alguien no atacan. Se pueden atacar y matar por separado; quien recibe un golpe queda atrapado y sufre 1d10 puntos de daño cada asalto hasta que se suelte con una salvación de fuerza o el tentáculo muera), zancos (el cuerpo está a 6 metros del suelo; para alcanzarlo hay que atacar a distancia o trepar por uno de los troncos, con una prueba de destreza de nivel de desafío 3 por asalto), vulnerable al agua (el agua que entra por los agujeros del cuerpo le hace el doble de daño), muerte (muere si su cuerpo llega a 0 PG o si mueren todos sus tentáculos)
 :::
 
 **Si muere el Árbol.** Las criaturas que revolotean a su alrededor caen al suelo y empiezan a asfixiarse. En una hora muere toda la fauna del Yermo que haya en el nivel, y los gusanos miméticos intentan volver por el desgarro a su mundo antes de que se les acabe el aire. Si el desgarro sigue abierto, seguirán cayendo bestias, que morirán asfixiadas en pocos asaltos. Pero en ocho días caerá un nuevo retoño del Árbol y crecerá, y todo volverá a empezar.
 
 **El desgarro.** Está a unos 30 metros del suelo, demasiado alto para alcanzarlo sin magia. Solo se cierra desde el trono de la sala 25.
 
-**Tesoro.** Las piedrecitas son pepitas de un metal blanco y muy ligero que nadie sabe trabajar. Hay unas 20.000, y cada una vale alrededor de 1 mo.
+**Tesoro.** Las piedrecitas son pepitas de un metal blanco y muy ligero que nadie sabe trabajar. Hay unas 5.000, y cada una vale alrededor de 1 mo.
 
 ## La zona de mantenimiento
 
@@ -485,7 +518,7 @@ Del resto solo queda una parte; lo demás se lo llevaron los gólems al depósit
 
 ### 25. La sala de observación
 
-En el centro hay un trono lujoso, con joyas engastadas, en lo alto de un pedestal de tres escalones. En cada esquina de la sala hay un escriba escribiendo en un atril, delante de seis espejos.
+En el centro hay un trono lujoso, con joyas engastadas, en lo alto de un pedestal de tres escalones. En cada esquina de la sala hay un escriba escribiendo en un atril, y de las paredes cuelgan seis espejos.
 
 En los espejos se ve el valle: la caverna de la Cascada, el campamento de los Desterrados y todos los lugares de interés, incluidos los arcos pequeños. Los escribas escriben a toda velocidad en pergaminos, con la escritura ininteligible de la sala 5 del nivel 6, usando unos palos de los que mana tinta sin fin. Cuando llenan uno, otro escriba lo recoge y lo lleva al archivo (sala 26).
 
@@ -493,7 +526,7 @@ Desde este trono vigilaba el Rey a sus presos y elegía a quién despertar. En e
 
 Los escribas se oponen con violencia a todo lo que interfiera con su trabajo: descolgar espejos, quitarles los palos de tinta o tocar la gema.
 
-**Tesoro.** Los palos de tinta sin fin valen unas 100 mo cada uno a quien sepa dónde venderlos. Los espejos son de plata fina y valen unas 1.000 mo cada uno, pero en cuanto se descuelgan dejan de mostrar el valle.
+**Tesoro.** Los palos de tinta sin fin valen unas 100 mo cada uno a quien sepa dónde venderlos. Los seis espejos son de plata fina y valen unas 1.000 mo cada uno, pero en cuanto se descuelgan dejan de mostrar el valle.
 
 ### 26. El archivo
 
@@ -507,12 +540,11 @@ Esto es lo más interesante que se puede sacar:
 * **Los Durmientes.** Los cuatro criminales que el Rey usaba, con lo que se ofrece todavía por ellos. Sus fichas están al final de esta sala.
 * **Los despertares.** Durante unos cinco años, el Rey despertó a los Durmientes siete veces. Arlayna salió tres veces, Fargal dos, Burlenque dos. Knguz nunca. Cada entrada anota la fecha en que el Rey se llevó al Durmiente, la fecha en que volvió y, a veces, una palabra: un nombre de persona, un nombre de lugar, «hecho». Los tapices del nivel 6 muestran tres reyes que rinden pleitesía al Hechicero y luego mueren de formas atroces. Fueron trabajos de los Durmientes.
 * **El Rey.** Los pergaminos no dan su nombre: lo llaman siempre «el Rey». La última vez que vino a la sala fue hace unos veinticinco años. Después no hay ni una visita más.
-* **La invasión.** Empezó hace tres años. Lo primero fue un agujero en el cielo, del que cayó el Árbol Zancudo todavía pequeño. El archivo recoge también que los presos descubrieron que el agua mata a las bestias.
-* **Los arcos de paso.** Se apagaron hace dos años y medio, cuando el Portador de la sala 27 sacó la bola de cuarzo de su sitio.
+* **La invasión y los arcos.** El agujero en el cielo se abrió hace tres años, y los arcos de paso se apagaron medio año después, cuando el Portador de la sala 27 sacó la bola de cuarzo de su sitio.
 
 El archivo recoge además casi todo lo que ocurre en el nivel: cómo se partió la comunidad, dónde están las bestias y sus guaridas, e incluso lo que los propios personajes han hecho aquí. Es como tener lo que sabe el DJ, siempre que se hagan las preguntas adecuadas.
 
-**Los Durmientes.** Mientras no recuperan la memoria, son presos como los demás: amables, curiosos e inofensivos, y luchan con palos. Sus fichas son las de después de despertar. Llevan treinta años sin luchar y han envejecido, pero no han olvidado nada.
+**Los Durmientes.** Mientras no recuperan la memoria, son presos como los demás: amables, curiosos e inofensivos, y luchan con palos. Sus fichas son las de después de despertar. Llevan unos veinticinco años sin luchar y han envejecido, pero no han olvidado nada.
 
 **Arlayna Meriondel, la Genocida Sonriente.** Elfa, ahora con los Desterrados. Con su eterna sonrisa dirigió una banda de elfos que arrasó en secreto treinta granjas humanas cerca de su reino, para librarlo de lo que ella llamaba la contaminación humana. Su propio pueblo la encarceló, pero cuando el Rey la sacó de su prisión, los humanos creyeron que la habían liberado los elfos, y estalló una guerra. Todavía se ofrecen por ella 5.000 mo, viva o muerta, en tierras humanas, y la mitad en tierras élficas. Al despertar busca su arco en la sala 24 y sale de la Montaña para volver con los suyos. Si alguien se cruza en su camino, lo mata sin dejar de sonreír, sobre todo si es humano.
 
