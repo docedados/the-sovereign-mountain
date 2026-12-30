@@ -108,7 +108,7 @@ Si la encuentran convertida en una anciana amable que no recuerda nada, los pers
 
 Cada vez que los personajes pasan de una sala del valle a otra, y cada media hora que pasen en la misma, el DJ tira 1d6, salvo junto al río y las cascadas. Hay encuentro con 1–2 si el grupo va a velocidad normal, con 1 si va a media marcha o muy despacio, y con 1–3 si corre. Entonces tira 1d20 en la @tbl:encuentros-nivel-4. A velocidad normal, cruzar el valle de punta a punta lleva una media hora; a media marcha, una hora, y muy despacio, dos.
 
-::: striped span-bottom
+::: striped span-bottom fit-2
 : Encuentros en el valle {#tbl:encuentros-nivel-4}
 
 | 1d20 | Encuentro | Qué ocurre |
