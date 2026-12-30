@@ -62,7 +62,7 @@ Las columnas _Verdad_ y _Nivel_ son solo para el DJ.
 | 16 | «Quien se ponga entre los Cuernos de la cima será proclamado Rey de la Montaña.» | Falso. Quien pasa entre ellos recibe un rayo. | 9 |
 | 17 | «Varios reyes de la Montaña están enterrados en unas cuevas llenas de trampas y de muertos que caminan. A la tumba se entra por una puerta mágica y otras secretas.» | Cierto. Es la Tumba de los Señores del Polvo. | 5 |
 | 18 | «Unos gigantes de bronce guardan el camino a la cima. A quien los ataca lo expulsan con rayos mágicos y nunca podrá ser rey.» | En parte. Los gigantes existen y examinan a quien sube por la Escalera del Rey; lo de los rayos es falso. | 9 |
-| 19 | «Casi todos los que viven en la Montaña comen hongos que les vende una tribu de hobgoblins. Dicen que los cultivan sus esclavos micónidos.» | Cierto. Es la XIII Legión de Kangg. | 5 |
+| 19 | «Casi todos los que viven en la Montaña comen hongos que les vende una tribu de hobgoblins. Dicen que los cultivan sus esclavos micónidos.» | Cierto. Es la XIII Legión de Kangg, aunque los micónidos ya no son tan dóciles como creen. | 5 |
 | 20 | «Existe una vara que devuelve la cordura a quien la ha perdido.» | Cierto. Es la Vara de Lapislázuli, que solo funciona con su piedra. | 7 |
 :::
 

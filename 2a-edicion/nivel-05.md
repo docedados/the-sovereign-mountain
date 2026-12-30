@@ -1,589 +1,819 @@
 
 # Nivel 5: Hobgoblins y micónidos
 
-Gran parte de la comida que se obtiene en la Montaña Soberana proviene del exterior, pagada como tributos de las gentes de la región a los Reyes de la Montaña. Sin embargo, ahora no existe un Rey, y los habitantes de la gran montaña deben apañarse como pueden. Una de las fuentes de alimento más fiables son los hongos que cultiva la XIIIª Legión de Kangg, una tribu hobgoblin. En realidad, la que cultivan sus esclavos micónidos (los hombres hongo).
+Media Montaña come de los hongos que venden los hobgoblins de la XIII Legión de Kangg. Los traen al mercado del Pozo una vez por semana, el día en que sale el Sarcófago de Bargulis. Mientras suena la música del Sarcófago nadie puede alzar un arma contra nadie, y bugbears, enanos, hombres lagarto y goblins regatean codo con codo sin matarse. Dicen que los hongos los cultivan esclavos micónidos en un agujero que nadie ha visto por dentro, y que cerca de allí hay una tumba de Reyes antiguos que guardan muertos que caminan.
 
-La XIIIª Legión de Kangg era una unidad militar de hobgoblins que durante años había servido a los Reyes de la Montaña. Después de la desaparición del último Rey, su líder, el Centurión Norens, decidió asegurar su propio futuro y se llevó a sus soldados más leales hasta las cuevas que ocupa hoy, esclavizando a los micónidos que vivían allí, y obligándoles a entregarles parte de su cosecha. Al controlar esta fuente de alimentos, Norens y sus hobgoblins se aseguraron una posición preeminente en lo que queda de la sociedad de la Montaña Soberana.
+::: span-2-right
+![Mapa del nivel 5](./img/nivel-05.jpg){#fig:mapa-nivel-5}
+:::
 
-Aunque la XIIIª Legión ha sufrido muchas bajas y ya apenas quedan unos pocos soldados, muchas mujeres hobgoblin acudieron a Norens en busca de protección, y la tribu está creciendo de nuevo. La alianza de Norens con el caudillo ogro Oglub le ha dado la fuerza militar necesaria para seguir controlando esta sección de la Montaña.
+::: striped span-top
+: Conexiones del nivel 5 {#tbl:conexiones-nivel-5}
 
-Las mujeres hobgoblin utilizan los hongos que cultivan los micónidos para crear varios productos. El principal es una harina que puede hornearse para hacer un pan resistente y nutritivo. Pero también comercian con champiñones y musgos desecados, brebajes destilados y setas alucinógenas. Con los hongos más bastos crían escarabajos de fuego que suponen una bienvenida variedad para su dieta.
+| Sala | Conexión |
+|:--:|:--|
+| 1 | La salida oeste baja por una escalerilla a la [sala 4 del nivel 2](./nivel-02.md) |
+| 1 | La salida norte llega a la gran puerta de hierro de la [sala 8 del nivel 4](./nivel-04.md), el final del Gran Pasaje. Solo lleva al [nivel 1](./nivel-01.md) si los arcos de paso de aquel nivel funcionan |
+| 53 | El suelo podrido junto al pozo da a la [sala 14 del nivel 2](./nivel-02.md), el vertedero |
+| 53–54 | Un túnel entre las dos salas lleva a las escaleras de la [sala 1 del nivel 8](./nivel-08.md) |
+:::
 
-La principal razón de que Oglub y sus ogros (los Asesinos de Oglub) sigan ayudando a los hobgoblins es que reciben parte de las ganancias comerciales, y por otro lado, porque el hijo de Oglub, Orgub, está estudiando las enseñanzas de Kangg, Dios de la Guerra, bajo la tutela del chamán hobgoblin Uder. Quizá cuando Orgub haya aprendido todo lo necesario, la alianza deje de ser provechosa para los ogros.
+## Historia del nivel
 
-Los habitantes de la Montaña Soberana que desean comerciar con los hobgoblins pueden hacerlo en una cueva cercana a su cubil. En esa cueva hay un templo a Bargulis, Dios del Intercambio Fructífero. Cada semana, la Sombra de Bargulis saca del templo el Sarcófago de Bargulis, un cofre dentro del cual se dice que habita el dios, y cuya influencia hace que sea imposible alzar un arma con violencia, al menos mientras el sonido que emana del Sarcófago sea audible. Gracias a esta magia, una vez por semana gentes de toda la Montaña pueden comerciar entre sí sin miedo a caer víctimas de una emboscada (aunque pueden sufrir la emboscada de camino...). 
+Esta es la historia verdadera, para el DJ. Los personajes solo conocen lo que se cuenta en el mercado.
 
-Junto al Templo de Bargulis vive una tribu de bugbears, los Siniestros Servidores de Sareb. Su jefe, Sareb, alquila a sus guerreros como ladrones y asesinos. Sareb no desea nada más en este mundo que sojuzgar a los hobgoblins, pero sabe que mientras la XIIIª Legión esté aliada con los ogros, no podrá conseguirlo.
+La XIII Legión de Kangg era una legión de hobgoblins al servicio de los Reyes de la Montaña (véase _El reino de la Montaña_ en la [introducción](./introduccion.md)). Cuando el Rey Sin Rostro desapareció, el centurión Norens no esperó a ver quién se quedaba con el trono. Se llevó a sus soldados más fieles a estas cuevas, donde vivía una colonia de micónidos, los hombres hongo, y los sometió: desde entonces, los micónidos cultivan y los hobgoblins cobran. Quien controla los hongos controla buena parte de lo que se come en la Montaña, y Norens se ganó así un sitio entre los que mandan.
 
-Se dice que cerca del hogar de los hobgoblins existe una tumba donde yacen viejos Reyes de la Montaña, que fueron enterrados con sus objetos mágicos. Sin embargo, también se rumorea que dicha tumba está protegida por terribles guardianes y astutas trampas. Pocos se han atrevido a buscar este lugar, y menos aún han regresado para contarlo.
+Aquello fue hace décadas. La legión ha perdido muchos soldados, pero muchas hobgoblins acudieron a Norens buscando protección, y la tribu vuelve a crecer. Para seguir controlando las cuevas, Norens se alió con el caudillo ogro Oglub, que se lleva una parte de las ganancias y ha puesto a su hijo Orgub a aprender los misterios de Kangg con el chamán de la tribu.
 
-## Mapa del nivel
+El mercado es anterior a todos ellos. Se celebra en una cueva junto al templo de Bargulis, el dios del comercio, cuyo espectro guardián saca cada semana el Sarcófago del dios para que nadie pueda luchar mientras se comercia. A un lado del templo vive una banda de bugbears, los Siniestros Servidores de Sareb, que se alquilan como ladrones y asesinos y esperan su oportunidad de quedarse con el negocio de los hongos. Dentro del templo, una familia de enanos ha instalado su forja.
 
-![](./img/nivel-05.jpg)
+Más allá, en las cavernas de caza, vive la lamia Nadirasi con sus esclavos. Hace años sedujo en sueños a un joven paladín, Hemric Vale, y le robó la reliquia que custodiaba. Junto a su cubil está la tumba de cinco antiguos Reyes, los Señores del Polvo, que ella no se atreve a profanar.
 
-## Conexiones con otros niveles
+Lo que nadie sabe es que los micónidos ya no son unos esclavos dóciles. El guano que los hobgoblins les echan para abonar los hongos les ha permitido multiplicarse, y hoy son más que los guerreros de la legión. Comparten una sola mente, que crece con su número, y se ha cansado de servir.
 
-* La sección 1, el Pozo: tiene tres dos accesos a otros niveles, la salida oeste lleva por un túnel resbaladizo y descendente lleno de residuos, a la [sala 4 del nivel 2](./nivel-02.md). El acceso norte se bifurca y conduce a las puertas de la [zona 8 en el nivel 4](./nivel-04.md). La salida sur lleva al interior del propio nivel
-* Entre las secciones 53 y 54 hay un túnel que conduce a [la entrada del nivel 8](./nivel-08.md).
+## Cómo es el nivel
 
-## Facciones y Líderes
+El nivel tiene cinco partes:
 
-### La XIIIª Legión de Kangg, hobgoblins
+* **El Pozo y el mercado (salas 1 y 2)**: el cruce de caminos de la Montaña y la cueva donde se comercia cada semana.
+* **El templo de Bargulis y la guarida de los bugbears (salas 3 a 17)**: el templo, con los enanos, el Sarcófago y su espectro, y las cuevas de los bugbears de Sareb, a ambos lados del mercado.
+* **Las cavernas de caza y la tumba (salas 18 a 30)**: cuevas de alimañas, el cubil de la lamia y la Tumba de los Señores del Polvo.
+* **La guarida de los hobgoblins (salas 31 a 51)**: el corazón del nivel, con el hoyo de los micónidos.
+* **Las cuevas exteriores (salas 52 a 60)**: las cuevas de los ogros y las de los murciélagos, que se abren a la ladera de la Montaña.
 
-**Norens, Jefe Hobgoblin**. Un viejo soldado que aprovechó su ocasión y se hizo con el control de su propia tribu. Es el líder indiscutible de su tribu, y sabe que su seguridad depende de que mantengan la alianza con Oglub y sus ogros, por lo que tratará de mantenerla a toda costa. 
+### El día de mercado
 
-Norens dispone de los siguientes objetos mágicos: 
+Una vez por semana, cuatro estatuas de hierro sacan el Sarcófago de Bargulis del templo y lo llevan al centro del mercado (sala 2). Durante unas horas, mientras suena su música, nadie puede alzar un arma en la cueva. Ese día bajan visitantes de toda la Montaña (@tbl:visitantes-nivel-5), y el mercado es el mejor sitio para enterarse de lo que pasa en otros niveles: lo que los personajes hagan en cualquier parte se sabrá allí. La tregua solo vale dentro de la cueva; las emboscadas se preparan en los túneles de vuelta.
 
-* Los Ojos del Carisma, unas lentes que lleva sobre sus ojos y que le permiten lanzar el conjuro Hechizar Persona a voluntad (sólo un objetivo por turno). Sólo se puede evitar caer bajo el poder de las lentes si se pasa una tirada de salvación contra conjuros con un -2. 
-* Un Anillo de Invisibilidad.
+### Qué puede pasar en el nivel
 
-**Narkag, hijo de Norens, Subjefe Hobgoblin**. El hijo mayor de Norens es un gran guerrero, y probablemente heredará el liderazgo de la tribu. Su padre delega en él las tareas de liderazgo cuando hay que ir a comerciar con los hongos, y Narkag ha empezado a explorar diversas partes de la Montaña y sus túneles. Es un hobgoblin inquieto, y en una de sus salidas encontró a la lamia Nadirasi. Narkag consiguió no caer bajo el influjo de la lamia, y de vez en cuando la visita. La lamia corresponde a su atención con halagos y promesas, esperando poder utilizar al joven hobgoblin para tomar el control de toda su tribu, cuando el tiempo sea propicio.
+Ninguna facción del nivel es amiga de los personajes, pero todas pueden servirse de ellos (@tbl:tratos-nivel-5). Lo que pase en el nivel depende de a quién ayuden.
 
-**Varkag, Matriarca Hobgoblin**. Varkag es la líder no oficial de las mujeres hobgoblin. Sabe preparar todo tipo de hongos, es la mejor partera de la región, y gobierna a las mujeres con puño de hierro. Opina que Norens es demasiado viejo para seguir liderándoles, y que Narkag (su hijo preferido) debería desafiar al jefe y asumir el control.
+::: striped span
+: Tratos en el nivel 5 {#tbl:tratos-nivel-5}
 
-Varkag dispone de un objeto mágico: un Vial de Agua Inagotable.
+| Facción | Qué quiere de los PJ | Qué ofrece |
+|:--|:--|:--|
+| Los hobgoblins de Norens (salas 31 a 51) | Que no estorben el comercio. Norens paga por saber qué traman los bugbears y los ogros; Varkag, por apartar a Norens y poner a su hijo Narkag en su lugar. | Comida, paso libre por sus cuevas y su protección en el mercado. |
+| Los bugbears de Sareb (salas 10 a 17) | Que rompan la alianza entre hobgoblins y ogros, o que maten a Ufniki, el brujo que la sostiene. | Oro, sus servicios como guías o asesinos, y lo que saben de los túneles. |
+| Los ogros de Oglub (salas 52 a 60) | Que Orgub aprenda magia de una vez, aunque sea de otro maestro. | Parte del botín si los hobgoblins caen. Cumplen sus tratos mientras les conviene. |
+| Los enanos de Nain (salas 3 a 7) | Encargos para su forja. Oin busca socios para entrar en la sala del tesoro del templo. | Armas y armaduras a buen precio y reparaciones. |
+| La lamia Nadirasi (sala 22) | Que abran la puerta de la tumba y le dejen el camino libre. | Consejos de «sabia», y nuevos esclavos entre los que se dejen hechizar. |
+| Los micónidos (sala 48) | Que alguien les ayude a quitarse de encima a los hobgoblins, o que no se metan. | Lo que la mente común ha visto por los ojos de media Montaña. |
+:::
 
-**Uder, Chamán Hobgoblin**. Uder es un sacerdote de Kangg, Dios de la Guerra. Lleva muchos años sirviendo bajo las órdenes de Norens, y es su mano derecha. Es el encargado de liderar los ritos religiosos y las ofrendas a Kangg, y también de entrenar a los jóvenes para que aprendan disciplina militar y tácticas de guerra. Ha aceptado al ogro Orgub como discípulo a regañadientes, sólo porque Norens se lo ha ordenado. Pero se está resistiendo a enseñarle magia, con la excusa de que aún no está preparado.
+* **Los micónidos.** Si el DJ no hace nada, se rebelan (véase _La rebelión de los micónidos_). Es la amenaza de fondo del nivel, y los personajes pueden adelantarla, detenerla o aprovecharla.
+* **La reliquia de Hemric.** El collar de plata que busca Hemric Vale (gancho 3 de la introducción) está en el tesoro de Nadirasi (sala 22). Devolvérselo no le devuelve la gracia de su dios, pero le da esperanza, y la voz que le habla en sueños pierde fuerza sobre él durante un tiempo (véase [Piedrainerte](./piedrainerte.md)).
+* **La sucesión.** Norens es viejo, Varkag quiere que lo sustituya su hijo Narkag, y Narkag visita a escondidas a la lamia, que espera manejarlo. Si Narkag manda, la tribu acaba en manos de Nadirasi.
+* **El equilibrio.** Hobgoblins, ogros y bugbears se vigilan entre sí. Ufniki, el brujo de los hobgoblins, es lo que más temen ogros y bugbears: si muere, Oglub y Sareb se mueven. Si cae la alianza, los ogros se quedan con las cuevas y el comercio se para hasta que alguien lo retome.
+* **El Gran Pasaje.** Si los personajes han reabierto los arcos de paso del [nivel 4](./nivel-04.md), los hobgoblins y los mercaderes vuelven a usar el Pasaje hacia el nivel 1 en cuestión de semanas. El mercado crece y llegan visitantes de fuera, pero los goblins del nivel 1 quieren cobrar por cada carreta que pasa por su puerta, y Norens manda a Narkag a negociar con ellos (o a escarmentarlos).
+* **El Rey Sin Rostro.** Norens y Sareb sirvieron al último Rey, y lo recuerdan (véase _Lo que recuerdan del Rey_).
 
-Uder es un clérigo de nivel 6.
+### La rebelión de los micónidos
 
-Uder dispone de los siguientes objetos mágicos:
+Los micónidos comparten una sola mente, la mente común. Quieren dejar de servir a los hobgoblins y quedarse con el comercio de los hongos, y llevan tiempo preparándose. No quieren matar a nadie si pueden evitarlo: prefieren que los hobgoblins trabajen para ellos.
 
-* 1 poción de Fuerza de Gigante.
-* 1 vara de Detectar Enemigos.
-* 10 viales de Polvo de Aparición (detecta seres invisibles y ocultos).
+La rebelión avanza en tres fases. El DJ pasa a la siguiente cada dos o tres semanas de juego, o antes si los personajes causan un alboroto en la guarida de los hobgoblins.
 
-**Ufniki, Doctor Brujo Hobgoblin**. Ufniki es un mago medianamente poderoso, pero cobarde y poco ambicioso. Nunca habría destacado en la antigua Legión, pero ahora es el único brujo que queda, y eso le da un estatus del que lleva años aprovechándose para obtener riqueza y prestigio. Todo el mundo le trata con respeto y miedo y Norens se lo permite porque la amenaza de su magia es una de las razones de que bugbears y ogros mantengan el actual status quo. 
+1. **Los espías.** Es la situación cuando llegan los personajes. Los micónidos han alterado las setas alucinógenas que entregan como tributo: siguen dando visiones, pero quien las toma a menudo queda unido a la mente común, que ve por sus ojos sin que él lo note. Varkag y sus hobgoblins las preparan, Uder las quema en los ritos de Kangg y en el mercado se venden a toda la Montaña. La mente común sabe más de lo que pasa en la Montaña que nadie en ella.
+2. **El tributo.** Los micónidos empiezan a entregar menos hongos y de peor calidad: la harina sale amarga y el pan se pudre. Norens cree que alguien roba en los almacenes y sospecha de los ogros; Oglub cree que los hobgoblins le quitan su parte. Hay peleas entre los guardias de las dos tribus, y en el mercado se habla de hambre.
+3. **La rebelión.** Una noche los micónidos suben por el hoyo de la sala 47 soltando esporas que quitan las ganas de luchar. Los hobgoblins que han tomado las setas no se resisten y obedecen a la mente común. Los demás se encierran en la sala del trono (sala 41) o huyen a las cuevas de los ogros. Si nadie lo impide, en unos días los micónidos controlan la guarida, y los hobgoblins siguen bajando al mercado como si no pasara nada, con la mirada perdida.
 
-Ufniki es un Mago de nivel 6, y conoce los siguientes hechizos: Sueño, Oscuridad, Telaraña, ESP, Bola de Fuego y Dispersar Magia.
+Los personajes pueden intervenir en cualquier fase:
 
-Ufniki dispone de los siguientes objetos mágicos:
+* **Hablar con los micónidos.** Basta con bajar al hoyo, o con tomar las setas alucinógenas: la mente común les habla en cuanto los tiene a su alcance. Ofrece información a cambio de ayuda o de silencio.
+* **Ayudarles.** Por ejemplo, matando a Uder y a Ufniki, que son los únicos capaces de plantarles cara, o llevándoles guano en lugar de los hobgoblins. Si ganan, los micónidos mantienen el mercado y no olvidan a quien les ayudó.
+* **Avisar a Norens.** No se lo cree sin pruebas, y le cuesta reconocer que sus esclavos le superan. Varkag sí lo cree si le explican lo de las setas, porque ha notado cosas raras. Prohibir las setas y bajar en armas al hoyo detiene la rebelión, a costa de muchos muertos en los dos bandos.
+* **Aprovechar el caos.** En la tercera fase, la guarida queda casi sin vigilancia y el tesoro de la tribu (sala 43) está al alcance de cualquiera.
 
-* Pergamino de Guardia contra Muertos Vivientes.
-* Anillo de Protección +2 
-* Varita de Polimorfizar (9 cargas)
+### Lo que recuerdan del Rey
 
-### Tribu de los Asesinos de Oglub, ogros
+Norens y Sareb son de los pocos que sirvieron al Rey Sin Rostro y siguen vivos. Si los personajes se ganan su confianza, o los emborrachan, cuentan lo que vieron, y cada cosa es una pista de lo que pasó con el Rey:
 
-**Oglub, Jefe ogro**. Oglub es un ogro brutal y despiadado. Pero no es idiota. Ha conseguido unir a una gran cantidad de miembros de su raza, y ha establecido una alianza con Norens el hobgoblin. Sus ogros patrullan estos túneles junto a los hobgoblins, y esto ha permitido que ambas tribus prosperen. Sin embargo, a Oglub no le importaría esclavizar a los hobgoblins si tuviera la oportunidad. Si no lo hace es por el temor que le provoca la magia que pueden llegar a esgrimir el chamán y el doctor brujo de los hobgoblins. Pero eso puede cambiar pronto, cuando su hijo Orgub aprenda los secretos del Dios Kangg. Entonces, puede que las cosas cambien en estas cuevas…
+* **Norens** solo vio al Rey de lejos, en los desfiles de la cima. Nunca se quitaba un yelmo de espejo, y quien lo miraba a la cara solo veía su propio reflejo. Las legiones se quedaron sin órdenes de un día para otro, y nadie de la cima supo explicar adónde había ido el Rey.
+* **Sareb** sirvió en una unidad de exploradores que hacía encargos discretos para el Rey. Varias veces escoltó a presos encapuchados de todas las razas hasta la gran puerta de hierro del Gran Pasaje. Allí los esperaba el Rey, solo, y los exploradores tenían orden de marcharse sin mirar atrás. Nunca vio volver a ninguno (los presos acababan en la cárcel del [nivel 4](./nivel-04.md)).
 
-Oglub tiene un Hacha +2.
+## Facciones y líderes
 
-**Orgub, hijo de Oglub, Iniciado de Kangg**. Orgub es el discípulo de Uder, el chamán hobgoblin. Desde hace unos meses estudia bajo su tutela, tratando de aprender los secretos mágicos de Kangg, el Dios de la Guerra. Esta es una de las bases del acuerdo entre ogros y hobgoblins, y Orgub se está esforzando todo lo que puede, pero las lecciones de Uder están siendo difíciles de aprender, y Orgub teme decepcionar a su padre. Sobre todo porque su padre devora a aquellos que le decepcionan.
+### La XIII Legión de Kangg, hobgoblins
 
-### Tribu de los Siniestros Servidores de Sareb, bugbears
+La tribu tiene unos 30 guerreros y 6 campeones, más Norens, Narkag, Uder y Ufniki. Con ellos viven unas 40 hobgoblins adultas y unos 60 jóvenes y niños. Todos los varones entrenan para ser soldados de la legión; las hobgoblins preparan los hongos, que son la riqueza de la tribu, y no luchan salvo para defender a los niños.
 
-**Sareb, Jefe Bugbear**. Sareb pertenecía a una unidad de exploradores que servía al Rey de la Montaña. Cuando el Rey desapareció, Sareb trabajó como asesino a sueldo para cualquiera que pudiera pagarle. Al fin su fama fue lo suficientemente grande como para atraer a una buena cantidad de bugbears que le sirven fielmente. Les ha entrenado y enseñado muchos secretos, y ahora se gana la vida alquilando sus servicios al mejor postor. Conoce a Norens de los viejos tiempos, y sabe que es un líder astuto y peligroso. Pero nada le gustaría más que controlar por completo el comercio de hongos. Si tan solo pudiera atraer a esos malditos ogros a su bando…
+**Si hay lucha.** Los guerreros forman y combaten con disciplina, y un campeón manda a uno de ellos a dar la alarma. Las hobgoblins recogen a los niños y los llevan a la sala de Varkag (sala 37), o a la sala del trono (sala 41) si la lucha es en la otra punta de la guarida, y defienden la puerta con cuchillos y palos. Los jóvenes que ya entrenan se unen a la lucha con lanzas y la ficha de no combatiente.
 
-Sareb tiene una Daga +2, +3 contra Hombres Bestia.
+::: monster
+**Hobgoblins** (nivel 1, disposición mal/ley)
+**PG** 6 · **CA** 15 [4] · **Movimiento** 9 metros · **Bonificador al ataque** +1
+**Ataque** espada larga (1d8), lanza (1d6) o arco compuesto (1d8)
+**Capacidades** visión en la oscuridad
+:::
+
+::: monster
+**Campeones hobgoblin** (nivel 2, disposición mal/ley)
+**PG** 11 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Ataque** espada larga (1d8) o arco compuesto (1d8)
+**Capacidades** visión en la oscuridad
+:::
+
+::: monster
+**No combatientes hobgoblin** (nivel 1, disposición mal/ley)
+**PG** 3 · **CA** 11 [8] · **Movimiento** 9 metros · **Bonificador al ataque** +0
+**Ataque** cuchillo o palo (1d4)
+**Capacidades** visión en la oscuridad
+:::
+
+**Norens, centurión de la XIII Legión.** Un viejo soldado que supo aprovechar su ocasión. Nadie discute su mando, y sabe que su seguridad depende de mantener la alianza con Oglub a cualquier precio. En su escritorio sigue trazando planes de conquista que nunca tiene soldados para llevar a cabo. Lleva los Ojos del Carisma, unas lentes que le permiten lanzar _Hechizar persona_ cuando quiere, sobre una persona cada vez y no más de una por minuto; la salvación contra ellas tiene un penalizador de −2.
+
+::: monster
+**Norens** (hobgoblin, jefe de nivel 6, disposición mal/ley)
+**PG** 33 · **CA** 19 [0] · **Movimiento** 9 metros · **Bonificador al ataque** +6
+**Ataque** espada larga (1d8)
+**Capacidades** visión en la oscuridad
+**Equipo** cota de malla larga y escudo, Ojos del Carisma, anillo de invisibilidad, llaves de la armería, del tesoro (sala 43), de la puerta secreta y de su baúl (sala 40)
+:::
+
+**Narkag, hijo de Norens.** El hijo mayor de Norens es un gran guerrero y el probable heredero. Su padre le encarga las expediciones de comercio, también las que salen de la Montaña a comprar carbón y madera, y Narkag aprovecha para explorar los túneles. En una de esas salidas encontró a la lamia Nadirasi. No cayó bajo su hechizo, o eso cree, y la visita de vez en cuando; ella le paga con halagos y promesas, esperando usarlo para hacerse con la tribu.
+
+::: monster
+**Narkag** (hobgoblin, subjefe de nivel 4, disposición mal/ley)
+**PG** 22 · **CA** 18 [1] · **Movimiento** 9 metros · **Bonificador al ataque** +4
+**Ataque** espada larga (1d8) o arco compuesto (1d8)
+**Capacidades** visión en la oscuridad
+**Equipo** cota de malla larga y escudo, llave de la armería
+:::
+
+**Varkag, matriarca.** Manda sobre las hobgoblins sin título alguno. Sabe preparar todos los hongos, es la mejor partera de la región y gobierna a las suyas con mano de hierro. Cree que Norens es demasiado viejo y que Narkag, su hijo preferido, debería desafiarle. Conoce la puerta secreta del tesoro y se lo ha contado a Narkag; ninguno de los dos se lo ha dicho a Norens. Es la primera que ha notado algo raro en las setas (véase _La rebelión de los micónidos_). Tiene un Frasco de Agua Inagotable, con el que llena las tinas de la sala de secado. Si hay que luchar, usa la ficha de no combatiente con 9 PG.
+
+**Uder, chamán de Kangg.** Sacerdote del dios de la guerra y mano derecha de Norens desde hace muchos años. Dirige los ritos y las ofrendas a Kangg y enseña a los jóvenes disciplina y táctica. Aceptó a Orgub como discípulo a regañadientes, porque Norens se lo ordenó, y se resiste a enseñarle magia con la excusa de que aún no está preparado: sabe que el día que el ogro aprenda, la tribu habrá dejado de ser necesaria para Oglub.
+
+::: monster
+**Uder** (hobgoblin, clérigo de nivel 6, disposición mal/ley)
+**PG** 27 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +3
+**Atributos destacados** sabiduría 15
+**Ataque** maza pesada (1d8)
+**Conjuros por día** nivel 0: 5 · 1.º: 4 · 2.º: 3 · 3.º: 2
+**Conjuros preparados** _Primeros auxilios_, _Luz_, _Conocer alineamiento_, _Detectar magia_, _Purificar comida y agua_; _Bendición_, _Orden_, _Curar heridas ligeras_ ×2; _Ayuda_, _Oscuridad_, _Retener personas_; _Plegaria_, _Curar heridas serias_
+**Capacidades** ahuyentar muertos vivientes, visión en la oscuridad
+**Equipo** cota de malla larga y escudo, poción de fuerza de gigante, polvo de aparición (3 puñados), llaves de la armería y del tesoro
+:::
+
+**Ufniki, doctor brujo.** Un mago de cierto poder, cobarde y sin ambición. En la antigua legión nunca habría destacado, pero es el único brujo que queda y lleva años aprovechándose de ello: todos le tratan con respeto y miedo, y Norens se lo consiente porque su magia es una de las razones de que bugbears y ogros no se muevan.
+
+::: monster
+**Ufniki** (hobgoblin, mago de nivel 6, disposición mal/ley)
+**PG** 15 · **CA** 12 [7] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Atributos destacados** inteligencia 16
+**Ataque** daga (1d4)
+**Conjuros por día** nivel 0: 5 · 1.º: 5 · 2.º: 4 · 3.º: 2
+**Conjuros preparados** _Luz_, _Prestidigitación_, _Sonido audible_, _Detectar magia_, _Mensaje_; _Dormir_ ×2, _Proyectil mágico_ ×2, _Hechizar persona_; _Oscuridad_, _Telaraña_, _PES_, _Invisibilidad_; _Bola de fuego_, _Disipar magia_
+**Capacidades** visión en la oscuridad
+**Equipo** anillo de protección +2, varita de polimorfismo (9 cargas), llave de su baúl (sala 36)
+:::
+
+### Los Asesinos de Oglub, ogros
+
+Son unos diez ogros, más Oglub, su hijo Orgub y un campeón, con cinco ogras y cinco crías. Patrullan las cuevas exteriores junto a los hobgoblins y cobran su parte del comercio.
+
+**Si hay lucha.** Los ogros mandan por delante a los hobgoblins si los tienen cerca y entran después a rematar. Las ogras no son menos brutas que los machos y defienden la cueva común (sala 55) con lo que tengan a mano; las crías se esconden.
+
+::: monster
+**Ogros** (nivel 4, disposición mal/caos)
+**PG** 20 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +4
+**Ataque** garrote (1d10) o arma (+3 al daño)
+**Capacidades** visión en la oscuridad y en penumbra
+:::
+
+::: monster
+**No combatientes ogro** (nivel 3, disposición mal/caos)
+**PG** 13 · **CA** 14 [5] · **Movimiento** 9 metros · **Bonificador al ataque** +3
+**Ataque** golpe (1d8)
+**Capacidades** visión en la oscuridad y en penumbra
+:::
+
+El campeón de los ogros usa la ficha de ogro con 32 PG.
+
+**Oglub, jefe de los ogros.** Brutal y despiadado, pero no tonto. Ha reunido a muchos de su raza y se ha aliado con Norens, y a las dos tribus les ha ido bien. No le importaría esclavizar a los hobgoblins, pero teme la magia del chamán y del brujo. Eso cambiará el día que su hijo aprenda los secretos de Kangg.
+
+::: monster
+**Oglub** (ogro, nivel 4, disposición mal/caos)
+**PG** 32 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +4
+**Ataque** hacha de batalla +2 (+6, 1d8+5)
+**Capacidades** visión en la oscuridad y en penumbra
+:::
+
+**Orgub, hijo de Oglub.** Lleva unos meses de discípulo de Uder. Es la base del acuerdo entre ogros y hobgoblins, y se esfuerza todo lo que puede, pero las lecciones le cuestan, y teme decepcionar a su padre, que se come a quien le decepciona. Todavía no sabe lanzar ningún conjuro. Usa la ficha de ogro. Un maestro que le enseñe de verdad, o que le haga creer que aprende, tiene en él un aliado agradecido.
+
+### Los Siniestros Servidores de Sareb, bugbears
+
+La banda tiene 18 bugbears armados: Sareb, su subjefe, dos campeones y catorce guerreros. Con ellos viven ocho bugbears hembras y otros tantos cachorros. Se alquilan como ladrones, guías y asesinos a quien pueda pagarles, y viven de eso y de lo que roban.
+
+**Si hay lucha.** Los bugbears pelean sucio, atacan por sorpresa y arrojan sus armas si hace falta. Las hembras defienden a los cachorros en su sala (sala 12) y solo salen si la guarida está perdida.
+
+::: monster
+**Bugbears** (nivel 3, disposición caos/mal)
+**PG** 15 · **CA** 17 [2] · **Movimiento** 9 metros · **Bonificador al ataque** +3
+**Ataque** lucero del alba (2d4) o hacha de batalla (1d8); pueden arrojar las armas de cuerpo a cuerpo
+**Capacidades** visión en la oscuridad, sigilosos (sorprenden con 1–3 en 1d6)
+:::
+
+::: monster
+**No combatientes bugbear** (nivel 2, disposición caos/mal)
+**PG** 9 · **CA** 13 [6] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Ataque** porra (1d6)
+**Capacidades** visión en la oscuridad
+:::
+
+El subjefe y los campeones usan la ficha de bugbear con 24 PG, CA 18 [1] y un bonificador al ataque de +6.
+
+**Sareb, jefe de los bugbears.** Fue explorador al servicio del Rey de la Montaña. Cuando el Rey desapareció, se hizo asesino a sueldo, y su fama atrajo a los bugbears que hoy le siguen con fidelidad. Les ha enseñado muchos de sus secretos. Conoce a Norens de los viejos tiempos y lo tiene por un jefe astuto y peligroso, pero nada le gustaría más que quedarse con el comercio de los hongos. Si pudiera atraer a los ogros a su bando…
+
+::: monster
+**Sareb** (bugbear, asesino de nivel 6, disposición caos/mal)
+**PG** 27 · **CA** 14 [5] · **Movimiento** 9 metros · **Bonificador al ataque** +2
+**Atributos destacados** fuerza 16, destreza 15
+**Ataque** daga +2 (+5, 1d4+3; contra humanoides, +6 y 1d4+4)
+**Capacidades** ataque furtivo (+2 al ataque y +4 al daño contra quien no lo espera), ataque mortal (si estudia a su víctima durante 3 asaltos y le hace daño con un ataque furtivo, la víctima hace una salvación de constitución o muere), disfrazarse, esconderse, moverse en silencio, venenos, visión en la oscuridad
+**Equipo** cuero tachonado, daga +2, llave del tesoro (sala 15)
+:::
+
+### Los habitantes del templo de Bargulis
+
+**La Sombra de Bargulis.** Un espectro traído del Otro Lado para guardar el tesoro del templo. Cada semana manda a las estatuas de hierro sacar el Sarcófago al mercado, y luego flota hasta el techo mientras suena la música. Si alguien toca el Sarcófago o entra a robar en el templo, usa todos sus poderes para acabar con él. Lleva décadas cumpliendo su tarea y no descansará nunca.
+
+::: monster
+**La Sombra de Bargulis** (espectro, nivel 7, disposición ley/mal)
+**PG** 49 · **CA** 15 [4] · **Movimiento** 9 metros · **Bonificador al ataque** +7
+**Ataque** toque incorpóreo (1d8)
+**Capacidades** consumir energía (quien recibe su toque pierde 2 niveles de experiencia de forma permanente, y el espectro recupera 5 PG por nivel), incorpóreo (solo le dañan las armas +1 o mejores), crear engendros (quien muere a sus manos se levanta como espectro a su servicio en 1d4 asaltos), impotente a la luz del sol, aura antinatural (los animales no se acercan a menos de 9 metros), muerto viviente, visión en la oscuridad
+:::
+
+**Nain Forjarroja y su familia.** Nain es un herrero enano que vive en el templo con su esposa Kani, su hijo Dain, sus hermanos Nari y Nori y un viejo compañero de aventuras, Oin. Han convertido unas estancias del templo en su casa y han montado una forja en la que hacen herramientas y armas para el mercado; compran el metal allí mismo y, de vez en cuando, Nari y Nori salen de la Montaña a buscarlo. Nain cree que vivir en el templo les protege y ha prohibido a los suyos entrar en las salas del Sarcófago y del tesoro. Todos le obedecen, pero Oin se pregunta cada día qué habrá allí dentro.
+
+::: monster
+**Nain Forjarroja** (enano, guerrero de nivel 4, disposición ley/neutral)
+**PG** 26 · **CA** 15 [4] · **Movimiento** 6 metros · **Bonificador al ataque** +3
+**Atributos destacados** fuerza 15, constitución 15
+**Ataque** martillo de guerra (+4, 1d8+1)
+**Capacidades** visión profunda, conocimiento de la piedra, enemistad (goblins y orcos), defensa contra gigantes y ogros, resistencia a la magia arcana y al veneno
+**Equipo** cota de malla larga, llave de la forja (sala 7)
+:::
+
+Nari y Nori usan la ficha de Nain con 13 PG y un bonificador al ataque de +1; Dain, con 6 PG y +0. Kani usa la ficha de no combatiente hobgoblin, con las capacidades de los enanos.
+
+::: monster
+**Oin** (enano, pícaro de nivel 4, disposición neutral)
+**PG** 16 · **CA** 14 [5] · **Movimiento** 6 metros · **Bonificador al ataque** +1
+**Atributos destacados** destreza 15
+**Ataque** hacha de mano (1d6) o ballesta ligera (1d6)
+**Capacidades** ataque por la espalda (doble daño), abrir cerraduras, trampas, escuchar, esconderse, moverse en silencio, visión profunda, conocimiento de la piedra
+**Equipo** cuero tachonado, herramientas de ladrón
+:::
+
+**Ain y Nid, gárgolas.** Viven sobre la entrada del templo casi desde que se construyó, en dos agujeros excavados a varios metros de altura (sala 2), y se enfrentan a cualquier fuerza que intente entrar en él. Han cogido cariño a los enanos, que les han regalado joyas y adornos, y luchan para protegerlos.
+
+::: monster
+**Gárgolas** (nivel 5, disposición caos/mal)
+**PG** 20 · **CA** 16 [3] · **Movimiento** 13,5 metros, volando 22,5 metros · **Bonificador al ataque** +5
+**Ataque** 2 garras (1d3), mordisco (1d6) y cuerno (1d4)
+**Capacidades** inmóvil (entre estatuas o ruinas parecen de piedra; para no ser sorprendido hace falta una prueba de sabiduría, nivel de desafío 10), visión en la oscuridad
+:::
+
+**Las estatuas de hierro.** Hay doce en el nivel: cuatro en el templo (sala 8), cuatro junto a la puerta de la tumba (sala 22) y cuatro dentro de ella (sala 25). Son guardianes animados que solo obedecen a la Sombra de Bargulis o a la puerta de la tumba, y atacan a quien entra donde no debe.
+
+::: monster
+**Estatuas de hierro** (constructo, nivel 4, disposición neutral)
+**PG** 25 · **CA** 18 [1] · **Movimiento** 6 metros · **Bonificador al ataque** +4
+**Ataque** golpe (2d6)
+**Capacidades** constructo (no les afectan el veneno, el sueño, la parálisis ni los conjuros que actúan sobre la mente), pesadas (las armas cortantes y perforantes que no son mágicas les hacen la mitad de daño)
+:::
+
+### Otros habitantes
+
+**Nadirasi, la lamia.** Mitad mujer, mitad serpiente, vive en una casa de piedra en la cueva más apartada de las cavernas de caza (sala 22), protegida por humanos a los que esclavizó con sus poderes. Sus guardianes cambian con los años, a medida que envejecen o mueren defendiéndola. Es presumida y cobarde. Espera hacerse con los hobgoblins a través de Narkag, pero lo que de verdad quiere es entrar en la tumba de los Reyes que tiene al lado. Teme sus trampas, y de vez en cuando manda allí a aventureros hechizados para que le abran camino.
+
+Hace años, cuando vagaba fuera de la Montaña, Nadirasi visitó en sueños a Hemric Vale, el joven paladín que guardaba un collar de plata, reliquia de su iglesia. Él se dejó seducir, y ella se llevó el collar. Hemric vino a la Montaña con una expedición a recuperarlo y fracasó (véase [Piedrainerte](./piedrainerte.md)).
+
+::: monster
+**Nadirasi** (lamia, nivel 9, disposición mal/caos)
+**PG** 54 · **CA** 18 [1] · **Movimiento** 18 metros · **Bonificador al ataque** +9
+**Ataque** 2 garras (1d4) o daga (1d4)
+**Capacidades** conjuros innatos (cada uno una vez al día, como lanzadora de nivel 10: _Hechizar persona_, _Sueño_, _Sugestión_ y _Terreno alucinatorio_), consumir sabiduría (quien recibe su toque hace una salvación de sabiduría o pierde 1 punto de sabiduría de forma permanente; con 3 o menos queda sometido a ella y obedece cualquier orden), visión en la oscuridad y en penumbra
+:::
+
+::: monster
+**Esclavos de la lamia** (humanos, guerreros de nivel 2, disposición neutral)
+**PG** 12 · **CA** 14 [5] · **Movimiento** 9 metros · **Bonificador al ataque** +1
+**Ataque** hacha de batalla (+2, 1d8+1)
+**Capacidades** sometidos (tienen la sabiduría en 3 y obedecen a Nadirasi sin pensar; no huyen ni se rinden mientras ella viva)
+**Equipo** armadura de cuero y escudo
+:::
+
+Si Nadirasi muere, sus esclavos recuperan poco a poco la voluntad, al ritmo de un punto de sabiduría por semana. Son gente de los alrededores; alguno puede ser un aventurero desaparecido que los personajes conozcan.
+
+**Los Señores del Polvo.** Cinco Reyes de la Montaña momificados en su tumba (salas 26 a 30), cada uno rodeado de lo que se llevó a la tumba. Se levantan si alguien entra en ella.
+
+::: monster
+**Señores del Polvo** (momias, nivel 7, disposición mal/ley)
+**PG** 49 · **CA** 20 [−1] · **Movimiento** 6 metros · **Bonificador al ataque** +7
+**Ataque** golpe (1d12)
+**Capacidades** desesperación (quien las ve hace una salvación como contra _Miedo_ y además otra de sabiduría o queda paralizado 1d4 asaltos; los humanos tienen +2, y todos +1 si el grupo las supera en número al menos de seis a uno), plaga de la momia (quien recibe su golpe hace una salvación de constitución o contrae la plaga: no le curan los conjuros, se cura diez veces más despacio, pierde 2 puntos de carisma al mes y muere en 1d6 meses; solo la quita _Curar enfermedad_), solo les dañan las armas +1 o mejores, vulnerables al fuego, muertos vivientes, visión en la oscuridad
+:::
+
+**Los micónidos.** Seres hongo de forma vagamente humana, que cultivan setas en el fondo del hoyo de la sala 48. Son 41: 30 adultos, 10 jóvenes que no luchan y un anciano. Se comunican sin palabras a través de una red de filamentos que crece donde viven, y comparten una sola mente que se hace más lista cuantos más son. Quien pasa más de una semana entre ellos empieza a oír esa mente; al cabo de un mes le brotan hongos y acaba siendo uno más. Lo que quieren y lo que hacen se explica en _La rebelión de los micónidos_.
+
+::: monster
+**Micónidos** (planta, nivel 6, disposición neutral)
+**PG** 18 · **CA** 12 [7] · **Movimiento** 6 metros · **Bonificador al ataque** +6
+**Ataque** 2 puños (1d6)
+**Capacidades** esporas (llenan 9 metros a su alrededor, de una sola clase cada vez; quien las respira hace una salvación de constitución o sufre el efecto mientras siga en la nube: _pacifismo_, suelta las armas y no ataca a nada; _alucinación_, queda absorto en visiones; _miedo_, como el conjuro), mente común (telepatía entre todos ellos), planta (no les afectan el sueño, la parálisis ni los conjuros que actúan sobre la mente), visión profunda
+:::
+
+El anciano usa la ficha de micónido con nivel 8, 36 PG y un bonificador al ataque de +8. No entra nunca en trance y es la voz de la mente común.
+
+## Encuentros
+
+En las cavernas de caza, la guarida de los hobgoblins y las cuevas exteriores, el DJ tira 1d6 cada vez que los personajes pasan de una sala a otra, y cada media hora que pasen en la misma. Con un 1 hay encuentro, y tira 1d6 en la columna de la zona en la @tbl:encuentros-nivel-5. En el templo de Bargulis y en la tumba no hay encuentros. En la guarida de los bugbears, el encuentro es siempre con 1d3 bugbears armados que intentan sorprender al grupo.
+
+::: striped span-bottom
+: Encuentros en el nivel 5 {#tbl:encuentros-nivel-5}
+
+| 1d6 | Cavernas de caza (salas 18 a 22) | Guarida de los hobgoblins (salas 31 a 51) | Cuevas exteriores (salas 52 a 60) |
+|:--:|:--|:--|:--|
+| 1 | Un enjambre de ratas | 1d6 niños hobgoblin, que huyen gritando y dan la alarma | 1d6 ciempiés gigantes |
+| 2 | Un enjambre de ratas | 1d6 hobgoblins no combatientes con cestos de hongos, que tiran los cestos y corren a avisar | 1d6 zombis subidos del abismo (sala 52) |
+| 3 | 1d6 ciempiés gigantes | 1d3 hobgoblins | 1d6 escarabajos de fuego escapados de los corrales |
+| 4 | 1d6 ciempiés gigantes | 2d3 hobgoblins y un campeón | Una patrulla: un campeón hobgoblin, 1d6 hobgoblins y un ogro |
+| 5 | 1d3 esclavos de la lamia, que cazan para ella | Ufniki, el doctor brujo | Una patrulla de 1d3 + 1 ogros |
+| 6 | 1d2 arañas gigantes | Uder, el chamán, con su discípulo Orgub | Oglub con 1d3 + 1 ogros |
+:::
 
-### Habitantes del Templo de Bargulis
+::: monster
+**Enjambre de ratas** (nivel 4, disposición neutral)
+**PG** 10 · **CA** 14 [5] · **Movimiento** 9 metros
+**Ataque** 4 puntos de daño, sin tirar, a todos los que estén en el enjambre (un cuadrado de 3 metros de lado)
+**Capacidades** enjambre (las armas que no son mágicas le hacen la mitad de daño, salvo el fuego y los efectos de área; con la mitad de los PG, su daño baja a 2), enfermedad (quien sufre daño hace una salvación de constitución o enferma)
+:::
 
-**La Sombra de Bargulis, Espectro**. Este espectro, conocido como la Sombra de Bargulis, fue convocado desde el Otro Lado para proteger el tesoro del templo. Cada semana, ordena a las estatuas de hierro que habitan el templo que lleven el Sarcófago de Bargulis hasta la zona comercial, y luego flota hasta el techo, mientras una música sobrenatural emerge del sarcófago. Si alguien se atreve a tocar el Sarcófago, o intenta entrar en el templo para robar el tesoro, usará todos sus poderes para acabar con el desdichado. Lleva décadas cumpliendo su misión, y no descansará jamás.
+::: monster
+**Ciempiés gigantes** (nivel 3, disposición neutral)
+**PG** 15 · **CA** 15 [4] · **Movimiento** 18 metros · **Bonificador al ataque** +3
+**Ataque** mordisco (1d4)
+**Capacidades** parálisis (quien recibe un mordisco hace una salvación de fuerza o queda paralizado 4 asaltos), veneno (además, una salvación de constitución o sufre 1d4 puntos de daño por asalto durante 4 asaltos; cada asalto puede repetir la salvación para acabar con él)
+:::
 
-**Nain Forjarroja, Líder Enano**. Nain es un herrero, y el líder de una pequeña familia formada por su esposa (Kani) e hijo (Dain), dos hermanos (Nari y Nôri) y un viejo compañero de aventuras (Oin). Nain vive en el Templo de Bargulis, en unas estancias que han reacondicionado para convertirlas en su hogar. En una gran sala, Nain y sus hermanos han instalado una forja, y se dedican a crear herramientas y armas que venden en el mercado. Nain cree que vivir en el templo les protege hasta cierto punto, pero ha dado instrucciones a sus familiares para que nadie trate de entrar en las salas donde se guarda el Sarcófago de Bargulis, ni allí donde se guarda el tesoro. Por el momento, todos les han hecho caso, pero cada día que pasa el amigo de Nain, Oin, se pregunta qué tesoros se guardarán allí... 
+::: monster
+**Arañas gigantes** (nivel 5, disposición neutral)
+**PG** 20 · **CA** 16 [3] · **Movimiento** 12 metros, trepando 6 metros · **Bonificador al ataque** +5
+**Ataque** mordisco (1d8)
+**Capacidades** veneno (quien recibe un mordisco hace una salvación de constitución; si falla, sufre 1d10 puntos de daño y al asalto siguiente hace otra: si la falla, sufre 1d8 y queda paralizado 3d6 horas; si la supera, sufre la mitad y nada más), cazadoras (no tejen redes: acechan en huecos y atacan por sorpresa), visión en penumbra
+:::
 
-**Ain y Nid, Gárgolas**. Estas dos gárgolas viven frente a la entrada del Templo de Bargulis prácticamente desde su fundación. Duermen en dos agujeros excavados a varios metros sobre la entrada, y se enfrentarán a cualquier fuerza invasora que trate de entrar en el Templo. Le han cogido cariño a los enanos de Nain, que les han regalado algunas joyas y adornos, y lucharán para protegerles si estuvieran en peligro.
+::: monster
+**Zombis** (nivel 2, disposición mal)
+**PG** 10 · **CA** 12 [7] · **Movimiento** 6 metros · **Bonificador al ataque** +2
+**Ataque** golpe (1d8)
+**Capacidades** lentos (actúan siempre los últimos en el asalto), muertos vivientes
+:::
 
-### Otros seres
+::: monster
+**Escarabajos de fuego** (nivel 1, disposición neutral)
+**PG** 6 · **CA** 16 [3] · **Movimiento** 9 metros · **Bonificador al ataque** +1
+**Ataque** mordisco (2d4)
+**Capacidades** glándulas luminosas (arrancadas, alumbran 3 metros durante 1d6 días), olfato
+:::
 
-**Nadirasi, Lamia**. Nadirasi es una lamia mitad mujer mitad serpiente. Reside en una pequeña casa de piedra construida en una de las cuevas más solitarias, y está protegida por un grupo de guerreros humanos a los que esclavizó con sus poderes hace meses. Sus protectores van cambiando con el tiempo, a medida que envejecen o mueren protegiendo a su ama. Nadirasi es presumida y cobarde, y tiene la vaga esperanza de conquistar a los hobgoblins a través del joven Narkag, el hijo de Norens. Sin embargo, lo que realmente querría es poder entrar en la tumba de los viejos reyes que se encuentra a pocos metros de su cubil. Pero teme las trampas que podría encontrar dentro, por lo que, de cuando en cuando, envía a aventureros hacia allí, con la esperanza de que le allanen el camino.
+## El Pozo y el mercado
 
-**Los Señores del Polvo, Momias**. Los restos momificados de cinco Reyes de la Montaña que fueron enterrados en esta tumba. Cada Rey está sentado en un trono, rodeado de sus tesoros y objetos mágicos, y cobrarán vida si alguien osa penetrar en su tumba.
+### 1. El Pozo
 
-## Leyenda de las salas del nivel
+Una gran cueva con tres salidas, en cuyo centro se abre un foso tan hondo que no se le ve el fondo. La salida oeste lleva a una escalerilla que baja a las alcantarillas del nivel 2 (sala 4). La salida norte llega a la gran puerta de hierro del Gran Pasaje, en el nivel 4. La salida sur lleva al mercado y al templo de Bargulis. Por el Pozo pasa casi todo el que se mueve por la Montaña, y el día de mercado se ven grupos de todas las razas.
 
-### Sección 1 - El pozo
+De vez en cuando, del foso salen monstruos. Si alguien arroja algo al foso, llama la atención de lo que vive abajo, y el DJ tira 1d6 para ver qué sube a investigar: con 1–2, nada; con 3, 1d6 ciempiés gigantes; con 4, 1d6 zombis; con 5, 1d2 arañas gigantes; con 6, un ankheg (sala 18).
 
-Esta cueva tiene tres salidas. Las salidas norte y oeste. La salida oeste lleva a la sala 4 del  nivel de las alcantarillas. La salida norte  conduce al nivel 1, en su salida por el suroeste del mapa entre las salas 4 y 13, de donde suelen llegar grupos de gente dispuesta a comerciar. La salida del sur lleva al Templo de Bargulis. En el centro de esta cueva hay un gran foso del que no se puede ver el fondo, y del que, cada cierto tiempo, surgen monstruos.
+**Cómo llegan los hombres lagarto.** Los hombres lagarto del [nivel 3](./nivel-03.md) bajan al nivel 2 por la escalerilla rota de su sala 4, con cuerdas, cruzan las alcantarillas y suben al Pozo por la escalerilla de la sala 4 del nivel 2. Quien siga a un grupo que vuelve del mercado encuentra así el camino a su pueblo.
 
-Si algún aventurero arroja algún tipo de objeto al foso, llamará la atención de los seres que allí moran. El DJ deberá hacer una tirada para determinar si alguno de ellos sube a investigar:
+### 2. El mercado
 
-```
-Tirada (1d6) Monstruo
-1-2          Ningún monstruo
-3            Ciempiés gigante (1d6)
-4            Zombies (1d6)
-5            Araña gigante (tarántula) (1d2)
-6            Ankheg (1)
-```
+Una cueva rectangular donde los habitantes de la Montaña se reúnen a comerciar, sobre todo con los hongos de los hobgoblins.
 
-### Sección 2 - El mercado
+En la salida norte hay dos grandes puertas de bronce, casi siempre cerradas. Sobre las escaleras que suben al templo de Bargulis, en dos agujeros de la pared, viven las gárgolas Ain y Nid. Si alguien llama a las puertas desde el túnel, suelen acudir los bugbears a ver quién es, aunque alguna vez han abierto las gárgolas.
 
-Esta cueva rectangular es el lugar donde se reúnen los habitantes de la Montaña Soberana para comerciar, principalmente con los hongos que traen los hobgoblins. 
+Hay un pozo del que beben los enanos y los bugbears. Con 1 en 1d6 hay junto a él dos Monos Voladores de la cima, que recorren la Montaña reparando fuentes, pozos y puertas, y que comprueban que siga funcionando (véase el [nivel 9](./nivel-09.md)).
 
-En la salida norte hay dos grandes puertas de bronce que se mantienen por lo general cerradas. Las gárgolas Ain y Nid viven en esta sala, en dos agujeros en la pared excavados por encima de las escaleras que llevan al Templo de Bargulis. Si alguien llama a las puertas de bronce desde el túnel, normalmente son los bugbears los que acuden a interesarse por la identidad de los visitantes, pero ocasionalmente Ain y Nid han abierto las puertas.
+**El Sarcófago de Bargulis.** Una vez por semana, cuatro estatuas de hierro traen el Sarcófago desde el templo (sala 8) hasta el centro de la cueva, seguidas por la Sombra de Bargulis. Cuando lo dejan en el suelo, el espectro entreabre la tapa y empieza a sonar una música celestial. La Sombra sube flotando hasta el techo y se queda allí unas horas; luego baja, cierra la tapa y las estatuas se llevan el Sarcófago al templo.
 
-Hay un pozo del que los enanos y los bugbears que viven junto a esta sala usan para aprovisionarse. Ocasionalmente (1 en 1d6) se pueden encontrar a dos Monos Voladores comprobando que el pozo siga siendo operativo.
+Mientras suena la música, nadie puede alzar un arma contra otro ser vivo: el brazo no le obedece. Sí se puede luchar sin armas, y los monstruos y las bestias pueden usar sus garras y sus dientes.
 
-Una vez por semana, el Sarcófago de Bargulis (sección 8) es transportado hasta el centro de esta cueva por cuatro estatuas de hierro animadas. La Sombra de Bargulis (sección 9) flota tras el Sarcófago, y cuando las estatuas de hierro lo dejan en el suelo, el espectro abre ligeramente la tapa del gran sarcófago, y una música celestial comienza a sonar. La Sombra de Bargulis flota hasta el techo y allí permanece unas horas, hasta que vuelve a bajar, cierra la tapa, y las estatuas de hierro llevan el Sarcófago de nuevo dentro del templo.
+Si alguien toca el Sarcófago, la Sombra baja del techo y le ataca, con ayuda de las estatuas. Si se quita la tapa del todo, la música sube de volumen y el suelo empieza a temblar. Al tercer asalto, todo el que la oiga sufre 1d3 puntos de daño por asalto. Si nadie cierra el Sarcófago, al cabo de diez asaltos el techo de la cueva se hunde sobre todos los que sigan dentro.
 
-Mientras la música del Sarcófago suena, ningún ser puede alzar un arma contra otro ser. Sí se puede luchar desarmado, y los monstruos y bestias pueden usar sus garras y dientes para luchar.
+Quien mire dentro del Sarcófago ve al dios Bargulis. Si no supera una salvación de sabiduría, se queda inmóvil y mudo, embelesado por su belleza, mientras la música sigue subiendo. Cerrar la tapa sin mirar dentro exige ir con los ojos tapados o de espaldas.
 
-Si alguien intenta tocar el Sarcófago, la Sombra de Bargulis baja del techo y ataca al infortunado, ayudado por las estatuas de hierro. Si la tapa del Sarcófago se quita por completo, la música aumenta cada vez más su volumen, provocando que el suelo tiemble. En tres asaltos, la intensidad de la música es tan grande que todos los que la oigan sufrirán 1d3 puntos de daño por asalto. Si nadie cierra el Sepucro, finalmente el techo de la sala se derrumbará, matando a todos los que se encuentren en ella.
+**El día de mercado.** Hay en la cueva 1d6 bugbears, 1d3 enanos y 2d10 hobgoblins, además de 1d6 grupos de otras partes de la Montaña. El DJ tira 1d10 en la @tbl:visitantes-nivel-5 para cada grupo.
 
-Si alguien mira en el interior del Sarcófago, verá al Dios Bargulis, que habita en el interior. Si no pasa una tirada de salvación contra hechizo, se quedará inmóvil, incapaz de articular palabra o hacer ningún movimiento, cautivado por su belleza. Por supuesto, la música seguirá sonando y aumentando en intensidad.
+::: striped span
+: Visitantes del mercado {#tbl:visitantes-nivel-5}
 
-Si los aventureros están aquí en día de mercado, habrá 1d6 bugbear en la sala, 1d3 enanos y 2d10 hobgoblins. Además, puede haber representantes de otras regiones de la Montaña. El DJ debe tirar 1d6 para saber el número de grupos que han viajado hasta el mercado. Para saber la identidad de cada grupo, el DJ debe tirar en la siguiente tabla:
+| 1d10 | Visitantes | Qué buscan |
+|:--:|:--|:--|
+| 1–2 | Goblins del [nivel 1](./nivel-01.md), de una de las tres facciones | Los Siervos de la Máquina compran piezas de metal; los del Trono y los Sin Nombre, comida y noticias de las otras facciones. |
+| 3 | 2d4 hombres lagarto del [nivel 3](./nivel-03.md) | Cambian el equipo de las víctimas de sus sacrificios por comida. |
+| 4 | Una compañía de aventureros rival, como la de Aldemar de Varn (véase [El exterior](./exterior.md)) | Guías, noticias y alguien que les abra paso hacia la cima. |
+| 5 | 1d3 relojeros del [nivel 8](./nivel-08.md), con capucha y sin decir palabra | Metal, cristal y lentes, que compran a los enanos de Nain. |
+| 6 | Un enviado del senescal del Gran Almacén de la cima ([nivel 9](./nivel-09.md)), con dos Monos Voladores | Hongos para la cima y noticias de quien pueda llegar a reinar. |
+| 7 | Reclutadores de las Barracas de la cima ([nivel 9](./nivel-09.md)): un orco y 1d4 goblins | Veteranos de las legiones. Quieren que Norens vuelva a obedecer al Gran Mariscal, y Norens no quiere oír hablar de ello. |
+| 8–9 | Gente de fuera de la Montaña | El DJ elige un encuentro con criaturas inteligentes de la tabla de infortunios del [camino](./camino.md). |
+| 10 | Carreteros del [nivel 1](./nivel-01.md) por el Gran Pasaje, si los personajes lo han reabierto; si no, Corwin Hask (véase el [nivel 4](./nivel-04.md)) preguntando por una elfa | Comercio, o pistas sobre Arlayna Meriondel. |
+:::
 
-```
-Tirada (1d10)           
-1   Visitantes del nivel 8
-2   Visitantes del nivel 1
-3   Visitantes del nivel 3 
-      2d4 hombres-lagarto, que traen el equipo de las víctimas de sus sacrificios para cambiarlas por comida.
-4   Visitantes del nivel 4
-5   Visitantes del nivel 2
-6   Visitantes del nivel 1
-7   Visitantes del nivel 9
-8   Visitantes del nivel 7
-9   Visitantes del nivel 6
-10  Visitantes del exterior 
-      puedes elegir de entre los encuentros con criaturas inteligentes de la tabla de infortunios del camino.
-```
+## El templo de Bargulis
 
-### Secciones 3 a 9 - El Templo de Bargulis
+El templo del dios del comercio y del intercambio fructífero. Las salas no tienen luz salvo donde están los enanos.
 
-Este es el Templo del Dios Bargulis, Señor del Comercio y el Intercambio Fructífero. Dentro de este templo no es necesario realizar una tirada de Monstruos Errantes.
+### 3. El vestíbulo del templo
 
-#### Sección 3 - El Vestíbulo del Templo
+Una sala rectangular flanqueada por columnas. Nunca está iluminada, y en la oscuridad cuesta ver las puertecillas que hay detrás de las columnas y llevan a las habitaciones de los enanos. Al fondo, las puertas de la sala 8 están cubiertas de relieves de mercaderes que se dan la mano.
 
-Esta sala rectangular está flanqueada por varias columnas a cada lado. La sala no está nunca iluminada y eso hace complicado ver las pequeñas puertas detrás de las columnas que llevan a las habitaciones de los enanos.
+Al entrar, el DJ tira 1d6. Con 1, uno de los enanos cruza el vestíbulo de la sala 4 a la 7, o al revés, con una lámpara de aceite. Con 2, Oin estudia los relieves de las puertas de la sala 8, buscando cómo abrirlas sin despertar a sus guardianes. Con 3–6, no hay nadie.
 
-Cuando los personajes entren en la sala, el DJ debe tirar 1d6:
+### 4. La cocina y la despensa
 
-* Con un 1, uno de los enanos estará en el vestíbulo, pasando de la sala 4 a la 7 o viceversa. El enano lleva una pequeña lámpara de aceite para iluminarse.
-* Con un 2, el enano Oin estará examinando los relieves de las puertas que llevan a la sala 8, tratando de averiguar cómo abrirlas sin despertar a sus guardianes.
-* Con un 3-6, la sala está vacía.
+La cocina de los enanos, donde Kani guisa para todos. En las alacenas hay comida en conserva y empaquetada: bastaría para alimentar a seis personas durante dos semanas.
 
-#### Sección 4 - Cocina y despensa
+Al entrar, el DJ tira 1d6. Con 1–2, Kani está cocinando; con 3, está cocinando con su hijo Dain; con 4–6, no hay nadie.
 
-Esta sala ha sido habilitada como despensa y cocina de los enanos. Hay utensilios de cocina y un hogar donde Kani, la mujer de Nain, cocina para el pequeño grupo de enanos. En las alacenas hay comida envasada y empaquetada. Un grupo de aventureros podría llegar a empaquetar raciones suficientes para alimentar a 6 personas durante 2 semanas.
+### 5. El dormitorio
 
-Cuando el grupo entre en la sala, el DJ debe tirar 1d6:
+Duermen aquí Dain, Nari, Nori y Oin. Hay cuatro camas pequeñas y un baúl junto a cada una, con ropa y pertenencias de poco valor.
 
-* Con un 1-2, Kani está cocinando en la sala.
-* Con un 3, Kani está cocinando en la sala, ayudada por Dain, su hijo.
-* Con un 4-6, la cocina está vacía
+Al entrar, el DJ tira 1d6. Con 1, hay 1d4 enanos durmiendo; con 2, 1d2; con 3–6, no hay nadie.
 
-#### Sección 5 – Dormitorio
+### 6. La habitación de Nain y Kani
 
-Este es el dormitorio de Dain, Nari, Nôri y Oin. Hay cuatro pequeñas camas en la sala, y un baúl al lado de cada una de ellas. En los baúles hay ropa y pertenencias personales de poco valor monetario.
-Cuando el grupo entre en la sala, el DJ debe tirar 1d6:
+Una cama grande y dos baúles llenos de ropa. Bajo una trampilla bien disimulada en el suelo, que se encuentra como cualquier puerta secreta, está el tesoro de los enanos.
 
-* Con un 1, hay 1d4 enanos durmiendo en la sala.
-* Con un 2, hay 1d2 enanos durmiendo en la sala.
-* Con un 3-6, la sala está vacía.
+Al entrar, el DJ tira 1d6. Con 1–2, Nain y Kani duermen en la cama; con 3–6, no hay nadie.
 
-#### Sección 6 - La habitación de Nain y Kani
+**Tesoro.** 150 mp, dos turquesas de 25 mo cada una, un juego de lentes de relojero (100 mo; los relojeros del nivel 8 lo pagarían el doble) y un jarrón de porcelana (150 mo).
 
-En esta sección está el dormitorio de Nain y Kani. Hay una cama grande y dos baúles llenos de ropa. El tesoro de los enanos se encuentra escondido detrás de una pequeña trampilla hábilmente escondida en el suelo (se encontrará como cualquier otra puerta secreta). Dentro de la trampilla hay 800 monedas de plata; dos turquesas (25 mo cada una); una barra de lapislázuli (25 mo); un juego de 10 lentes de relojero (30 mo/lente); un brazalete de bronce (170 mo); un medallón de cobre con arabescos (140 mo); y un jarrón de porcelana (600 mo).
+### 7. La forja
 
-Cuando el grupo de aventureros llegue a esta sala, el DJ tirará 1d6:
+Antes de que los personajes entren, el DJ tira 1d6. Con 1–4, Nain, Nari y Nori están trabajando, y se oye el martilleo desde fuera. Con 5–6, la puerta está cerrada con llave (Nain la lleva siempre encima) y tiene una trampa de aguja: quien intente abrirla sin desactivarla se clava la aguja en la mano y hace una salvación de constitución o queda paralizado 1d3 horas.
 
-* Con un 1, Nain y Kari están durmiendo en la cama.
-* Con un 5-6, la sala está vacía.
+Hay dos yunques, un horno, martillos, tenazas y otras herramientas. En un rincón, bien ordenados, hay 20 lingotes de hierro de 1 mo cada uno. Los enanos hacen armas, herramientas y joyas por encargo con el metal que compran en el mercado.
 
-#### Sección 7 - La forja de los enanos
+La pieza más valiosa es un brasero de fuego elemental. Con carbón encendido y una orden, convoca a un elemental de fuego de nivel 8, que ayuda en la forja mientras alguien se concentra en mantenerlo a raya. Solo puede haber uno a la vez, y cada nuevo elemental necesita carbón fresco. Los enanos se turnan: uno controla el elemental mientras los otros dos trabajan. Si alguien rompe la concentración del que lo controla, el elemental se vuelve contra todos los presentes.
 
-Antes de que un grupo de aventureros entre en la sala, el DJ debe tirar 1d6:
+::: monster
+**Elemental de fuego** (nivel 8, disposición neutral)
+**PG** 36 · **CA** 18 [1] · **Movimiento** 15 metros · **Bonificador al ataque** +8
+**Ataque** golpe (2d6 y 1d6 por fuego)
+**Capacidades** quemar (prende fuego a cualquier cosa combustible que no sea mágica)
+:::
 
-* Con un 1-4, Nain, Nari y Nôri están trabajando en la forja. Se oyen ruidos de martilleo desde el exterior.
-* Con un 5-6, la puerta está cerrada con llave (Nain siempre lleva la llave encima). En la puerta hay una trampa de aguja. Si no se desactiva, una aguja se clavará en la mano del que intente abrir la puerta. Si no pasa una tirada de salvación contra venenos, caerá al suelo completamente paralizado durante 1d3 horas.
+### 8. La sala del Sarcófago
 
-Cuando un grupo de aventureros entre en la sala, se encontrará con la forja de Nain, donde éste y sus dos hermanos pasan la mayor parte del tiempo. Suelen comprar lingotes de metal en el mercado con los que construyen armas, herramientas y joyas por encargo.
+Una sala circular y abovedada. En el centro descansa el Sarcófago de Bargulis, flanqueado por cuatro estatuas de hierro que atacan a quien entre. Abrir el Sarcófago aquí tiene las mismas consecuencias que en el mercado (sala 2), salvo que la música no suena en esta sala y se pueden usar las armas.
 
-En esta sala hay dos yunques, un horno para calentar el metal y varias herramientas de forjado como martillos y tenazas. En un rincón, bien ordenados, hay 20 lingotes de hierro, cada uno valorado en 1 moneda de oro. También hay un Brasero de Conjuración de Elementales de Fuego, que los enanos usan para invocar y controlar a un elemental del fuego que les ayude con su forja (se puede invocar y controlar a un elemental por día; hay que concentrarse para mantenerle bajo control). Normalmente los enanos se turnan para convocar y controlar el metal, mientras los otros dos trabajan en la forja.
+### 9. La sala del tesoro
 
-#### Sección 8 - La Sala del Sarcófago
+El tesoro del templo de Bargulis, guardado por la Sombra. El espectro descansa en una vasija negra. Si alguien coge la vasija, sale y le ataca por sorpresa con su toque; si alguien coge otra cosa sin tocar la vasija, sale a atacar a todo el grupo.
 
-En el centro de esta sala circular y abovedada descansa el Sarcófago de Bargulis, flanqueado por cuatro estatuas de hierro. Las estatuas se activarán y atacarán a cualquiera que entre en la sala. Las consecuencias de abrir el Sarcófago se detallan en la descripción de la sala 2, aunque dentro de esta sala no suena la música del Sarcófago, por lo que se pueden usar armas con normalidad.
+**Tesoro.** 300 mp, 400 mo, un rollo de seda (100 mo, 4 kilos), una estatua de alabastro (150 mo) y un medallón de platino (300 mo). Una espada +1 que brilla con una luz azul tenue al desenvainarla; ante una oscuridad mágica, brilla cada vez más hasta disiparla. Una poción de invisibilidad y un pergamino de _Bendición_.
 
-#### Sección 9 - La Sombra de Bargulis
+## La guarida de los bugbears
 
-En esta sala se encuentra el tesoro del templo de Bargulis: 2.000 monedas de plata; 4.000 monedas de oro; 1 rollo de seda (400 mo; 4 kilos); 10 piezas de marfil (60 mo; 0,5 kilos/pieza); 1 pieza de jade (100 mo); 1 pieza de ónix (50 mo); 3 viales de perfume (125 mo/vial); una capa bordada (1500 mo; 1 kilo); una estatua de alabastro (600 mo); un medallón de platino (1100 mo); un mapa del tesoro que lleva a un botín de 12.000 monedas de oro (detalles por determinar por el DJ); un escudo +2, con una superficie que siempre se mantiene brillante como un espejo; un Anillo de Protección +2, hecho de oro y con una joya verde que, si se quita del anillo, rompe el encantamiento; una espada +3 que brilla con una tenue luz azul cuando se saca de su vaina, y que aumenta de brillo si se enfrenta a una oscuridad mágica, hasta terminar dispersándola; una poción de invisibilidad; y un pergamino con dos conjuros divinos (Comunión y Bendición)
+Las cuevas de los bugbears de Sareb (salas 10 a 17). Las puertas que dan al mercado son de madera maciza y se atrancan por dentro.
 
-En una vasija negra descansa la Sombra de Bargulis, un espectro. Normalmente siempre esperará a que alguien coja la vasija negra para atacarle por sorpresa con su terrible toque. Si nadie coje la vasija pero trata de llevarse algo del tesoro, la Sombra de Bargulis saldrá de su vasija para atacar a todo el grupo.
+### 10. La cocina
 
-### La Guarida de los Bugbear - Salas 10 a 17
+Un hogar para asar y muchos armarios con provisiones y utensilios. Siempre hay 1d3 bugbears hembras cocinando.
 
-Estas son las habitaciones de los bugbear. Las tiradas de Monstruos Errantes en estas salas siempre darán como resultado 1d3 bugbears armados que intentarán siempre sorprender al grupo. 
+### 11. La despensa
 
-Las puertas que llevan desde la sala 2 hasta las guaridas de los bugbears son de madera sólida y se atrancan desde dentro.
+Provisiones para alimentar a toda la banda durante un mes.
 
-#### Sección 10 – Cocinas
+### 12. La sala de las hembras
 
-Esta es la cocina de los bugbear. Tiene un hogar para asar y muchos armarios con provisiones y utensilios de cocina. En este lugar siempre hay 1d3 mujeres bugbear.
+Aquí viven las ocho bugbears hembras con sus cachorros. Siempre hay 2d4 hembras y 2d4 cachorros. Hay camas para todos y arcones con ropa y pequeñas pertenencias.
 
-#### Sección 11 - Despensa
+### 13. La sala del trono
 
-En la despensa de los bugbear se almacenan suficientes provisiones como para alimentar un mes a la tribu.
+Aquí recibe Sareb a quien quiere alquilar sus servicios, desde un gran trono rodeado de tapices y cortinajes. Siempre hay dos bugbears de guardia, que también duermen aquí, en dos jergones escondidos tras las cortinas. Detrás del tapiz que cuelga tras el trono hay una puerta que da a los aposentos de Sareb.
 
-#### Sección 12 - Sala de las mujeres
+### 14. El dormitorio de Sareb
 
-En esta sala viven las mujeres bugbear con sus hijos (8). Siempre habrá 2d4 mujeres bugbear y 2d4 niños en esta sala. Hay camas para todos y arcones con ropa y otras pequeña propiedades.
+Una cama, botellas de vino y un baúl con ropa y algunas pertenencias. Sareb duerme aquí.
 
-#### Sección 13 - Sala del Trono
+### 15. La sala del tesoro
 
-Esta es la sala en la que el Jefe Sareb recibe las peticiones de alquiler de sus servicios. Está adornada con tapices y cortinajes, y con un gran trono en el que el líder de los bugbear escucha las ofertas. Detrás del tapiz que hay tras su trono se encuentra una puerta que lleva a sus aposentos.
-En esta sala siempre hay dos guerreros bugbears montando guardia. También duermen aquí, en dos jergones que por lo general están escondidos detrás de unos cortinajes.
+La puerta que da desde el dormitorio de Sareb es de hierro, y su cerradura es difícil de forzar (el nivel de desafío de la prueba sube 4).
 
-#### Sección 14 - Dormitorio de Sareb
+**Tesoro.** 600 mp, 300 mo, un fardo de pieles (50 mo, 5 kilos), una capa de pieles (100 mo), 22 botellas de vino (5 mo cada una), un collar de colmillos de monstruo (50 mo), un topacio (100 mo) y un ópalo (300 mo). Una espada +1 que, al desenvainarla, da luz en 10 metros a la redonda, y una poción de acelerar.
 
-Sareb duerme en esta sala, junto a su mujer favorita en un momento dado. Hay botellas de vino y un baúl con ropas y algunas pertenencias.
+### 16. El dormitorio de la primera banda
 
-#### Sección 15 - Sala del tesoro
+Duermen aquí, en jergones sucios, el subjefe de Sareb, un campeón y cinco guerreros. No caben todos, y algunos acaban durmiendo en el suelo de la cocina o en el mercado.
 
-La puerta que lleva desde el dormitorio de Sareb a la sala del tesoro es de hierro, y su cerradura es difícil de forzar. Dentro de la sala se encuentra el tesoro de los bugbears: 5.000 monedas de plata; 6.000 monedas de oro; 1 paquete de pieles (500 mo; 5 kilos); 500 plumas (3 mo/pluma; 0,20 kilos/pluma); 1 jarra de porcelana (500 mo; 2 kilos); 7 jarras de aceite para lámpara (20 mo/jarra); 22 botellas de vino (5 mo/botella); 2 jarrones de terracota (100 mo/jarrón; 5 kilos/jarrón); 12 paquetes de pieles (15 mo/paquete; 3 kilos/paquete); 1 collar de colmillos de monstruo (50 mo); 5 viales de perfume (25 mo/vial); 1 topacio (500 mo); 1 cuarzo (10 mo); 1 calcedonia (75 mo); 1 malaquita (10 mo); 1 cristal lunar (50 mo); 1 coral (100 mo); 1 ónice (50 mo); 1 capa de pieles (500 mo; 1 kilo); 2 estatuas (700 mo/estatua; 0,5 kilo/estatua); 1 ópalo (3000 mo); 1 espada +1, con un efecto de Luz de 10 metros de radio, activado siempre que se saca de la vaina; y 1 poción de Velocidad.
+### 17. El dormitorio de la segunda banda
 
-#### Sección 16 - Dormitorio 
+Otro dormitorio, para un campeón y siete guerreros. Tampoco aquí hay sitio para todos.
 
-En esta sección duerme una de las dos bandas de bugbears, en sucios jergones. En teoría hay aquí deberían dormir 7 bugbears (el subjefe de Sareb, 1 campeón bugbear y 5 guerreros), pero en la práctica no hay suficiente sitio para todos, y algunos terminan durmiendo con las mujeres (si les dejan), en el suelo de la cocina, o incluso en el mercado (sección 2).
+## Las cavernas de caza
 
-#### Sección 17 - Dormitorio
+Cuevas llenas de ratas, ciempiés gigantes y depredadores más grandes, con estalactitas, estalagmitas y columnas. El suelo está sembrado de restos de comida y porquería que las ratas traen de otros niveles.
 
-Esta sala es también un dormitorio, para otros 8 bugbears (1 campeón y 7 guerreros). Como la anterior sala, no hay espacio suficiente para que todos duerman cómodamente, por lo que algunos de sus habitantes tienen que dormir en donde puedan cada noche.
+### 18. La caverna del ankheg
 
-### Cavernas de caza - Secciones 18 a 22
+Las paredes y el suelo están agujereados por túneles de un metro de diámetro que se retuercen y se pierden hacia el norte. Recorrerlos es peligroso, porque se hunden con facilidad. Los excava un ankheg que recorre la Montaña abriendo galerías que acaban derrumbándose.
 
-Estas cavernas están llenas de ratas, ciempiés gigantes y predadores aún más grandes. Las cavernas tienen estalactitas, estalagmitas y columnas, y el suelo suele estar lleno de restos de comida y porquería que las ratas traen desde otros niveles. 
+Al entrar, el DJ tira 1d6. Con 1, el ankheg está en la cueva, devorando un ciempiés gigante. Con 2, espera en uno de los túneles para atacar por sorpresa a quien entre. Con 3–6, está cazando lejos.
 
-La tabla de Monstruos Errantes de estas secciones es la siguiente:
+::: monster
+**Ankheg** (nivel 5, disposición neutral)
+**PG** 25 · **CA** 18 [1], el vientre 16 [3] · **Movimiento** 9 metros, excavando 4,5 metros · **Bonificador al ataque** +5
+**Ataque** mandíbulas (3d6 y 1d4 por ácido)
+**Capacidades** presa (quien recibe un mordisco queda atrapado y sufre el daño cada asalto sin tirar hasta que se suelte con una salvación de fuerza o el ankheg muera), chorro de ácido (una vez cada seis horas, hasta 9 metros: 8d4 de daño, la mitad con una salvación de constitución), emboscada (sorprende con 1–4 en 1d6 si sale de un túnel)
+:::
 
-* Con un 1-2: Enjambre de ratas.
-* Con un 3-4: Ciempiés gigantes (1d6)
-* Con un 5: Berserkers (1d3)
-* Con un 6: Arañas gigantes, tarántulas (1d2)
+### 19. La caverna de las arañas
 
-#### Sección 18 - Caverna del Ankheg
+Tres arañas gigantes viven aquí, escondidas en la oscuridad. No tejen redes: esperan en huecos del suelo y de las paredes y atacan de golpe.
 
-En esta cueva hay una gran cantidad de agujeros en suelo y paredes, de alrededor de un metro de un metro de diámetro. Si el grupo de héroes decide explorar estos pequeños túneles, descubrirán que se retuercen sobre sí mismos y se adentran en la oscuridad, hacia el norte. Avanzar por ellos es peligroso porque tienden a colapsarse. 
+### 20. La caverna de los ciempiés
 
-Estos túneles los cava un Ankheg que mora por la montaña, yendo de un lugar a otro excavando largas galerías que inevitablemente terminan hundiéndose.
+Huellas de ratas y restos de comida por todas partes. Los ciempiés gigantes que cazan las ratas vagan de cueva en cueva, pero aquí siempre hay 1d6 + 1.
 
-Cuando el grupo entre el la sala, el DJ debe tirar 1d6:
+### 21. La caverna de los murales
 
-* Con un 1, un Ankheg está en cueva, devorando a un ciempiés gigante.
-* Con un 2, un Ankheg está en uno de los túneles, esperando para atacar por sorpresa a quienquiera que entre.
-* Con un 3-6, el Ankheg está lejos, cazando en otro lugar.
+Las paredes están cubiertas de grandes pinturas de antiguos Reyes de la Montaña que usan su poder para dominar el tiempo y la magia de las tierras de alrededor. En una de ellas, un Rey señala unas nubes de tormenta que rodean la cima.
 
-#### Sección 19 - Caverna de las tarántulas
+Un mago que pase 1d6 horas estudiando los murales hace una prueba de inteligencia (nivel de desafío 5). Si la supera, aprende algo sobre la magia de los Reyes y gana 100 PX por cada nivel que tenga. Solo puede intentarlo una vez, y mientras estudia el DJ sigue tirando encuentros.
 
-En esta caverna viven tres tarántulas gigantes, escondidas en la oscuridad. Las tarántulas no tejen redes para atrapar a sus presas, sino que se esconden en huecos del suelo y las paredes, desde donde atacan rápidamente por sorpresa.
+### 22. El cubil de la lamia
 
-#### Sección 20 - Caverna de los ciempiés
+Los túneles que llegan a esta cueva están a oscuras, pero a la entrada se alzan dos postes rematados con calaveras cuyas cuencas brillan con una luz verde. Son el foco de una protección contra animales, y por eso los ciempiés y las demás alimañas no se acercan.
 
-En esta caverna hay muchas huellas de ratas, y restos de comida y basura tiradas por el suelo. Un grupo de ciempiés gigantes mora en estas cavernas, alimentándose de las ratas. Los ciempiés vagan de caverna en caverna, pero siempre se encontrarán aquí 1d6+1 de estos monstruos.
+El suelo de la cueva sube de oeste a este, primero poco a poco y luego en una cuesta empinada que la parte en dos.
 
-#### Sección 21 - Caverna de los murales
+**La casa de la lamia.** En la parte baja, al oeste, hay una casita de piedra con una puerta y una ventana. Dentro vive Nadirasi con siete esclavos humanos, que cazan para ella, cocinan y atienden sus caprichos.
 
-Esta sección de las cuevas está adornada con grandes pinturas murales que representan a antiguos Reyes de la Montaña usando sus poderes para controlar el clima y la magia de las tierras circundantes. Cualquier hechicero que pase 1d6 horas estudiando estos murales podrá hacer una tirada de salvación contra conjuros. Si la pasa, conseguirá su nivel x 1d6 x 100 puntos de experiencia.
+Nadirasi intenta siempre seducir y someter a los personajes, haciéndose pasar por una sabia consejera puesta allí por los dioses. Esclaviza a la gente para reponer a los esclavos que mueren, para mandarlos a abrir la puerta del este, tras la que cree que hay un gran tesoro, y para ganar influencia entre sus vecinos. Si se siente amenazada, manda a sus esclavos contra el grupo y huye.
 
-Por supuesto, durante todas esas horas se tendrán que realizar tiradas para determinar si acuden monstruos errantes.
+**Tesoro.** Nadirasi duerme rodeada de su tesoro: 800 mp, 200 me, 100 mo, dos barriles de ginebra (50 mo cada uno, 12 kilos), una caja de cubiertos de oro (100 mo, 10 kilos), una capa de armiño (150 mo), un espejo de plata pulida (100 mo), un brazalete de oro (150 mo) y tres collares de plata.
 
-#### Sección 22 - Cubil de la Lamia
+Dos de los collares valen 50 mo cada uno. El tercero es la reliquia de Hemric Vale: una cadena de plata antigua, de eslabones gruesos, con un medallón en el que hay grabado un escudo entre dos manos abiertas. No vale más que los otros para un comprador cualquiera, pero un clérigo o un paladín reconoce que es un objeto sagrado. Nadirasi lo guarda por vanidad, como recuerdo del paladín que sedujo.
 
-Los túneles que llevan a esta sección están envueltos en la oscuridad, pero justo en el lugar donde llegan a la sección, se yerguen dos postes con unas calaveras cuyos ojos refulgen con una luz verde. Las calaveras son el foco de un hechizo de Protección contra animales, que es la razón por la cual los ciempiés gigantes y otras alimañas no suelen llegar hasta aquí.
+**La puerta de hierro.** En la parte alta, al este, hay una gran puerta de hierro encantado con una cara en relieve. La puerta tiene conciencia y habla con quien se le acerque; le gustan los acertijos y las adivinanzas, pero nunca deja pasar a nadie por su voluntad. Puede lanzar _Dormir_, _Proyectil mágico_ y _Fuerza fantasmal_, cada uno una vez al día, como un mago de nivel 3.
 
-La caverna propiamente dicha está dividida en dos partes diferenciadas. El nivel de la cueva va aumentando, primero progresivamente de oeste a este, y luego de forma más brusca, hasta encontrar, a mitad de la cueva, una empinada cuesta que la divide en dos.
+A ambos lados de la puerta, en dos alcobas, hay cuatro estatuas de hierro inmóviles. Si la puerta se siente amenazada o alguien ataca a las estatuas, cobran vida y atacan.
 
-En la parte occidental (la menos elevada) se levanta una pequeña casa de piedra. Dicha casa no tiene más que una puerta y una ventana. En su interior vive Nadirasi, una lamia mitad mujer, mitad serpiente. Está protegida por siete humanos a los que esclavizó hace mucho tiempo (usan las estadísticas de Berserkers), y que se encargan de cazar para ella, cocinar y atender a sus más ínfimos caprichos. 
+Para abrir la puerta hay que forzarla con magia o vencer a las estatuas y romperla: tiene CA 18 [1] y 60 PG, y cada golpe hace que la cara grite y lance un conjuro si le queda alguno.
 
-La lamia siempre intentará seducir y controlar a los miembros del grupo, haciéndose pasar por una sabia consejera puesta aquí por los dioses. La lamia esclaviza a gente con varios fines: reponer a los esclavos que han muerto previamente; para enviarles a intentar abrir la puerta del este, que ella piensa que debe estar guardando un gran tesoro; y para aumentar su influencia entre sus vecinos. Si se siente amenazada en algún momento, ordenará a sus esclavos que ataquen al grupo.
+## La Tumba de los Señores del Polvo
 
-La lamia descansa rodeada de su tesoro: 5.000 monedas de plata; 1.000 monedas de electro; 1.000 monedas de oro; 14 cuernos de animales (20 mo/cuerno; 0,20 kilos/cuerno); 2 barriles de ginebra (200 mo/barril; 12 kilos/barril); 1 caja con cubiertos de oro (225 mo; 10 kilos); 5 cajas con vajilla de cristal (200 mo/caja; 5 kilos/caja); 500 plumas de aves exóticas (3 mo/pluma; 20 kilos en total); 3 collares de plata (50 mo/collar); 1 hematite (10 mo); 1 turquesa (25 mo); 1 zirconio (75 mo); 1 capa de piel (300 mo; 1 kilo); 1 capa de armiño (600 mo; 1 kilo); 1 hueso tallado (30 mo); un espejo de plata pulida (400 mo); un brazalete de oro (600 mo).
+En esta tumba descansan cinco antiguos Reyes de la Montaña. Reinaron hace tanto tiempo que nadie en la Montaña recuerda ya sus nombres ni sus hazañas; solo los guardan las inscripciones de sus tumbas. Los protegen la magia de la Montaña y los muertos que la guardan.
 
-En la parte oriental (más elevada) hay una gran puerta de hierro encantado. La puerta tiene una gran cara en relieve, y está dotada de consciencia, por lo puede hablar con el grupo (y de hecho, le gustan los acertijos y las adivinanzas). Sin embargo, nunca dejará pasar a nadie voluntariamente. A ambos lados de la puerta hay dos alcobas donde permanecen inmóviles un total de cuatro estatuas de hierro. Si la puerta se siente amenazada, o si los héroes atacan a las estatuas, estas cobrarán vida y atacarán al grupo.
+En toda la tumba hay braseros altos con un fuego mágico azulado que nunca se apaga y llena las salas de sombras. Si se sacan de la tumba, el fuego se apaga para siempre, pero cada brasero se puede vender como antigüedad por 25 mo.
 
-La puerta puede realizar los siguientes hechizos (cada uno, 1 vez al día): Sueño, Misil Mágico y Fuerza Fantasmal, como si fuera un Hechicero de nivel 3.
+### 23. Los dardos y los fosos
 
-### Tumba de los Señores del polvo - Secciones 23 a 30
+El pasillo que lleva de la puerta de hierro a esta sala tiene una trampa: a mitad de camino, una losa del suelo dispara virotes desde distintos puntos de las paredes. Quien busque trampas puede ver los agujeros de disparos anteriores. Si salta, se disparan 1d10 virotes de 1d6 de daño cada uno contra personajes al azar. Los esqueletos de la sala reparan y vuelven a montar la trampa de vez en cuando.
 
-En esta tumba descansan cinco de los antiguos Reyes de la Montaña. Reinaron hace tanto tiempo que sus nombres se han olvidado, y ya sólo quedan sus cadáveres, animados por la magia de la montaña y protegidos por no-muertos.
+En la sala esperan cinco esqueletos armados con espadas y arcos de hueso, en la parte oriental, con un brasero en cada esquina. Delante de ellos hay dos fosos ocultos, uno frente a otro; caer en uno hace 1d6 de daño. Los esqueletos disparan a quien entre y solo usan las espadas si alguien llega hasta ellos.
 
-En todo este área hay braseros elevados donde arde un fuego mágico inextinguible, que da un aire espectral a las salas. Si los braseros se sacan de este lugar su fuego mágico se extinguirá para siempre, pero cada uno de ellos puede venderse como antigüedades por 25 monedas de oro.
+::: monster
+**Esqueletos** (nivel 1, disposición neutral)
+**PG** 7 · **CA** 13 [6] · **Movimiento** 9 metros · **Bonificador al ataque** +1
+**Ataque** espada (1d8) o arco de hueso (1d6)
+**Capacidades** huesos (las armas cortantes y perforantes les hacen la mitad de daño), muertos vivientes
+:::
 
-En este área no se realizan tiradas de Monstruos Errantes.
+### 24. La sala de las columnas
 
-#### Sección 23 - Dardos y trampas de pozo
+Cuatro grandes columnas en las paredes norte y sur, cada una con su brasero de fuego azul. El suelo está cubierto de huesos y armas oxidadas. En cuanto entran los personajes, se levantan diez esqueletos armados con espadas.
 
-El pasillo que lleva desde la puerta de la sección 22 hasta la sala de la sección 23 está lleno de trampas de dardos. En la mitad del pasillo hay un trozo del suelo que activa una trampa de dardos. Los personajes perceptivos podrían llegar a ver los agujeros que han dejado anteriores activaciones de la trampa en las paredes. Si se activa la trampa, se lanzan 1d10 disparos de ballesta que hacen 1d6 de daño y que golpean de forma aleatoria a los personajes (cada uno de los disparos se efectúa desde distintos lugares). Los esqueletos de esta sección reparan y vuelven a montar la trampa periódicamente. 
+En la pared oeste hay una gran cara demoníaca de piedra con la boca abierta y dos rubíes por ojos (100 mo cada uno). Si alguien arranca un rubí, del hueco del ojo y de la boca salen lenguas de fuego que hacen 5d6 de daño a todos los que estén delante (la mitad con una salvación de destreza). Quien se meta por la boca llega a una pequeña oquedad con una puerta secreta a la sala 25, que se abre tirando de una piedra del suelo.
 
-En la sala 23 hay cinco esqueletos armados con espadas y arcos de hueso. Hay braseros en cada una de las cuatro esquinas de la sala que arden con un fuego azulado inextinguible. Los esqueletos esperan en la parte oriental de la sala, y frente a ellos hay dos trampas de pozo situadas una frente a la otra. La caída en una de las trampas de pozo hace 1d6 de daño. Los esqueletos usarán sus arcos para disparar a los personajes que entren, y sólo entrarán usarán sus espadas si algún personaje logra llegar al cuerpo a cuerpo contra ellos.
+En la pared sur, entre dos columnas, hay otra puerta secreta, que se abre empujando una piedra de la pared. Da al pasillo de las tumbas.
 
-#### Sección 24 - Sala de las columnas
+### 25. La sala de los zombis
 
-En esta sala hay cuatro grandes columnas en las paredes norte y sur. Junto a cada columna hay un brasero de fuego azul que llena la sala de sombras. El suelo está cubierto de huesos y armas herrumbrosas, y cuando el grupo entre en la sala, diez esqueletos se alzarán, armados con espadas, para atacarles.
+Una sala circular con cuatro braseros de fuego azul, cada uno delante de una hornacina con una estatua de hierro que ataca a quien entre.
 
-En la pared del oeste hay una gran cara demoníaca de piedra. Tiene la gran boca abierta, y dos rubíes como ojos. Si alguien arranca un rubí, tanto del hueco dejado por el ojo como de la boca surgirán sendas lenguas de fuego, que harán daño como un bola de fuego lanzada por un hechicero de nivel 5. Si alguien se introduce por la boca de la estatua, llegará hasta una pequeña oquedad. Allí hay una puerta secreta que lleva hasta la sala 25. La puerta secreta se puede abrir tirando de una piedra situada en el suelo.
+En la sala hay diez zombis que vigilan el túnel que baja a la sala 60. Si oyen algo, hacen rodar túnel abajo una gran piedra redonda que hace 3d10 de daño a quien alcance (la mitad con una salvación de destreza). Tienen tres piedras, y cuando las han tirado todas bajan a recogerlas y las vuelven a subir.
 
-En la pared sur, entre dos columnas, hay una puerta secreta oculta. Para abrir la puerta se debe empujar una de las piedras de la pared. 
+En el extremo oriental de la sala hay una puerta secreta que se abre moviendo una piedra del suelo.
 
-#### Sección 25 - Sala de los zombies
+### Las tumbas de los Reyes
 
-En esta sala circular hay diez zombies esperando a que alguien trate de llegar por el túnel que baja hacia la sección 60. Si detectan algún ruido, cogerán una gran piedra circular y la arrojarán túnel abajo. Cualquiera que sea alcanzado por esta piedra sufrirá un daño de 3d10. Los zombies disponen de tres de estas piedras, y cuando las hayan tirada todas, bajarán por el túnel para recuperarlas y volver a almacenarlas en la sala.
+Cada Rey descansa en un sarcófago de pie, rodeado de lo que se llevó a la tumba. En cuanto alguien entra, se levanta para acabar con los intrusos (usa la ficha de los Señores del Polvo). Algunos Reyes llevan armas y armaduras, que se indican en su tumba. Las armas de los Señores del Polvo transmiten su plaga igual que sus golpes.
 
-Hay cuatro braseros en esta sala, ardiendo con un fuego azul. Cada uno de los braseros está frente a una oquedad en la pared, y en cada oquedad hay una estatua de hierro que atacará a cualquiera que entre en esta sala.
+### 26. La tumba del rey Tarkra Kahn
 
-En la parte más oriental de esta sala hay una puerta secreta que se puede encontrar moviendo una piedra del suelo.
+Tarkra Kahn golpea con su bastón de oricalco, el símbolo de su poder.
 
-#### Sección 26 - La tumba del Rey Tarkra Kahn
+**Tesoro.** 300 me, un ojo de tigre (25 mo), una calcedonia (75 mo), un jarrón de porcelana que guarda el corazón del rey (100 mo), el bastón de oricalco (800 mo) y 6 virotes de ballesta +2 que no se rompen.
 
-En esta tumba descansa, en un sarcófago puesto de pie, la momia del Rey Tarkra Kahn. Cuando el grupo entre en su tumba, se levantará para acabar con ellos. Siempre golpeará a sus enemigos con su bastón de oricalco, que transmite su toque maldito igual que si estuviera golpeando con sus manos.
+### 27. La tumba del rey Baoun-Set
 
-Alrededor de él están los tesoros con los que fue enterrado: 2.000 monedas de plata; 2.000 monedas de electro; 1.000 monedas de oro; 1 ojo de tigre (25 mo); 1 calcedonia (75 mo); 1 jarrón de porcelana donde está guardado el corazón del rey (200 mo); 1 bastón de oricalco, el símbolo de poder del Rey Tarkra (4000 mo); 6 virotes de ballesta +2, irrompibles; 2 pergaminos de Guardia contra la Magia; 1 poción de Control de Dragones.
+**Tesoro.** 300 me, unos viales de alquimista (100 mo, 5 kilos), dos sabuesos del infierno disecados en postura de ataque (200 mo cada uno, 8 kilos), dos pendientes de lapislázuli en las orejas del Rey (25 mo cada uno), dos discos de bronce, uno en el pecho y otro en la espalda (50 mo cada uno), un pergamino con un mapa de la cima de la Montaña y un pergamino de mago con _Detectar magia_, _Comprender lenguajes_ y _Detectar invisibilidad_.
 
-#### Sección 27 - La tumba del Rey Baoun-Set
+### 28. La tumba del rey Argu
 
-En esta tumba descansa, en un sarcófago puesto de pie, la momia del Rey Baoun-Set. Cuando el grupo entre en su tumba, se levantará para acabar con ellos. 
+Argu lleva una armadura de láminas +1 y un escudo +1 (CA 22 [−3]) y lucha con una antigua espada de acero.
 
-Alrededor de él están los tesoros con los que fue enterrado: 2.000 monedas de plata; 1.000 monedas de electro; 1 conjunto de viales de alquimista (200 mo; 5 kilos); 6 sabuesos del infierno disecados en diversas poses de ataque (800 mo/sabueso; 8 kilos/sabueso); 2 pendientes de lapislázuli en las orejas del Rey (25 mo/pendiente); 1 perla (250 mo); 2 discos de bronce, uno en el pecho y otro en la espalda del Rey (200 mo/disco); 1 poción de Polimorfizar; 1 poción de Superheroismo; 1 pergamino con un mapa de la cima de la Montaña Soberana; 1 mapa con 5 hechizos de mago: Detectar Magia, Leer Lenguajes, Detectar el Mal, Detectar Invisibilidad e Infravisión.
+**Tesoro.** 300 me, 8 viales de incienso (10 mo cada uno), una perla (100 mo), tres estatuillas (100 mo cada una), la armadura de láminas +1 y el escudo +1.
 
-#### Sección 28 - La tumba del Rey Argu
+### 29. La tumba de la reina Baali-Set
 
-En esta tumba descansa, en un sarcófago puesto de pie, la momia del Rey Argu. Cuando el grupo entre en su tumba, se levantará para acabar con ellos. El Rey se protege con su armadura lamelar +1 y su escudo +1, y lucha con una antigua espada de acero que transmite su toque helador al golpear, como si estuviera golpeando con sus manos.
+Baali-Set lucha con una espada +1.
 
-Alrededor de él están los tesoros con los que fue enterrado: 2.000 monedas de plata; 2.000 monedas de electro; 1.000 monedas de oro; 8 viales de incienso (25 mo/vial); 1 perla (250 mo); 3 estatuillas (400 mo/estatuilla); 1 mesa de madera noble (200 mo); 1 armadura lamelar +1 (CA 4; 4 kilos); un escudo +1; 1 poción de Controlar Humano; 1 poción de Controlar Animal; 1 pergamino de Guardia contra Elementales.
+**Tesoro.** 300 me, una turquesa (25 mo), una esmeralda en la cuenca del ojo izquierdo (300 mo), una perla en la del derecho (500 mo), una capa de pieles que fue el símbolo de su poder (400 mo) y la espada +1.
 
-#### Sección 29 - La tumba de la Reina Baali-Set
+### 30. La tumba del rey Tot-Hatt-Baoun
 
-En esta tumba descansa, en un sarcófago puesto de pie, la momia de la Reina Baali-Set. Cuando el grupo entre en su tumba, se levantará para acabar con ellos. La Reina lucha con su espada +1, que transmite su toque helador, como si estuviera golpeando con sus puños.
+La entrada está oculta tras una puerta secreta. Tot-Hatt-Baoun lleva un escudo +1 (CA 21 [−2]) y lucha con una espada +1 que es +2 contra los magos.
 
-Alrededor de él están los tesoros con los que fue enterrada: 2.000 monedas de plata; 2.000 monedas de electro; 1.000 monedas de oro; 1 turquesa (25 mo); 1 esmeralda, dentro de la cuenca del ojo izquierdo (1000 mo); 1 perla, dentro de la cuenca del ojo derecho (4000 mo); 1 capa de piel que es el símbolo de poder de la Reina (1600 mo; 1 kilo); 1 espada +1; 1 poción ESP; 1 pergamino de Guardia contra Licántropos; 1 pergamino con 1 conjuro divino: Plaga de Insectos.
+**Tesoro.** 300 me, un tigre disecado (200 mo, 8 kilos), una turmalina (100 mo), una capa ricamente bordada (300 mo), dos brazaletes de oro (150 mo cada uno), la espada y el escudo.
 
-#### Sección 30 - La tumba del Rey Tot-Hatt-Baoun
+## La guarida de los hobgoblins
 
-La entrada a esta tumba está oculta tras una puerta secreta. 
+El centro del nivel. Aquí vive la XIII Legión de Kangg desde que Norens la trajo tras la desaparición del último Rey. Las cuevas están ordenadas como un campamento militar, con guardias en cada entrada.
 
-En esta tumba descansa, en un sarcófago puesto de pie, la momia del Rey Tot-Hatt-Baoun. Cuando el grupo entre en su tumba, se levantará para acabar con ellos. El Rey se protege con su escudo +1 y lucha con una espada +1 (+2 contra magos), que transmite su toque helador, como si estuviera golpeando con sus puños.
+### 31. La entrada oriental
 
-Alrededor de él están los tesoros con los que fue enterrado: 3.000 monedas de plata, 3.000 monedas de electro, 1 tigre disecado (800 mo; 8 kilos); 10 viales de incienso (275 mo/vial); 1 ágate (25 mo); 1 turmalina (100 mo); 1 capa ricamente bordada (1400 mo); 2 brazaletes de oro (600 mo/brazalete); 1 espada +1, +2 contra magos; 1 escudo +1; 1 poción de Clariaudiencia; 1 pergamino de Guardia contra la Magia.
+La entrada oriental a la guarida, siempre iluminada con lámparas de aceite. La guardan seis hobgoblins, un campeón y un ogro. Si los atacan y el campeón ve peligro para la tribu, manda a un hobgoblin a dar la alarma, ordena abrir la puerta de la sala 32 y se retira en orden hacia la sala 33.
 
-### La guarida de los Hobgoblins - Secciones 31 a 51
+### 32. La jaula del oso lechuza
 
-El área central de este nivel es la guarida de los hobgoblins liderados por Norens. Los hobgoblins se denominan a sí mismos la XIIIª Legión de Kangg, y antaño formaron parte de dicha fuerza militar, leal a los Reyes de la Montaña. Pero cuando el último rey murió, Norens, uno de los centuriones, convenció a sus hombres más fieles de que se unieran a él, y juntos se hicieron fuertes en estas cuevas. Aquí esclavizaron a los micónidos y consiguieron el control del comercio de los hongos que estos seres cultivaban. La tribu ha ido creciendo en poder, y su riqueza les ha permitido establecer una alianza con los Asesinos de Oglub, una banda de Ogros. 
+Los hobgoblins tienen aquí encerrado un oso lechuza. Lo alimentan bastante bien y de vez en cuando le echan un prisionero, entre risas. Entre los excrementos del suelo hay tres gemas (10, 25 y 50 mo) y dos joyas: un anillo de plata (30 mo) y un broche (60 mo).
 
-Las tiradas en la tabla de Monstruos Errantes indican la posibilidad de que los personajes se encuentren con ciertos hobgoblins que vagan por la caverna. El DJ debe tirar 1d6 en los momentos apropiados:
+::: monster
+**Oso lechuza** (nivel 5, disposición neutral)
+**PG** 30 · **CA** 15 [4] · **Movimiento** 9 metros · **Bonificador al ataque** +5
+**Ataque** 2 garras (1d6) y pico (2d6)
+**Capacidades** abrazo (si acierta con las dos garras, atrapa a la víctima y le hace 2d8 de daño más; cada asalto le hace 2d8 y el daño del pico sin tirar, hasta que se suelte con una salvación de fuerza)
+:::
 
-* Con un 1, los personajes se encuentran con 1d6 niños hobgoblin.
-* Con un 2, los personajes se encuentran con 1d6 mujeres hobgoblin.
-* Con un 3, los personajes se encuentran con 1d3 hobgoblins armados.
-* Con un 4, los personajes se encuentran con 2d3 hobgoblins armados y liderados por un campeón hobgoblin.
-* Con un 5, los personajes se encuentran con Ufniki, el Doctor Brujo hobgoblin.
-* Con un 6, los personajes se encuentran con Uder, el Chamán hobgoblin y Orgub, su aprendiz ogro.
+### 33. La gran sala común
 
-#### Sección 31 - Entrada oriental
+Una cueva escalonada en varios niveles, donde viven y trabajan cuatro familias de hobgoblins. Cada familia tiene su hoguera, alrededor de la cual las hobgoblins cosen, tejen y preparan comida con los hongos. Siempre hay 1d10 + 10 hobgoblins no combatientes y 2d10 + 10 niños, y 1d6 guerreros que hacen guardia y charlan con ellos.
 
-Esta cueva es la entrada oriental al complejo de los hobgoblins. Siempre está iluminada por varias lámparas de aceite, y protegida por 6 guerreros hobgoblin, 1 campeón hobgoblin, y 1 ogro. Si alguien atacara esta sección y el campeón hobgoblin determinara que hay peligro para la tribu, enviaría a uno de los hobgoblin a dar la voz de alarma y ordenaría abrir la puerta que da a la sección 32. Después de abrir la puerta, se retiraría ordenadamente hacia la sección 33.
+### 34 y 35. Los dormitorios
 
-#### Sección 32 - Jaula del oso-lechuza
+Cada una de estas dos cuevas es el dormitorio de dos escuadras de guerreros y sus campeones, con diez jergones bien ordenados en el suelo.
 
-En esta sala los hobgoblins han encerrado a un oso-lechuza. Mantienen razonablemente bien alimentado al monstruo, y de vez en cuando le arrojan a algún prisionero, riéndose mucho con los gritos de terror del infortunado. En el suelo de la cueva, entre excrementos, se pueden encontrar 3 gemas y 2 joyas.
+### 36. La cueva del doctor brujo
 
-#### Sección 33 - Gran sala común
+La cueva de Ufniki: una cama, una mesa con una silla donde hace sus estudios y experimentos, y un baúl cerrado con una llave que lleva siempre encima.
 
-Esta cueva está dividida en varios niveles. Aquí viven y trabajan habitualmente cuatro grupos de mujeres hobgoblin con sus hijos. Cada grupo familiar tiene a su cargo una hoguera alrededor de la cual se agolpan las mujeres, dedicadas a sus labores (coser y tejer, y preparar comida a partir de hongos, principalmente). En todo momento habrá en esta cueva 1d10+10 mujeres hobgoblin y 2d10+10 niños.
+**Tesoro.** En el baúl hay 60 mo y una poción de invisibilidad.
 
-En esta cueva siempre hay 1d6 guerreros hobgoblins montando guardia y socializando. 
+### 37. La sala de la matriarca
 
-#### Sección 34 – Dormitorio
+Aquí vive Varkag, con las hobgoblins que gozan de su favor y sus hijos preferidos. Está el pozo del que bebe la tribu, y aquí prepara Varkag los hongos más especiales, alucinógenos y venenosos, y destila las bebidas. Siempre están Varkag, 1d4 + 4 hobgoblins no combatientes y 1d4 + 4 niños.
 
-Esta cueva se utiliza como dormitorio de dos grupos de guerreros hobgoblins y sus líderes. Hay 10 jergones ordenados en el suelo.
+Entre los hongos hay una cesta de setas alucinógenas recién subidas del hoyo. Quien sepa de hongos (o un druida o un explorador que supere una prueba de sabiduría, nivel de desafío 3) nota que son más grandes y oscuras que las que se ven en el mercado. Varkag lo ha notado también y no le gusta (véase _La rebelión de los micónidos_).
 
-#### Sección 35 - Dormitorio
+### 38. La sala de secado
 
-Esta cueva se utiliza como dormitorio de dos grupos de guerreros hobgoblins y sus líderes. Hay 10 jergones ordenados en el suelo.
+Hongos en distintas fases de secado. Muchos necesitan una preparación antes de poder usarse, y durante ella sueltan esporas o huelen fatal, así que los hobgoblins los dejan aquí.
 
-#### Sección 36 - Cueva del doctor brujo
+Al entrar, el DJ tira 1d6. Con 1–3, los hongos son inofensivos. Con 4, el aire está tan cargado de esporas que quien no supere una salvación de constitución tose sin parar, y el DJ tira de inmediato un encuentro. Con 5, el hedor es tal que solo puede entrar quien supere una salvación de constitución. Con 6, las esporas son inflamables: si alguien entra con una antorcha o una lámpara encendida, con 1–3 en 1d6 prenden, y todos los seres vivos de la sala sufren 2d6 de daño por fuego.
 
-Esta es la cueva de Ufniki, el doctor brujo de la tribu de hobgoblins. Tiene una cama y un baúl donde guarda su tesoro, además de una mesa y una silla donde el hobgoblin realiza sus estudios y experimentos.
+### 39. Las celdas
 
-El baúl está cerrado con una llave que Ufniki lleva siempre encima, y contiene 200 monedas de oro y una poción de Invisibilidad.
+Una celda cerrada con una puerta de roble macizo, donde los hobgoblins encierran a sus cautivos. Ahora está vacía, pero el DJ puede poner aquí a quien convenga a su campaña: un aventurero rival capturado, un esclavo de la lamia o un goblin del nivel 1 que no pagó lo que debía.
 
-Ufniki es un Mago de nivel 6, y conoce los siguientes hechizos: Sueño, Oscuridad, Telaraña, ESP, Bola de Fuego y Dispersar Magia.
+### 40. El dormitorio de Norens
 
-#### Sección 37 - Sala de la matriarca
+Una gran cama con dosel, una mesa y un escritorio con mapas de la Montaña y de las tierras de alrededor, legajos y útiles de escribir. En los mapas, Norens traza planes de conquista que nunca llegan a nada por falta de soldados.
 
-Esta es la sala donde Varkag, la matriarca hobgoblin, vive con las mujeres que gozan de su estima y con sus hijos preferidos. En esta sala se encuentra el pozo del que los hobgoblins obtienen su agua, y aquí Varkag prepara los hongos más especiales, algunos de ellos alucinógenos y otros venenosos. También aquí es donde se destilan las bebidas alcohólicas. En esta sala siempre se encontrará Varkag, acompañada de 1d4+4 mujeres y 1d4+4 niños.
+Al entrar, el DJ tira 1d6. Con 1, Norens duerme; con 2, trabaja en su escritorio; con 3–6, no hay nadie.
 
-#### Sección 38 - Sala de secado
+**Tesoro.** En un baúl con cerradura de hierro, cuya llave lleva siempre Norens, está su viejo uniforme de centurión, que ya no se pone, una medalla de oro al valor (25 mo) y 100 mo.
 
-En esta sala hay una gran cantidad de hongos en diversas fases de secado. Muchos hongos necesitan ciertos procesos de preparación antes de ser utilizables. Durante estos procesos, algunos hongos sueltan esporas o huelen mal, y los hobgoblins los dejan aquí durante esos procesos.
+### 41. La sala del trono
 
-En esta sala puede haber diversas nubes de esporas u olores fétidos, dependiendo de los hongos que se encuentren en ellas. Cuando el grupo de personajes entre en esta sala, el DJ deber tirar 1d6:
-- Con un 1-3, los hongos son inofensivos.
-- Con un 4, el aire está tan lleno de esporas que los personajes deben superar una tirada de salvación contra venenos o serán presa de una tos tan escandalosa que se deberá hacer inmediatamente una tirada en la tabla de Monstruos Errantes.
-- Con un 5, el aire está lleno de olor tan fétido que sólo aquellos personajes que superen una tirada de salvación contra venenos podrán entrar en la sala.
-- Con un 6, el aire está lleno de esporas inflamables. Si alguien entra con una antorcha o lámpara encendida, el DJ debe tirar 1d6: con un 1-3, las esporas se inflaman, y todos los seres vivos que se encuentren en la sala sufren 2d6 de daño por el fuego que cubre la sala en un instante.
+La corte de Norens, donde imparte justicia, recibe a los enviados de otras partes de la Montaña y reúne a su gente para las fiestas y los ritos. En el centro hay un gran hoyo que se llena de carbón para asar carne, y en el techo un respiradero que sale a la ladera de la Montaña. Al norte, un estrado de tres escalones sostiene el trono. Unos braseros dan una luz tenue.
 
-#### Sección 39 - Celdas
+Al entrar, el DJ tira 1d6:
 
-Esta sección está cerrada con una puerta de recio roble. En su interior los hobgoblins encierran a sus cautivos. Actualmente la celda está vacía, pero el DJ debería hacer que aquí estuviera cualquier persona que convenga a su campaña.
+* **1. Una fiesta.** Está casi toda la tribu: Norens, Narkag, Varkag, dos ogros, 1d6 campeones, 1d6 + 6 guerreros, 3d10 + 10 hobgoblins no combatientes y 6d10 + 20 niños. Con 1–3 en 1d6 están también Uder y Orgub, y con 1–2, Ufniki.
+* **2. Un rito de Kangg.** Norens, Narkag, Varkag, Uder y Orgub, 1d3 + 3 campeones, 1d10 + 10 guerreros y 1d10 + 20 hobgoblins no combatientes. Los guerreros cantan y combaten en duelos rituales bajo la mirada del chamán, y Uder quema setas alucinógenas en los braseros.
+* **3. Una audiencia.** El DJ tira 1d6: con 1–3, Norens resuelve una disputa entre miembros de la tribu; con 4, conferencia con Oglub y dos de sus ogros; con 5–6, recibe a enviados de otra parte de la Montaña (la @tbl:visitantes-nivel-5 sirve para elegirlos).
+* **4. La limpieza.** 1d10 hobgoblins limpian la sala, con 1d3 guerreros de guardia.
+* **5–6. Vacía.** Solo hay 1d3 guerreros de guardia.
 
-#### Sección 40 - Dormitorio de Norens
+### 42. La armería
 
-Este es el dormitorio de Norens, el líder hobgoblin. Tiene una gran cama con dosel, una mesa y un escritorio con mapas de la Montaña y de las tierras circundantes, legajos, y herramientas de escritura. Norens suele preparar frecuentes planes de conquista que nunca llegan a materializarse por falta de fuerza militar.
+Los hobgoblins cuidan sus armas y armaduras y las guardan aquí cuando no están de servicio. Siempre hay 20 lanzas, 15 espadas largas, 15 escudos, 20 arcos compuestos con 20 aljabas de 20 flechas y 10 cotas de escamas. Cuelgan también el estandarte de la XIII Legión y dos banderas ganadas en las guerras contra los orcos rebeldes de las montañas y los humanos rebeldes del sur.
 
-El tesoro personal de Norens se encuentra en un baúl cerrado con una cerradura de hierro. Norens lleva encima siempre la llave. En el interior del baúl está el uniforme de Norens, que ya no usa nunca, una medalla de oro entregada por valor en combate (25 monedas de oro) y 500 monedas de oro.
+La puerta que da a la sala del trono es de madera recia, con cerradura. Tienen llave Norens, Narkag, Uder y los seis campeones.
 
-Cuando los personajes lleguen a esta sala, el DJ debe lanzar 1d6:
+### 43. La sala del tesoro
 
-- Con un 1, Norens está durmiendo en la cama, con una de las mujeres hobgoblin.
-- Con un 2, Norens está trabajando en su escritorio.
-- Con un 3-6, el dormitorio está vacío.
+Solo Norens y Uder tienen la llave de la imponente puerta de hierro que da a la armería.
 
-#### Sección 41 - La sala del trono
+**Tesoro.** 2.000 mc y 800 mp. Seis barriles de cerveza (10 mo cada uno, 8 kilos), cuatro bolsas de sal (7 mp cada una), seis rollos de tela teñida (10 mo cada uno, 4 kilos), dos jarras de tinte (50 mo cada una, 5 kilos) y tres sacos de té (75 mo cada uno, 5 kilos). En un cofrecillo, dos cuarzos (10 mo cada uno), tres turquesas (25 mo cada una), dos cristales (50 mo cada uno) y dos piezas de vajilla de plata (100 mo cada una). Una poción de ayuda y una espada +1 que quema la mano de cualquier ser de disposición caótica que la empuñe.
 
-Esta gran sala es la corte de Norens, donde imparte justicia, recibe a enviados de otras partes de la Montaña y celebra las reuniones de su gente y sus oficios religiosos. En el centro hay una gran depresión en el suelo que puede llenarse de carbón, con objeto de asar carne. Hay un agujero de ventilación en el techo que lleva al exterior de la montaña.
+En la pared sur hay una puerta secreta que da a la sala 45. Se abre con una llave que solo tiene Norens.
 
-En la parte norte de la sala hay un estrado al que se sube por tres escalones. El trono de Norens se encuentra allí, y cuando hay una fiesta se pueden añadir unos tablones que hagan de mesa para comer. Durante las comidas grupales se pueden montar otras dos mesas en la parte central de la sala, a ambos lados de la depresión.
+### 44. La despensa y el almacén
 
-La sala está iluminada por grandes braseros que iluminan tenuemente la sala.
+Comida almacenada y materiales de todo tipo: cuerdas, clavos, madera, brea, herramientas de construcción. Los personajes pueden encontrar aquí casi cualquier herramienta útil para explorar.
 
-Cuando los personajes lleguen a esta sala, el DJ debe lanzar 1d6:
+### 45. El almacén de carbón
 
-- Con un 1, hay una celebración en la sala. Prácticamente toda la tribu se encuentra aquí: Norens, su hijo Narkag, la matriarca Varkag, 2 Ogros, 1d6 campeones hobgoblin, 1d6+6 guerreros goblin, 3d10+10 mujeres y 6d10+20 niños hobgoblin. Hay un 50% de posibilidades de que Uder el Chamán y su aprendiz Orgub el ogro se encuentren en la fiesta, y un 25% de que esté Ufniki, el Doctor Brujo. 
-- Con un 2, hay una ceremonia religiosa en la sala. Se encuentran en la sala Norens, su hijo Narkag, la matriarca Varkag, Uder el Chamán y su aprendiz Orgub, así como 1d3+3 campeones hobgoblin, 1d10+10 guerreros hobgoblin y 1d10+20 mujeres hobgoblin. En la ceremonia se invoca a Kangg el Guerrero, y los varones hobgoblins ejecutan cánticos y combates rituales bajo la atenta mirada del Chamán.
-- Con un 3, Norens está manteniendo una audiencia. Tira 1d6 para determinar la causa. Con un 1-3, es una disputa entre mujeres hobgoblin o guerreros. Con un 4, Norens está conferenciando con el jefe ogro Oglub y 2 de sus ogros. Con un 5-6, Norens está hablando con enviados de otras partes de la megamazmorra, cuya identidad debe determinar el DJ.
-- Con un 4, la sala está siendo limpiada por un grupo de 1d10 mujeres hobgoblin. Hay 1d3 guerreros hobgoblin holgazaneando mientras las mujeres trabajan.
-- Con un 5-6, la sala está vacía, a excepción de 1d3 guerreros hobgoblin que montan guardia.
+Carbón y leña para los fuegos de la guarida, que los hobgoblins compran en el mercado y fuera de la Montaña. La puerta secreta de la pared norte da a la sala del tesoro y se abre con la misma llave que la de la sala 43.
 
-#### Sección 42 - Armería
+### 46. Los corrales de escarabajos
 
-Esta sala la utilizan los hobgoblins para almacenar herramientas y armas. Todos los hobgoblin mantienen de forma adecuada sus armas y armaduras, y cuando no están de servicio, las guardan aquí. En todo momento habrá almacenadas 20 lanzas, 15 espadas, 15 escudos, 20 arcos compuestos y 20 aljabas con 20 flechas cada una. También hay 10 armaduras de escamas.
+Cuatro corrales excavados en el suelo, cada uno con diez escarabajos de fuego adultos y un sinfín de crías. Los hobgoblins los alimentan con desperdicios y con los restos de los hongos, y aprovechan su carne, sus glándulas luminosas y su quitina, con la que hacen armaduras y herramientas. Cuando hay que sacrificar alguno, lo atontan con humo.
 
-Además de las armas, en esta sala se guardan trofeos del pasado de la XIIIª Legión: el propio estandarte de la legión y dos banderas ganadas en combate a los orcos rebeldes de las montañas y a los humanos rebeldes del sur.
+### 47. La sala común del hoyo
 
-La puerta que lleva al gran salón del trono (sección 41) está protegida por una robusta puerta de madera con cerradura. Norens, Narkag, Uder el Chamán y los 6 campeones hobgoblin tienen llaves de esta armería.
+En el centro de esta gran cueva se abre el hoyo que baja a las cuevas de los micónidos. En el borde, los hobgoblins han montado una polea. Aquí viven y trabajan otras tres familias, que preparan comida con la carne de los escarabajos. Siempre hay 1d8 + 8 hobgoblins no combatientes y 2d8 + 8 niños, y montan guardia cinco guerreros, un campeón y dos ogros.
 
-#### Sección 43 - Sala del tesoro
+Los hobgoblins traen guano de las cuevas de los murciélagos (salas 58 a 60) y lo echan por el hoyo para que los micónidos abonen sus hongos. De vez en cuando, los micónidos piden más guano, y de vez en cuando suben con la polea parte de su cosecha.
 
-Esta es la sala donde los hobgoblins mantienen el tesoro de la tribu. Sólo Norens y Uder tienen una copia de la llave que abre la impresionante puerta de hierro que llega desde la sección 42 (la armería).
+### 48. Las cuevas de los micónidos
 
-El tesoro de los hobgoblins consiste en: 13.000 monedas de cobre; 6.000 monedas de plata; 1 montón de madera de buena calidad (5 mo; 18 kilos); 6 barriles de cerveza (10 mo/barril; 8 kilos/barril); 4 bolsas de sal (7 mp/bolsa; 0,5 kilos/bolsa); 6 viales con aceite de lámpara (2 mo/vial; 0,5 kilos/vial); 6 rollos de telas (10 mo/rollo; 4 kilos/rollo); 31 cuernos de animales (20 mo/cuerno; 0,20 kilos/cuerno); 37 botellas de vino (5 mo/botella; 0,5 kilos/botella); 15 rollos de tela teñida (10/rollo; 4 kilos/rollo); 2 jarras de tintes (50 mo/jarra; 5 kilos/jarra); 3 sacos de hojas de té (75 mo/saco; 5 kilos/saco); un baúl con joyas: 2 cuarzos (10 mo/cada uno); 2 ágates, 2 lapislázulis, 3 ojos de tigre, 5 turquesas (25 mo/cada uno), 6 cristales (50 mo/cada uno), 26 27 28 35 30  20 ornamentales, 5 huesos decorados (37 mo/cada uno), 8 espejos de bronce pulido (110 mo/espejo); 7 objetos decorativos de plata (800 mo/objeto); 1 poción de Heroismo; y 1 espada +1 que quema en la mano de cualquier ser con alineamiento Caótico.
+El hoyo baja a una red de túneles que se adentran en la Montaña, cada uno lleno de hongos y setas de todas clases. Las paredes están cubiertas de una pelusa blanca de filamentos. Gracias al guano, los micónidos se han extendido como nunca, y viven aquí los 41.
 
-Existe una puerta secreta en esta sala, en la pared sur, que lleva a la sección 45. Sólo Norens tiene una llave que abre la puerta, pero la matriarca Varkag conoce su existencia también, y se lo ha contado a su hijo Narkag. Ninguno de los dos ha revelado a Norens que conocen su secreto.
+Los hobgoblins no bajan nunca: se conforman con recibir el tributo. Si bajaran, descubrirían que los micónidos son ya más que sus guerreros. Quien baje sin ser hostil es recibido por el anciano, que habla por la mente común (véase _La rebelión de los micónidos_). Quien baje en armas se encuentra primero con las esporas de pacifismo.
 
-#### Sección 44 - Despensa y almacén
+### 49. El templo de Kangg
 
-Esta sala está llena de comida almacenada por los hobgoblins y materiales de todo tipo: cuerdas, clavos de hierro, madera, brea, herramientas de construcción, etc. Los personajes pueden llevarse de este lugar todo tipo de herramientas útiles para la exploración.
+Uder ha hecho de esta cueva un templo a Kangg. En la parte sur hay un altar donde quema ofrendas de comida y sacrifica pequeños animales, y muy de vez en cuando un ser inteligente, sobre todo antes de una batalla.
 
-#### Sección 45 - Almacén de carbón
+El túnel que llega desde la sala 47 está lleno de hornacinas con las calaveras de los guerreros muertos en combate. Quien pase por él y no supere una salvación de sabiduría siente un miedo sobrenatural y tiene −1 al ataque y al daño durante una hora.
 
-En esta sala se almacena el carbón y la madera que se usa para mantener los fuegos encendidos. Los hobgoblins se ocupan de comerciar siempre para mantener un buen suministro. 
+### 50. La escuela
 
-La puerta secreta de la pared norte lleva a la sala del tesoro. La llave que abre la puerta secreta de 43 sirve para abrir esta puerta también. Sólo Norens tiene una copia de esta llave.
+Aquí enseña Uder a los jóvenes las enseñanzas de Kangg, que son también marciales: táctica y lucha. Todos los varones hobgoblin entrenan para ser soldados de la legión.
 
-#### Sección 46 - Corrales de escarabajos
+Al entrar, el DJ tira 1d6. Con 1, Uder y Orgub enseñan a 1d6 + 10 jóvenes; con 2, Uder da clase a Orgub a solas; con 3–6, no hay nadie.
 
-Los hobgoblins tienen en esta cueva una serie de cuatro corrales excavados en el suelo, donde crían escarabajos de fuego. Los alimentan a base de desperdicios y las partes desechadas de sus hongos. De los escarabajos se aprovecha su carne, sus glándulas luminosas y su quitina, con la que fabrican armaduras y herramientas.
+El túnel que llega desde la sala 46 está lleno de hornacinas largas donde se guardan juntas las calaveras de las hobgoblins y de los varones que murieron sin llegar a ser guerreros. Cruzarlo tiene el mismo efecto que el túnel de la sala 49.
 
-En cada uno de los cuatro corrales hay 10 ejemplares adultos e innumerables crías jóvenes. Cuando hay que sacrificar a alguna de estas bestias, los hobgoblins los atontan con humo.
+### 51. La sala del chamán
 
-#### Sección 47 - Sala común
+El dormitorio de Uder: un jergón de paja duro, una mesa y una silla donde estudia las enseñanzas de Kangg y escribe a la luz de una lámpara. Orgub no duerme aquí, sino con los ogros (sala 56).
 
-Lo más característico de esta gran cueva es el gran hoyo que se encuentra en su centro, y que es la entrada a las cuevas donde viven los micónidos. Aquí viven y trabajan habitualmente tres grupos de mujeres hobgoblin con sus hijos. Cada grupo familiar tiene a su cargo una hoguera alrededor de la cual se agolpan las hobgoblins, dedicadas a sus labores (coser y tejer, y preparar comida a partir de los productos de los escarabajos, principalmente). En todo momento habrá en esta cueva 1d8+8 mujeres hobgoblin y 2d8+8 niños.
+## Las cuevas exteriores
 
-Los hobgoblins recolectan a menudo guano de murciélago procedente de las cuevas de las secciones 58, 59 y 60, y lo arrojan por el hoyo para que los micónidos lo usen como abono para sus hongos. Cada cierto tiempo, los micónidos informan de si necesitan más guano, y cada cierto tiempo, entregan parte de su cosecha a los hobgoblins, subiéndolas con una polea que estos han construido en el borde del hoyo.
+Los hobgoblins intentaron controlar estas cuevas en sus primeros años aquí, pero perdieron demasiados guerreros y se replegaron. Se las cedieron a los ogros, que viven en ellas, y siguen viniendo a por agua y a por guano con escolta.
 
-En esta cueva siempre hay 5 guerreros hobgoblins, 1 campeón hobgoblin y 2 ogros montando guardia. 
+### 52. La sala del abismo
 
-#### Sección 48 - Cueva de los micónidos
+Un abismo enorme se hunde en las profundidades, y la cueva entera se inclina hacia él. Andar por aquí da vértigo. De vez en cuando suben del abismo criaturas de abajo.
 
-El hoyo es la entrada a las cuevas de los micónidos. Pequeños túneles se internan en la Montaña, cada uno de ellos repleto de todo tipo de hongos y setas que crecen bajo sus cuidados. El guano que los hobgoblins arrojan periódicamente.por el hoyo ha permitido a los micónidos expandirse como nunca antes, y ahora son más numerosos que nunca.
+Al entrar, el DJ tira 1d6. Con 1–3, no sube nada. Con 4, 1d6 zombis trepan por la pared del abismo. Con 5, salen 1d3 arañas gigantes. Con 6, sale un ankheg.
 
-Los micónidos se comunican entre sí telepáticamente, y tienen una mente comunal que se hace más poderosa e inteligente a medida que su número va creciendo. La supermente espera su tiempo para actuar, y piensa que éste está más cerca que nunca. Por el momento esperan, acumulan guano e investigan. Los hongos que han entregado son de buena calidad, pero han comenzado a alterar sutilmente algunos de ellos. Los hongos alucinógenos, por ejemplo, proporcionan a los que las consumen visiones más potentes, pero también permiten a la mente comunal ver a través de sus ojos, y recabar información de lo que sucede fuera de su territorio.
+Quien luche aquí y sufra daño hace una salvación de destreza o empieza a resbalar hacia el abismo. Si falla una segunda salvación, cae y muere, salvo que alguien lo sujete.
 
-Los hobgoblins nunca bajan a estas cuevas, y se contentan con recibir el tributo periódicamente. Si bajaran, se encontrarían con la desagradable sorpresa de que los micónidos actualmente superan en número a sus guerreros (actualmente existen 41 micónidos).
+### 53. La sala del pozo
 
-#### Sección 49 - Templo de Kangg
+Un pozo antiguo en la pared norte. Los habitantes de la Montaña tienen la costumbre de repararlo si lo encuentran estropeado, y junto a él hay un agujero tapado con tablones por el que todos tiran la basura al vertedero del nivel 2 (sala 14).
 
-En esta cueva, Uder ha creado un templo de Kangg, el Dios de la Guerra de los hobgoblins. En un altar situado en la parte sur hay un altar donde el Chamán ofrece sacrificios a su dios, en forma de pequeños animales, ofrendas de alimento que quema en el altar y, muy ocasionalmente, un sacrificio de un ser inteligente, sobre todo cuando es necesario tener suerte en batalla.
+Hace poco, unos Monos Voladores empezaron a cambiar el entarimado que rodea el pozo y el agujero, pero un monstruo los sorprendió y los devoró, y la obra quedó a medias. El suelo de madera está podrido: en cuanto se ponen encima tres o cuatro personas de tamaño humano, cede y caen al vertedero del [nivel 2](./nivel-02.md) (2d6 de daño, sobre un montón de basura y la guarida de un monstruo corrosivo).
 
-El túnel que llega desde la sección 47 está cubierto de pequeñas oquedades donde descansan las calaveras de los guerreros hobgoblins muertos en combate. Todos aquellos que pasen por este túnel y no superen una tirada de salvación contra conjuros sufrirán un -1 a todas sus tiradas de ataque y daño durante 1 hora, como consecuencia del miedo sobrenatural provocada por los espíritus de los hobgoblins.
+### 54. La guardia
 
-#### Sección 50 – Escuela
+Los ogros mantienen aquí una guardia de tres ogros. Es un trabajo aburrido, y con 1–2 en 1d6 los tres se han emborrachado con ginebra de hongos y duermen la mona.
 
-En esta pequeña sala Uder enseña a los jóvenes hobgoblins las enseñanzas de Kangg, Dios de la Guerra. Estas enseñanzas no son sólo religiosas, sino también marciales: táctica y lucha. Todos los varones hobgoblins deben entrenar para convertirse en guerreros y soldados de la XIIIª Legión
+### 55. La cueva de los ogros
 
-El DJ debe tirar 1d6 cuando el grupo entre en esta cueva. 
+Los ogros duermen aquí unos encima de otros y comen carne cruda alrededor de un fuego pequeño. Siempre hay un campeón, 1d6 ogros, 1d3 + 2 ogras y 1d3 + 2 crías.
 
-- Con un 1, Uder se encuentra en la sala junto a su aprendiz Orgub el ogro, enseñando a 1d6+10 jóvenes hobgoblin.
-- Con un 2, Orgub se encuentra en esta cueva, recibiendo las enseñanzas de Uder.
-- Con un 3-6, la cueva está vacía.
+### 56. El dormitorio de Oglub
 
-El túnel que llega desde la sección 46 está cubierto de largas oquedades donde se guardan juntas las calaveras de las mujeres hobgoblins muertas y de aquellos varones hobgoblins que no llegaron a convertirse en guerreros. Pasar por este túnel exige una tirada de salvación contra conjuros con las mismas consecuencias que el túnel entre las secciones 49 y 47
+La cueva de Oglub, donde se guarda el tesoro de los ogros, al menos lo que no llevan encima en sus sacos. Oglub duerme en una cama enorme. Su hijo Orgub duerme también aquí, y cada noche su padre le pregunta si ha aprendido ya los secretos de Kangg y si sabe hacer magia. Orgub siempre responde que todavía no, y su padre siempre monta en cólera.
 
-#### Sección 51 - Sala del Chamán
+**Tesoro.** Tirado por toda la cueva: 1.500 mc y 400 mp, dos tapices (5 mo cada uno, 8 kilos), tres barriles de pescado en salazón (5 mo cada uno, 8 kilos), tres barriles de cerveza (10 mo cada uno, 8 kilos), cuatro jarrones de terracota (25 mo cada uno, 5 kilos) y tres bolsas de té (75 mo cada una, 5 kilos).
 
-Este es dormitorio de Uder, el Chamán hobgoblin. Orgub no duerme aquí, sino en las cuevas de los ogros (secciones 55 y 56). El chamán hobgoblin descansa sobre un duro jergón de paja, y tiene una mesa y una silla en la que estudia las enseñanzas de Kangg y escribe a la luz de una lámpara.
+### 57. La catarata
 
-### Cuevas exteriores - Salas 52 a 60
+Por un gran agujero del techo cae un torrente que se pierde por otro agujero del suelo, hacia las profundidades de la Montaña. La cueva está húmeda y resbaladiza.
 
-Los hobgoblins trataron de mantener el control de estas cuevas tiempo atrás, pero después de perder a bastantes guerreros en sus primeros años en esta zona, decidieron replegarse a las cuevas que controlan actualmente. Cedieron estas cuevas a sus aliados ogros, que son los principales pobladores actuales.
+Los hobgoblins vienen aquí a por agua. Con 1–2 en 1d6 hay un campeón y 1d3 + 3 guerreros que escoltan a 1d10 + 10 hobgoblins no combatientes que van o vuelven de las cuevas de los murciélagos.
 
-Cualquier zona en la que no haya ningún encuentro puede ser susceptible de albergar un Monstruo Errante. La tabla que se usa en estas zonas es la siguiente (tirar 1d6)
+### 58. La cueva del guano
 
-- Con un 1, 1d6 ciempiés gigantes.
-- Con un 2, 1d6 zombies.
-- Con un 3, 1d6 escarabajos de fuego.
-- Con un 4, una patrulla formada por un campeón hobgoblin, 1d6 guerreros hobgoblins y 1 ogro.
-- Con un 5, una patrulla formada por 1d3+1 ogros.
-- Con un 6, una patrulla formada por Oglub y 1d3+1 ogros.
+Aquí vive una enorme colonia de murciélagos, que sale cada noche a cazar por una abertura en lo alto de la cueva, en la ladera de la Montaña. Durante el día entra por ella algo de luz.
 
-#### Sección 52 - La sala del abismo
+En el centro hay un enorme montón de guano, que suben y bajan los insectos, cazándose unos a otros. Antes había menos murciélagos, porque los ciempiés gigantes los cazaban, pero los hobgoblins mantienen ahora a raya a los ciempiés.
 
-En esta cueva hay un gran abismo que se hunde en las profundidades. La cueva está algo inclinada hacia el abismo, lo cual hace que andar por aquí sea algo inquietante. Peor aún, desde este abismo pueden surgir en ocasiones monstruos procedentes de las profundidades. 
+Con 1–2 en 1d6 hay 1d10 + 10 hobgoblins no combatientes llenando cubos de guano con palas, escoltados por un campeón y 1d3 + 3 guerreros.
 
-Cuando los personajes entren en esta cueva, el DJ debe tirar 1d6 y consultar la siguiente tabla:
+### 59. La segunda cueva del guano
 
-- Con un 1-3, no hay ningún monstruo preparando una emboscada.
-- Con un 4, un grupo de 1d6 zombies sube trepando por el abismo.
-- Con un 5, un grupo de 1d3 tarántulas gigantes surgen del abismo.
-- Con un 6, un ankheg surge de las profundidades.
+Como la sala 58, pero en lugar de una abertura en el techo tiene toda la pared oriental abierta a la ladera de la Montaña. Hay menos murciélagos y menos guano.
 
-Debido a la inclinación de la cueva, cualquiera que luche en esta sala y resulte herido debe superar una tirada de salvación contra arma de aliento o comenzará a caer hacia el abismo. Una segunda tirada de salvación fallida hará que se precipite hacia una muerte segura en las profundidades, a menos que alguien detenga su caída.
+### 60. La tercera cueva del guano
 
-#### Sección 53 - La sala del pozo
+Como las salas 58 y 59. Los murciélagos salen por una abertura en la pared oriental, más pequeña que la de la sala 59. En el lado oeste empieza el túnel que sube a la sala 25 de la tumba, por el que los zombis hacen rodar sus piedras.
 
-En esta cueva hay un antiguo pozo del que se puede extraer agua. Es costumbre de los habitantes de la Montaña reparar este pozo si encuentran algún desperfecto. El pozo se encuentra en la pared norte.
-
-Hace relativamente poco tiempo, un grupo de Monos Voladores estuvieron haciendo reparaciones en el pozo, pero fueron interrumpidos por un monstruo errante (y devorados) mientras trabajaban. En consecuencia, la reparación se quedó a la mitad, y el suelo de madera que hay alrededor de la fuente está en un estado peligroso. Tanto es así que en cuanto tres o cuatro personas de tamaño humano se pongan sobre él, cederá y hará que se abra un gran agujero que lleve al nivel de las alcantarillas.
-
-#### Sección 54 – Guardia
-
-En esta cueva, los ogros suelen mantener una guardia permanente de 3 ogros. Por desgracia (para los ogros), el trabajo es aburrido, por lo que hay un 33% de posibilidades de que los tres ogros se hayan emborrachado con ginebra de hongos y estén durmiendo la mona. 
-
-#### Sección 55 - Dormitorio de los ogros
-
-En esta sala viven los ogros, que duermen los unos sobre los otros y comen su carne cruda alrededor de un pequeño fuego. En todo momento habrá en esta sala 1 campeón ogro y 1d6 ogros, así como 2d3+1 mujeres ogros y 2d3+1 niños ogro. 
-
-#### Sección 56 - Dormitorio del jefe Oglub
-
-Esta es la cueva del Jefe Orgub, y el lugar donde se guarda el tesoro de los ogros (al menos todo aquel que los ogros no llevan encima en sus sacos). El jefe duerme sobre una gran cama, acompañado por su esposa favorita. Su hijo Orgub duerme también aquí, y cada noche su padre le pregunta si ha descubierto ya los secretos de Cangggg, y si ya sabe hacer magia. Su hijo siempre le responde que aún no, y su padre siempre monta en cólera.
-
-El tesoro de los ogros está esparcido por toda la cueva. Consta de 5.000 monedas de cobre, 5 6 6 7 7 9.000 de plata; 2 tapices (5 mo/tapiz; 8 kilos/tapiz); 3 barriles de pescado en salazón (5 mo/barril; 8 kilos/barril); 3 hatillos de leña de buena calidad (5 mo/hatillo; 8 kilos/hatillo); 3 barriles de cerveza (10 mo/barril; 8 kilos/barril); 2 rollos de tela (10 mo/rollo; 4 kilos/rollo); 4 jarrones de terracota (100 mo/jarrón; 5 kilos/jarrón); 3 bolsas de hojas de té (75 mo/bolsa; 5 kilos/bolsa); 1 poción de Controlar Animal.
-
-#### Sección 57 - La catarata
-
-Por un gran agujero en el techo cae un torrente de agua a esta cueva, que está húmeda y resbaladiza. Ese mismo agua se pierde por un agujero en el suelo, que hace que el agua se pierda en las profundidades de la montaña. 
-
-Los hobgoblins vienen a este lugar a recoger agua, y siempre hay un 25% de posibilidades de que haya 1 campeón hobgoblin y 1d3+3 guerreros hobgoblin en la zona, escoltando a 1d10+10 mujeres hobgoblins que van a o regresan de las cuevas de los murciélagos que hay al norte.
-
-#### Sección 58 - Guano de murciélago
-
-En esta cueva vive una enorme bandada de murciélagos. La cueva tiene una salida al exterior de la montaña, situada en el cénit. Por ahí salen los murciélagos en bandadas todas las noches a buscar alimento. 
-
-En el centro de la cueva hay un enorme montón de excrementos de murciélago. Los insectos recorren constantemente el montón de guano arriba y abajo, y son presa de otros insectos. Antes había menos murciélagos, pues solían caer víctimas de los ciempiés gigantes, pero ahora los hobgoblins mantienen la población de ciempiés bajo control.
-
-Hay un 25% de posibilidades de que haya un grupo de 1d10+10 mujeres hobgoblin llenando grandes cubos con guano que sacan del gran montón con sus palas. Las mujeres siempre están escoltadas por un grupo de 1d3+3 guerreros hobgoblins liderados por 1 campeón.
-
-Cuando es de día, la luz del sol se filtra a través del techo e ilumina parcialmente la cueva.
-
-#### Sección 59 - Más guano de murciélago
-
-Esta cueva es similar a la de la sección 58, aunque en lugar de haber una apertura en el techo, hay toda una pared (la oriental) que da al exterior. En esta cueva hay menos murciélagos y el montón de guano es menor.
-
-#### Sección 60 - Aún más guano de murciélago
-
-Esta cueva es similar a las de las secciones 58 y 59. El agujero por el que salen los murciélagos está en la pared oriental, aunque no es tan grande como el de la sección 59.
+Las aberturas de las salas 58 a 60 dan a la ladera de la Montaña, muy por encima del valle. Con cuerdas y una prueba de destreza (nivel de desafío 5) se puede subir o bajar por ellas. Pocos lo saben, y es una entrada al nivel que no vigila nadie.

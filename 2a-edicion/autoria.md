@@ -66,6 +66,10 @@ El dragón enterrado dentro de la Montaña, el pueblo de los hombres lagarto que
 
 El Gran Pasaje, el valle del cielo falso, las bestias del Yermo que el agua quema y los supervivientes divididos se mantienen como los planteó su autor, igual que la mayor parte de sus salas. Lo que ha cambiado es la razón de todo ello. En la primera edición, el Hechicero hacía un experimento para averiguar si la maldad es innata; ahora el valle es la cárcel secreta del último Rey de la Montaña, donde guardaba sin memoria a unos asesinos que despertaba cuando los necesitaba. Así el nivel se une a la historia de la Montaña y el Hechicero de los niveles 4 y 6 tiene ahora nombre. Por el mismo motivo se han aterrizado en la fantasía clásica las Cornucopias, los teleportadores y el portal a otro plano, y se han retirado las bromas. Las criaturas y los cuatro criminales tienen fichas de _Castles & Crusades_, ajustadas a personajes de nivel 4 a 6, y lo que antes se dejaba a criterio del DJ, como qué hace un criminal al recuperar la memoria o cómo se cierra el agujero del techo, tiene ahora respuesta.
 
+### Nivel 5
+
+El mercado del Pozo y la tregua del Sarcófago de Bargulis, las tres tribus que se vigilan, los enanos del templo, la lamia y la Tumba de los Señores del Polvo se mantienen como los planteó su autor, con todas sus salas. Lo que ha cambiado es que lo que se insinuaba ahora ocurre: la mente común de los micónidos, que esperaba su momento, se rebela si nadie lo impide, y el collar robado del juez de Piedrainerte tiene por fin un sitio en la Montaña. Los viejos servidores del Rey recuerdan cosas que ayudan a entender lo que pasó con él. Todas las criaturas tienen fichas de _Castles & Crusades_, los tesoros se han ajustado a personajes de nivel 4 a 6 y se han retirado las bromas.
+
 ## Nombres cambiados
 
 Muchos nombres de la primera edición escondían un chiste o un guiño. La @tbl:nombres recoge los que se han cambiado, capítulo a capítulo.
